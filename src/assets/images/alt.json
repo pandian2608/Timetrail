@@ -1,0 +1,200 @@
+{
+  "period-ancient": {
+    "en": "The Great Sphinx and a pyramid at Giza",
+    "ta": "கிசாவில் பெரிய ஸ்பிங்க்ஸும் ஒரு பிரமிடும்",
+    "de": "Die Große Sphinx und eine Pyramide bei Gizeh",
+    "hi": "गीज़ा में विशाल स्फिंक्स और एक पिरामिड"
+  },
+  "period-classical": {
+    "en": "Ruins of the Roman Forum in Rome",
+    "ta": "ரோமில் உள்ள ரோமன் ஃபோரத்தின் இடிபாடுகள்",
+    "de": "Ruinen des Forum Romanum in Rom",
+    "hi": "रोम में रोमन फ़ोरम के खंडहर"
+  },
+  "period-medieval": {
+    "en": "Krak des Chevaliers, a medieval crusader castle",
+    "ta": "கிராக் தே செவாலியே என்ற இடைக்காலக் கோட்டை",
+    "de": "Krak des Chevaliers, eine mittelalterliche Kreuzfahrerburg",
+    "hi": "क्रैक दे शेवालिए, एक मध्यकालीन क्रूसेडर क़िला"
+  },
+  "period-renaissance": {
+    "en": "The School of Athens, a Renaissance fresco by Raphael",
+    "ta": "ரஃபேல் வரைந்த மறுமலர்ச்சிக்கால சுவரோவியம் “ஏதென்ஸ் பள்ளி”",
+    "de": "Die Schule von Athen, ein Renaissance-Fresko von Raffael",
+    "hi": "राफ़ेल द्वारा रचित पुनर्जागरण भित्तिचित्र “स्कूल ऑफ़ एथेंस”"
+  },
+  "period-industrial": {
+    "en": "The Iron Bridge at Coalbrookdale, England",
+    "ta": "இங்கிலாந்தின் கோல்புரூக்டேலில் உள்ள இரும்புப் பாலம்",
+    "de": "Die Iron Bridge in Coalbrookdale, England",
+    "hi": "इंग्लैंड के कोलब्रुकडेल में लोहे का पुल"
+  },
+  "period-modern": {
+    "en": "Earthrise over the Moon, photographed by Apollo 8",
+    "ta": "அப்போலோ 8 எடுத்த நிலவின் மேல் பூமி உதயம்",
+    "de": "Erdaufgang über dem Mond, aufgenommen von Apollo 8",
+    "hi": "अपोलो 8 द्वारा खींचा गया चंद्रमा के ऊपर पृथ्वी का उदय"
+  },
+  "civ-egypt": {
+    "en": "The pyramids of Giza in the desert",
+    "ta": "பாலைவனத்தில் கிசா பிரமிடுகள்",
+    "de": "Die Pyramiden von Gizeh in der Wüste",
+    "hi": "रेगिस्तान में गीज़ा के पिरामिड"
+  },
+  "civ-indus": {
+    "en": "The Great Bath at Mohenjo-daro",
+    "ta": "மொகஞ்சதாரோவின் பெருங்குளம்",
+    "de": "Das Große Bad von Mohenjo-Daro",
+    "hi": "मोहनजोदड़ो का विशाल स्नानागार"
+  },
+  "civ-mesopotamia": {
+    "en": "The restored Ziggurat of Ur in Iraq",
+    "ta": "ஈராக்கில் புனரமைக்கப்பட்ட ஊர் ஜிகுராட்",
+    "de": "Die rekonstruierte Zikkurat von Ur im Irak",
+    "hi": "इराक़ में पुनर्निर्मित ऊर का जिगुरात"
+  },
+  "civ-greece": {
+    "en": "The Acropolis of Athens seen from Philopappos Hill",
+    "ta": "பிலோப்பாப்போஸ் குன்றிலிருந்து தெரியும் ஏதென்ஸ் அக்ரோபோலிஸ்",
+    "de": "Die Akropolis von Athen, gesehen vom Philopappos-Hügel",
+    "hi": "फ़िलोपैपोस पहाड़ी से दिखता एथेंस का एक्रोपोलिस"
+  },
+  "civ-rome": {
+    "en": "The Colosseum in Rome",
+    "ta": "ரோமின் கொலோசியம்",
+    "de": "Das Kolosseum in Rom",
+    "hi": "रोम का कोलोसियम"
+  },
+  "civ-chola": {
+    "en": "Airavatesvara Temple, a Chola-era temple at Darasuram",
+    "ta": "தாராசுரத்தில் உள்ள சோழர்கால ஐராவதேசுவரர் கோயில்",
+    "de": "Der Airavatesvara-Tempel in Darasuram aus der Chola-Zeit",
+    "hi": "दारासुरम का चोलकालीन ऐरावतेश्वर मंदिर"
+  },
+  "civ-maya": {
+    "en": "El Castillo pyramid at Chichén Itzá",
+    "ta": "சிச்சென் இட்சாவில் உள்ள எல் காஸ்டியோ பிரமிடு",
+    "de": "Die Pyramide El Castillo in Chichén Itzá",
+    "hi": "चिचेन इट्ज़ा का एल कास्टिलो पिरामिड"
+  },
+  "event-parthenon": {
+    "en": "The Parthenon on the Athenian Acropolis",
+    "ta": "ஏதென்ஸ் அக்ரோபோலிஸில் உள்ள பார்த்தினான்",
+    "de": "Der Parthenon auf der Athener Akropolis",
+    "hi": "एथेंस के एक्रोपोलिस पर पार्थेनन"
+  },
+  "event-qin": {
+    "en": "The Terracotta Army in Pit 1 near Xi'an",
+    "ta": "சியான் அருகே குழி 1-இல் உள்ள சுடுமண் படை",
+    "de": "Die Terrakotta-Armee in Grube 1 bei Xi'an",
+    "hi": "शियान के पास गड्ढा 1 में टेराकोटा सेना"
+  },
+  "event-brihadeeswarar": {
+    "en": "The Brihadeeswarar Temple tower at Thanjavur",
+    "ta": "தஞ்சாவூர் பிரகதீஸ்வரர் கோயில் விமானம்",
+    "de": "Der Turm des Brihadeeswarar-Tempels in Thanjavur",
+    "hi": "तंजावुर के बृहदीश्वर मंदिर का विमान"
+  },
+  "event-magna-carta": {
+    "en": "A surviving copy of the 1215 Magna Carta",
+    "ta": "1215 மேக்னா கார்ட்டாவின் எஞ்சியுள்ள ஒரு படி",
+    "de": "Eine erhaltene Abschrift der Magna Carta von 1215",
+    "hi": "1215 के मैग्ना कार्टा की एक सुरक्षित प्रति"
+  },
+  "event-printing": {
+    "en": "A printing press of Gutenberg's type in a museum",
+    "ta": "அருங்காட்சியகத்தில் குட்டன்பெர்க் வகை அச்சு இயந்திரம்",
+    "de": "Eine Druckerpresse nach Gutenbergs Bauart im Museum",
+    "hi": "संग्रहालय में गुटेनबर्ग शैली का मुद्रण यंत्र"
+  },
+  "event-voyage": {
+    "en": "Vanderlyn's painting of Columbus landing in the Americas",
+    "ta": "கொலம்பஸ் அமெரிக்காவில் இறங்குவதை சித்தரிக்கும் வாண்டர்லின் ஓவியம்",
+    "de": "Vanderlyns Gemälde der Landung von Kolumbus in Amerika",
+    "hi": "अमेरिका में कोलंबस के उतरने का वैंडरलिन का चित्र"
+  },
+  "event-principia": {
+    "en": "Title page of Newton's Principia, 1687",
+    "ta": "நியூட்டனின் பிரின்சிபியா (1687) தலைப்புப் பக்கம்",
+    "de": "Titelseite von Newtons Principia, 1687",
+    "hi": "न्यूटन की प्रिंसिपिया (1687) का शीर्षक पृष्ठ"
+  },
+  "event-steam": {
+    "en": "A Watt-type steam engine in a museum",
+    "ta": "அருங்காட்சியகத்தில் வாட் வகை நீராவி இயந்திரம்",
+    "de": "Eine Dampfmaschine nach Watt im Museum",
+    "hi": "संग्रहालय में वाट शैली का भाप इंजन"
+  },
+  "event-revolution": {
+    "en": "Painting of the storming of the Bastille, 1789",
+    "ta": "1789 பாஸ்டீல் முற்றுகையை சித்தரிக்கும் ஓவியம்",
+    "de": "Gemälde vom Sturm auf die Bastille, 1789",
+    "hi": "1789 में बास्तील पर धावे का चित्र"
+  },
+  "event-waterloo": {
+    "en": "Painting of the Battle of Waterloo by George Jones",
+    "ta": "ஜார்ஜ் ஜோன்ஸ் வரைந்த வாட்டர்லூ போர் ஓவியம்",
+    "de": "Gemälde der Schlacht bei Waterloo von George Jones",
+    "hi": "जॉर्ज जोन्स द्वारा वाटरलू के युद्ध का चित्र"
+  },
+  "event-independence": {
+    "en": "The Red Fort in Delhi, where the Indian flag is hoisted on Independence Day",
+    "ta": "சுதந்திர தினத்தில் தேசியக் கொடி ஏற்றப்படும் டெல்லி செங்கோட்டை",
+    "de": "Das Rote Fort in Delhi, wo am Unabhängigkeitstag die Flagge gehisst wird",
+    "hi": "दिल्ली का लाल क़िला, जहाँ स्वतंत्रता दिवस पर तिरंगा फहराया जाता है"
+  },
+  "event-moon": {
+    "en": "Astronaut Buzz Aldrin on the Moon during Apollo 11",
+    "ta": "அப்போலோ 11 பயணத்தில் நிலவில் விண்வெளி வீரர் பஸ் ஆல்ட்ரின்",
+    "de": "Astronaut Buzz Aldrin auf dem Mond bei Apollo 11",
+    "hi": "अपोलो 11 के दौरान चंद्रमा पर अंतरिक्ष यात्री बज़ एल्ड्रिन"
+  },
+  "person-ashoka": {
+    "en": "The Lion Capital of Ashoka displayed in a museum",
+    "ta": "அருங்காட்சியகத்தில் உள்ள அசோகரின் சிங்கத் தூண் முகடு",
+    "de": "Das Löwenkapitell des Ashoka im Museum",
+    "hi": "संग्रहालय में अशोक का सिंह-स्तंभशीर्ष"
+  },
+  "person-cleopatra": {
+    "en": "Marble bust believed to portray Cleopatra VII",
+    "ta": "ஏழாம் கிளியோபாட்ராவைக் குறிப்பதாகக் கருதப்படும் பளிங்குச் சிலை",
+    "de": "Marmorbüste, die vermutlich Kleopatra VII. darstellt",
+    "hi": "क्लियोपेट्रा सप्तम का माना जाने वाला संगमरमर का प्रतिमा-शीर्ष"
+  },
+  "person-thiruvalluvar": {
+    "en": "The Thiruvalluvar statue at Kanyakumari",
+    "ta": "கன்னியாகுமரியில் உள்ள திருவள்ளுவர் சிலை",
+    "de": "Die Thiruvalluvar-Statue in Kanyakumari",
+    "hi": "कन्याकुमारी में तिरुवल्लुवर की प्रतिमा"
+  },
+  "person-leonardo": {
+    "en": "Mona Lisa, painted by Leonardo da Vinci",
+    "ta": "லியனார்டோ டா வின்சி வரைந்த மோனா லிசா",
+    "de": "Mona Lisa, gemalt von Leonardo da Vinci",
+    "hi": "लियोनार्डो दा विंची द्वारा चित्रित मोनालिसा"
+  },
+  "person-newton": {
+    "en": "Portrait of Isaac Newton, 1689",
+    "ta": "ஐசக் நியூட்டனின் உருவப்படம், 1689",
+    "de": "Porträt von Isaac Newton, 1689",
+    "hi": "आइज़क न्यूटन का चित्र, 1689"
+  },
+  "person-curie": {
+    "en": "Portrait photograph of Marie Curie",
+    "ta": "மேரி கியூரியின் உருவப்படம்",
+    "de": "Porträtfoto von Marie Curie",
+    "hi": "मैरी क्यूरी का चित्र"
+  },
+  "person-gandhi": {
+    "en": "Studio portrait of Mahatma Gandhi, 1931",
+    "ta": "மகாத்மா காந்தியின் 1931 ஸ்டுடியோ உருவப்படம்",
+    "de": "Studioporträt von Mahatma Gandhi, 1931",
+    "hi": "महात्मा गांधी का 1931 का स्टूडियो चित्र"
+  },
+  "hero": {
+    "en": "The pyramids of Giza in the desert",
+    "ta": "பாலைவனத்தில் கிசா பிரமிடுகள்",
+    "de": "Die Pyramiden von Gizeh in der Wüste",
+    "hi": "रेगिस्तान में गीज़ा के पिरामिड"
+  }
+}

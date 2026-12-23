@@ -1,0 +1,272 @@
+{
+  "brand": {
+    "name": "TimeTrail",
+    "tagline": "Travel Through Time. Discover Our Story."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "timeline": "Timeline",
+    "explore": "Explore History",
+    "login": "Login",
+    "register": "Register",
+    "menu": "Menu",
+    "language": "Language",
+    "main": "Main navigation",
+    "journey": "Journey",
+    "worldMap": "World Map"
+  },
+  "intro": {
+    "skip": "Skip Intro",
+    "label": "Time machine introduction",
+    "activating": "Activating time machine",
+    "arriving": "Arriving",
+    "eras": [
+      {
+        "label": "Ancient Egypt",
+        "year": "2500 BC"
+      },
+      {
+        "label": "Roman Empire",
+        "year": "100 AD"
+      },
+      {
+        "label": "Medieval Era",
+        "year": "1200 AD"
+      },
+      {
+        "label": "Renaissance",
+        "year": "1500 AD"
+      },
+      {
+        "label": "Industrial Revolution",
+        "year": "1800 AD"
+      },
+      {
+        "label": "Modern Era",
+        "year": "2000 AD"
+      }
+    ]
+  },
+  "common": {
+    "readMore": "Read More",
+    "readLess": "Show Less",
+    "viewAll": "View All",
+    "noResults": "No results found. Try another search or category.",
+    "back": "Back",
+    "all": "All"
+  },
+  "home": {
+    "eyebrow": "Time machine online",
+    "title": "Every Era Has a Story. Every Story Has a Journey.",
+    "subtitle": "Step beyond the boundaries of time and discover the civilizations, personalities and events that shaped our world.",
+    "ctaExplore": "Explore History",
+    "ctaTimeline": "Discover the Timeline",
+    "stats": {
+      "periods": "Eras",
+      "events": "Events",
+      "people": "Personalities",
+      "civs": "Civilizations"
+    },
+    "periodsTitle": "Featured Historical Periods",
+    "periodsSub": "Six great eras, one continuous journey.",
+    "peopleTitle": "Popular Historical Personalities",
+    "peopleSub": "The minds and rulers who changed the course of history.",
+    "eventsTitle": "Important Historical Events",
+    "eventsSub": "Moments when the world turned.",
+    "civsTitle": "Discover Ancient Civilizations",
+    "civsSub": "From the Nile to the Cauvery, explore the cradles of culture.",
+    "factsTitle": "Interesting Historical Facts",
+    "facts": [
+      {
+        "title": "Older than the pyramids",
+        "text": "Cities of the Indus Valley had covered drains while many places in the world had none."
+      },
+      {
+        "title": "Lunar timekeeping",
+        "text": "Ancient calendars from Mesopotamia to Maya tracked the moon to plan harvests and festivals."
+      },
+      {
+        "title": "A temple of granite",
+        "text": "The Brihadeeswarar Temple's capstone is carved from a single granite block weighing many tonnes."
+      },
+      {
+        "title": "Ideas travel",
+        "text": "The Silk Road carried not only silk but mathematics, religions and inventions across continents."
+      }
+    ],
+    "ctaTitle": "Ready for your next journey?",
+    "ctaText": "Choose an era, search a name or follow the timeline from the first cities to the space age.",
+    "ctaButton": "Explore More"
+  },
+  "about": {
+    "title": "About TimeTrail",
+    "subtitle": "A digital time machine for curious minds.",
+    "whatTitle": "What is TimeTrail?",
+    "whatText": "TimeTrail is an interactive historical exploration platform that lets you travel across centuries, from the first river-valley cities to the modern age, through timelines, stories and personalities.",
+    "missionTitle": "Our Mission",
+    "missionText": "To make history vivid, accessible and multilingual, so that anyone can discover where we come from and why it matters.",
+    "whyTitle": "Why Exploring History Matters",
+    "whyText": "History explains the present. It teaches us how ideas, societies and technologies grow, and helps us make wiser choices for the future.",
+    "discoverTitle": "What Users Can Discover",
+    "discover": [
+      "Interactive timelines of six great eras",
+      "Profiles of influential personalities",
+      "Ancient civilizations and their legacies",
+      "Inventions, wars and cultural milestones"
+    ],
+    "visionTitle": "Our Vision",
+    "visionText": "A living, ever-growing archive of human stories, researched, verified and shared in many languages.",
+    "note": "Content on this site is temporary sample material and will be replaced with researched information.",
+    "creditsTitle": "Image credits",
+    "creditsNote": "Photographs and artworks are from Wikimedia Commons under the licences shown. For this site the images were cropped and converted to WebP. Attribution follows the information published on each source page; please check the linked page and licence before reusing an image. Items without a photo use built-in artwork.",
+    "creditAuthor": "Author",
+    "creditLicence": "Licence",
+    "creditSource": "Source",
+    "creditsShow": "Show all {count} image credits"
+  },
+  "timeline": {
+    "title": "The Great Timeline",
+    "subtitle": "Travel in chronological order. Select an era to see its story.",
+    "highlights": "Highlights",
+    "era": "Era",
+    "previous": "Previous era",
+    "next": "Next era",
+    "selected": "Selected era",
+    "relatedEvents": "Events in this era",
+    "legacy": "Lasting influence"
+  },
+  "explore": {
+    "title": "Explore History",
+    "subtitle": "Search and filter civilizations, events, personalities and more.",
+    "searchLabel": "Search history",
+    "searchPlaceholder": "Search by name, place or keyword",
+    "clear": "Clear search",
+    "results": "{count} results",
+    "categories": {
+      "all": "All",
+      "civilizations": "Ancient Civilizations",
+      "events": "Historical Events",
+      "personalities": "Famous Personalities",
+      "inventions": "Inventions & Discoveries",
+      "wars": "Wars & Empires",
+      "culture": "Art & Culture"
+    },
+    "reset": "Reset filters",
+    "listHeading": "Historical entries"
+  },
+  "auth": {
+    "email": "Email address",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "fullName": "Full name",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "remember": "Remember me",
+    "loginTitle": "Welcome back, traveller",
+    "loginSub": "Log in to continue your journey through time.",
+    "loginButton": "Login",
+    "noAccount": "New to TimeTrail?",
+    "registerLink": "Create an account",
+    "registerTitle": "Begin your journey",
+    "registerSub": "Create an account to save your path through history.",
+    "registerButton": "Create Account",
+    "haveAccount": "Already have an account?",
+    "loginLink": "Login",
+    "loginSuccess": "Frontend demo: login form is valid. No real authentication is performed.",
+    "registerSuccess": "Frontend demo: account form is valid. No account was created.",
+    "errors": {
+      "nameRequired": "Please enter your full name.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "passwordRequired": "Please enter your password.",
+      "passwordShort": "Password must be at least 8 characters.",
+      "passwordWeak": "Use letters and at least one number.",
+      "confirmRequired": "Please confirm your password.",
+      "confirmMismatch": "Passwords do not match."
+    },
+    "placeholders": {
+      "name": "Your full name",
+      "email": "name@example.com",
+      "password": "At least 8 characters",
+      "confirm": "Repeat your password"
+    }
+  },
+  "notFound": {
+    "title": "Lost in time",
+    "text": "This page does not exist in any era we know.",
+    "button": "Return to the present"
+  },
+  "footer": {
+    "text": "Travel through time, one story at a time.",
+    "explore": "Explore",
+    "account": "Account",
+    "rights": "TimeTrail. Sample content for demonstration."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content"
+  },
+  "modal": {
+    "close": "Close",
+    "legacy": "Lasting influence",
+    "credit": "Image credit",
+    "context": "Historical context",
+    "period": "Period",
+    "detail": "Details",
+    "source": "Source"
+  },
+  "journey": {
+    "title": "Your Journey Through History Begins Here.",
+    "subtitle": "Choose a civilization, step into another century and discover the events that shaped our world.",
+    "choose": "Choose a civilization",
+    "explore": "Explore Journey",
+    "exploreAria": "Explore the journey: {name}",
+    "milestones": "{count} milestones",
+    "milestone": "Milestone",
+    "of": "of",
+    "previous": "Previous",
+    "next": "Next",
+    "timeline": "Journey milestones",
+    "progress": "Journey progress",
+    "people": "People involved",
+    "significance": "Why it mattered",
+    "achievements": "Major achievements",
+    "overall": "Historical significance",
+    "related": "Related history",
+    "others": "Travel to another civilization",
+    "all": "All civilizations",
+    "notFound": "That journey could not be found. Please choose a civilization below.",
+    "travelling": "Travelling to",
+    "period": "Period",
+    "eventsLabel": "Journey details"
+  },
+  "worldMap": {
+    "title": "The World Map of History",
+    "subtitle": "See where each civilization arose, filter by historical period and travel into its journey.",
+    "filters": "Filter by historical period",
+    "allPeriods": "All periods",
+    "views": "Map view",
+    "viewWorld": "Whole world",
+    "viewOld": "Afro-Eurasia",
+    "viewEurope": "Europe and Mediterranean",
+    "mapLabel": "Interactive historical map. Each marker is a civilization; the list below offers the same choices.",
+    "marker": "{name}, {region}",
+    "showing": "{count} of {total} civilizations shown",
+    "panel": "Selected civilization",
+    "period": "Period",
+    "periods": "Periods",
+    "region": "Approximate region",
+    "explore": "Explore Journey",
+    "list": "Civilizations",
+    "listHint": "Choose a civilization to select it on the map.",
+    "timeline": "Historical timeline",
+    "timelineHint": "Step through the historical periods. Selecting a period shows the civilizations active in it.",
+    "prev": "Earlier period",
+    "next": "Later period",
+    "selectedPeriod": "Selected period",
+    "allSelected": "All periods are shown",
+    "note": "Shaded areas are approximate core regions, not borders. Period dates are approximate, and scholars draw these boundaries differently.",
+    "credit": "Map outlines: Natural Earth (public domain).",
+    "selected": "selected"
+  }
+}

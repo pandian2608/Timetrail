@@ -1,0 +1,272 @@
+{
+  "brand": {
+    "name": "TimeTrail",
+    "tagline": "Reise durch die Zeit. Entdecke unsere Geschichte."
+  },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen"
+  },
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "timeline": "Zeitleiste",
+    "explore": "Geschichte entdecken",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "menu": "Menü",
+    "language": "Sprache",
+    "main": "Hauptnavigation",
+    "journey": "Reise",
+    "worldMap": "Weltkarte"
+  },
+  "intro": {
+    "skip": "Intro überspringen",
+    "label": "Zeitmaschinen-Intro",
+    "activating": "Zeitmaschine wird aktiviert",
+    "arriving": "Ankunft",
+    "eras": [
+      {
+        "label": "Altes Ägypten",
+        "year": "2500 v. Chr."
+      },
+      {
+        "label": "Römisches Reich",
+        "year": "100 n. Chr."
+      },
+      {
+        "label": "Mittelalter",
+        "year": "1200 n. Chr."
+      },
+      {
+        "label": "Renaissance",
+        "year": "1500 n. Chr."
+      },
+      {
+        "label": "Industrielle Revolution",
+        "year": "1800 n. Chr."
+      },
+      {
+        "label": "Moderne",
+        "year": "2000 n. Chr."
+      }
+    ]
+  },
+  "common": {
+    "readMore": "Mehr lesen",
+    "readLess": "Weniger anzeigen",
+    "viewAll": "Alle ansehen",
+    "noResults": "Keine Ergebnisse gefunden. Versuche eine andere Suche oder Kategorie.",
+    "back": "Zurück",
+    "all": "Alle"
+  },
+  "home": {
+    "eyebrow": "Zeitmaschine online",
+    "title": "Jede Epoche hat eine Geschichte. Jede Geschichte hat eine Reise.",
+    "subtitle": "Überschreite die Grenzen der Zeit und entdecke die Zivilisationen, Persönlichkeiten und Ereignisse, die unsere Welt geprägt haben.",
+    "ctaExplore": "Geschichte entdecken",
+    "ctaTimeline": "Zeitleiste erkunden",
+    "stats": {
+      "periods": "Epochen",
+      "events": "Ereignisse",
+      "people": "Persönlichkeiten",
+      "civs": "Zivilisationen"
+    },
+    "periodsTitle": "Ausgewählte Epochen der Geschichte",
+    "periodsSub": "Sechs große Epochen, eine fortlaufende Reise.",
+    "peopleTitle": "Beliebte historische Persönlichkeiten",
+    "peopleSub": "Die Denker und Herrscher, die den Lauf der Geschichte veränderten.",
+    "eventsTitle": "Wichtige historische Ereignisse",
+    "eventsSub": "Momente, in denen sich die Welt wendete.",
+    "civsTitle": "Antike Zivilisationen entdecken",
+    "civsSub": "Vom Nil bis zur Kaveri – erkunde die Wiegen der Kultur.",
+    "factsTitle": "Interessante historische Fakten",
+    "facts": [
+      {
+        "title": "Älter als die Pyramiden",
+        "text": "Die Städte des Indus-Tals hatten überdachte Abwasserkanäle, während es sie vielerorts auf der Welt noch nicht gab."
+      },
+      {
+        "title": "Zeitrechnung nach dem Mond",
+        "text": "Antike Kalender von Mesopotamien bis zu den Maya folgten dem Mond, um Ernten und Feste zu planen."
+      },
+      {
+        "title": "Ein Tempel aus Granit",
+        "text": "Der Schlussstein des Brihadeeswarar-Tempels ist aus einem einzigen, viele Tonnen schweren Granitblock gehauen."
+      },
+      {
+        "title": "Ideen reisen",
+        "text": "Die Seidenstraße transportierte nicht nur Seide, sondern auch Mathematik, Religionen und Erfindungen über Kontinente hinweg."
+      }
+    ],
+    "ctaTitle": "Bereit für die nächste Reise?",
+    "ctaText": "Wähle eine Epoche, suche einen Namen oder folge der Zeitleiste von den ersten Städten bis zum Weltraumzeitalter.",
+    "ctaButton": "Mehr entdecken"
+  },
+  "about": {
+    "title": "Über TimeTrail",
+    "subtitle": "Eine digitale Zeitmaschine für neugierige Köpfe.",
+    "whatTitle": "Was ist TimeTrail?",
+    "whatText": "TimeTrail ist eine interaktive Plattform zur Erkundung der Geschichte. Mit Zeitleisten, Geschichten und Persönlichkeiten reist du durch die Jahrhunderte – von den ersten Flusstalstädten bis in die Gegenwart.",
+    "missionTitle": "Unsere Mission",
+    "missionText": "Geschichte lebendig, zugänglich und mehrsprachig zu machen, damit jeder entdecken kann, woher wir kommen und warum das wichtig ist.",
+    "whyTitle": "Warum Geschichte wichtig ist",
+    "whyText": "Geschichte erklärt die Gegenwart. Sie zeigt uns, wie Ideen, Gesellschaften und Technologien wachsen, und hilft uns, klügere Entscheidungen für die Zukunft zu treffen.",
+    "discoverTitle": "Was du entdecken kannst",
+    "discover": [
+      "Interaktive Zeitleisten von sechs großen Epochen",
+      "Porträts einflussreicher Persönlichkeiten",
+      "Antike Zivilisationen und ihr Erbe",
+      "Erfindungen, Kriege und kulturelle Meilensteine"
+    ],
+    "visionTitle": "Unsere Vision",
+    "visionText": "Ein lebendiges, stetig wachsendes Archiv menschlicher Geschichten – recherchiert, geprüft und in vielen Sprachen geteilt.",
+    "note": "Die Inhalte dieser Website sind vorläufiges Beispielmaterial und werden später durch recherchierte Informationen ersetzt.",
+    "creditsTitle": "Bildnachweise",
+    "creditsNote": "Fotografien und Kunstwerke stammen von Wikimedia Commons unter den angegebenen Lizenzen. Für diese Website wurden die Bilder zugeschnitten und in WebP umgewandelt. Die Namensnennung folgt den Angaben auf der jeweiligen Quellseite; bitte prüfe die verlinkte Seite und Lizenz, bevor du ein Bild weiterverwendest. Einträge ohne Foto verwenden eine integrierte Grafik.",
+    "creditAuthor": "Urheber",
+    "creditLicence": "Lizenz",
+    "creditSource": "Quelle",
+    "creditsShow": "Alle {count} Bildnachweise anzeigen"
+  },
+  "timeline": {
+    "title": "Die große Zeitleiste",
+    "subtitle": "Reise in chronologischer Reihenfolge. Wähle eine Epoche, um ihre Geschichte zu sehen.",
+    "highlights": "Höhepunkte",
+    "era": "Epoche",
+    "previous": "Vorherige Epoche",
+    "next": "Nächste Epoche",
+    "selected": "Gewählte Epoche",
+    "relatedEvents": "Ereignisse dieser Epoche",
+    "legacy": "Nachhaltiger Einfluss"
+  },
+  "explore": {
+    "title": "Geschichte entdecken",
+    "subtitle": "Suche und filtere Zivilisationen, Ereignisse, Persönlichkeiten und mehr.",
+    "searchLabel": "Geschichte durchsuchen",
+    "searchPlaceholder": "Nach Name, Ort oder Stichwort suchen",
+    "clear": "Suche löschen",
+    "results": "{count} Ergebnisse",
+    "categories": {
+      "all": "Alle",
+      "civilizations": "Antike Zivilisationen",
+      "events": "Historische Ereignisse",
+      "personalities": "Berühmte Persönlichkeiten",
+      "inventions": "Erfindungen & Entdeckungen",
+      "wars": "Kriege & Reiche",
+      "culture": "Kunst & Kultur"
+    },
+    "reset": "Filter zurücksetzen",
+    "listHeading": "Historische Einträge"
+  },
+  "auth": {
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "fullName": "Vollständiger Name",
+    "placeholders": {
+      "name": "Vor- und Nachname",
+      "email": "name@beispiel.de",
+      "password": "Mindestens 8 Zeichen",
+      "confirm": "Passwort wiederholen"
+    },
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort verbergen",
+    "remember": "Angemeldet bleiben",
+    "loginTitle": "Willkommen zurück, Reisender",
+    "loginSub": "Melde dich an, um deine Reise durch die Zeit fortzusetzen.",
+    "loginButton": "Anmelden",
+    "noAccount": "Neu bei TimeTrail?",
+    "registerLink": "Konto erstellen",
+    "registerTitle": "Beginne deine Reise",
+    "registerSub": "Erstelle ein Konto, um deinen Weg durch die Geschichte zu speichern.",
+    "registerButton": "Konto erstellen",
+    "haveAccount": "Du hast bereits ein Konto?",
+    "loginLink": "Anmelden",
+    "loginSuccess": "Frontend-Demo: Das Anmeldeformular ist gültig. Es findet keine echte Authentifizierung statt.",
+    "registerSuccess": "Frontend-Demo: Das Formular ist gültig. Es wurde kein Konto erstellt.",
+    "errors": {
+      "nameRequired": "Bitte gib deinen vollständigen Namen ein.",
+      "emailRequired": "Bitte gib deine E-Mail-Adresse ein.",
+      "emailInvalid": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "passwordRequired": "Bitte gib dein Passwort ein.",
+      "passwordShort": "Das Passwort muss mindestens 8 Zeichen lang sein.",
+      "passwordWeak": "Verwende Buchstaben und mindestens eine Ziffer.",
+      "confirmRequired": "Bitte bestätige dein Passwort.",
+      "confirmMismatch": "Die Passwörter stimmen nicht überein."
+    }
+  },
+  "notFound": {
+    "title": "In der Zeit verloren",
+    "text": "Diese Seite existiert in keiner Epoche, die wir kennen.",
+    "button": "Zurück in die Gegenwart"
+  },
+  "footer": {
+    "text": "Reise durch die Zeit, eine Geschichte nach der anderen.",
+    "explore": "Entdecken",
+    "account": "Konto",
+    "rights": "TimeTrail. Beispielinhalte zu Demonstrationszwecken."
+  },
+  "modal": {
+    "close": "Schließen",
+    "legacy": "Nachhaltiger Einfluss",
+    "credit": "Bildnachweis",
+    "context": "Historischer Kontext",
+    "period": "Epoche",
+    "detail": "Details",
+    "source": "Quelle"
+  },
+  "journey": {
+    "title": "Hier beginnt Ihre Reise durch die Geschichte.",
+    "subtitle": "Wählen Sie eine Zivilisation, treten Sie in ein anderes Jahrhundert ein und entdecken Sie die Ereignisse, die unsere Welt geformt haben.",
+    "choose": "Zivilisation auswählen",
+    "explore": "Reise erkunden",
+    "exploreAria": "Reise erkunden: {name}",
+    "milestones": "{count} Meilensteine",
+    "milestone": "Meilenstein",
+    "of": "von",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "timeline": "Meilensteine der Reise",
+    "progress": "Reisefortschritt",
+    "people": "Beteiligte Personen",
+    "significance": "Warum es wichtig war",
+    "achievements": "Wichtige Errungenschaften",
+    "overall": "Historische Bedeutung",
+    "related": "Verwandte Geschichte",
+    "others": "Zu einer anderen Zivilisation reisen",
+    "all": "Alle Zivilisationen",
+    "notFound": "Diese Reise wurde nicht gefunden. Bitte wählen Sie unten eine Zivilisation.",
+    "travelling": "Reise nach",
+    "period": "Zeitraum",
+    "eventsLabel": "Details zur Reise"
+  },
+  "worldMap": {
+    "title": "Die Weltkarte der Geschichte",
+    "subtitle": "Sehen Sie, wo jede Zivilisation entstand, filtern Sie nach Epoche und reisen Sie in ihre Geschichte.",
+    "filters": "Nach Epoche filtern",
+    "allPeriods": "Alle Epochen",
+    "views": "Kartenansicht",
+    "viewWorld": "Ganze Welt",
+    "viewOld": "Afro-Eurasien",
+    "viewEurope": "Europa und Mittelmeer",
+    "mapLabel": "Interaktive historische Karte. Jede Markierung steht für eine Zivilisation; die Liste darunter bietet dieselbe Auswahl.",
+    "marker": "{name}, {region}",
+    "showing": "{count} von {total} Zivilisationen angezeigt",
+    "panel": "Ausgewählte Zivilisation",
+    "period": "Epoche",
+    "periods": "Epochen",
+    "region": "Ungefähre Region",
+    "explore": "Reise erkunden",
+    "list": "Zivilisationen",
+    "listHint": "Wählen Sie eine Zivilisation, um sie auf der Karte zu markieren.",
+    "timeline": "Historische Zeitleiste",
+    "timelineHint": "Gehen Sie die Epochen durch. Die Auswahl einer Epoche zeigt die darin aktiven Zivilisationen.",
+    "prev": "Frühere Epoche",
+    "next": "Spätere Epoche",
+    "selectedPeriod": "Ausgewählte Epoche",
+    "allSelected": "Alle Epochen werden angezeigt",
+    "note": "Schattierte Flächen sind ungefähre Kernregionen, keine Grenzen. Die Zeitangaben sind ungefähr, und Fachleute ziehen diese Grenzen unterschiedlich.",
+    "credit": "Kartenumrisse: Natural Earth (gemeinfrei).",
+    "selected": "ausgewählt"
+  }
+}

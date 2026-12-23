@@ -1,0 +1,170 @@
+/* =========================================================
+   TimeTrail – time machine intro, portal and transitions
+   Everything in the intro animates transform or opacity only, so it runs on the compositor and
+   never forces style recalculation, layout or repaint per frame. (The previous version animated a
+   registered, inherited custom property (--hole) that drove two masks, a clip-path and the size of an
+   element; that restyled the whole intro subtree and repainted full-screen layers every frame.)
+   ========================================================= */
+
+/* ---------- Intro shell ---------- */
+.tm-intro {
+  --hole-size: min(34vmin, 250px); /* overwritten inline with the measured radius */
+  --expand: 4;
+  position: fixed; inset: 0; z-index: 1000; overflow: hidden; color: var(--tt-text);
+  contain: layout paint; background: #03060d;
+}
+.tm-intro[data-phase='arrive'] { animation: introOut 0.3s linear 0.62s both; }
+
+.tm-dark, .tm-particles { position: absolute; inset: 0; }
+.tm-dark {
+  background:
+    radial-gradient(700px 420px at 50% 45%, rgba(50, 141, 255, 0.16), transparent 70%),
+    radial-gradient(500px 360px at 70% 70%, rgba(214, 173, 96, 0.1), transparent 70%),
+    #03060d;
+}
+.tm-particles { pointer-events: none; }
+.tm-particles i { position: absolute; inset: 0; opacity: 0; animation: floatUp linear infinite; will-change: transform, opacity; }
+
+/* The portal aperture: a fixed-size circle that is scaled, never resized. It is warmed up (rasterised)
+   invisibly during the clock stage so it does not hitch when it opens. */
+.tm-disc, .tm-hole-ring {
+  position: absolute; left: 50%; top: 50%; border-radius: 50%; pointer-events: none;
+  width: calc(var(--hole-size) * 2); height: calc(var(--hole-size) * 2); margin: calc(var(--hole-size) * -1) 0 0 calc(var(--hole-size) * -1);
+  opacity: 0.01; transform: scale(1); will-change: transform, opacity;
+}
+.tm-disc { overflow: hidden; contain: strict; }
+.tm-hole-ring {
+  border: 2px solid var(--tt-gold);
+  box-shadow: 0 0 24px var(--tt-gold), 0 0 56px rgba(50, 141, 255, 0.7), inset 0 0 24px rgba(50, 141, 255, 0.55);
+}
+.tm-intro[data-phase='portal'] .tm-disc, .tm-intro[data-phase='portal'] .tm-hole-ring { animation: apertureOpen 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.tm-intro[data-phase='tunnel'] .tm-disc, .tm-intro[data-phase='tunnel'] .tm-hole-ring { opacity: 1; }
+.tm-intro[data-phase='arrive'] .tm-disc, .tm-intro[data-phase='arrive'] .tm-hole-ring { opacity: 1; animation: apertureExpand 0.62s cubic-bezier(0.55, 0, 0.35, 1) both; }
+.tm-intro[data-phase='arrive'] .tm-hole-ring { animation-name: apertureExpand, ringFade; animation-duration: 0.62s, 0.3s; animation-delay: 0s, 0.3s; }
+
+/* ---------- Stage: clock + era label ---------- */
+.tm-stage {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.4rem;
+  transition: transform 0.7s cubic-bezier(0.6, 0, 0.8, 0.4), opacity 0.5s;
+}
+.tm-intro[data-phase='portal'] .tm-stage,
+.tm-intro[data-phase='tunnel'] .tm-stage,
+.tm-intro[data-phase='arrive'] .tm-stage { transform: scale(0.25); opacity: 0; }
+
+.tm-clock { --size: min(66vmin, 340px); position: relative; width: var(--size); height: var(--size); animation: clockIn 0.8s ease-out both; }
+.tm-clock__glow {
+  position: absolute; inset: -22%; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(214, 173, 96, 0.28) 0 38%, rgba(50, 141, 255, 0.18) 52%, transparent 70%);
+  animation: glowPulse 2.4s ease-in-out infinite;
+}
+.tm-layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.tm-clock__face { fill: rgba(8, 13, 25, 0.85); }
+.tm-spin { opacity: 0.5; will-change: transform; transform-origin: 50% 50%; }
+.tm-clock.is-live .tm-spin { opacity: 1; transition: opacity 0.6s; }
+.tm-clock.is-live .tm-spin--outer { animation: spin 2.4s linear infinite; }
+.tm-clock.is-live .tm-spin--mid { animation: spin 1.6s linear infinite reverse; }
+.tm-clock.is-live .tm-spin--inner { animation: spin 3s linear infinite; }
+.tm-clock.is-live .tm-spin--hour { animation: spin 2.4s linear infinite; }
+.tm-clock.is-live .tm-spin--minute { animation: spin 0.8s linear infinite; }
+.tm-clock.is-live .tm-spin--second { animation: spin 0.4s linear infinite reverse; }
+
+.tm-clock__years { position: absolute; inset: 0; pointer-events: none; }
+.tm-clock__years span {
+  position: absolute; left: 50%; top: 50%; opacity: 0; font-family: var(--font-display); font-size: clamp(0.7rem, 2.4vmin, 0.95rem);
+  color: var(--tt-gold); letter-spacing: 0.08em; white-space: nowrap; text-shadow: 0 0 10px rgba(214, 173, 96, 0.8);
+  transform: translate(-50%, -50%) rotate(var(--a)) translateY(calc(var(--size) * -0.66)) rotate(calc(var(--a) * -1));
+}
+.tm-clock.is-live .tm-clock__years span { animation: yearGlow 2.6s ease-in-out var(--d) infinite; }
+
+.tm-era { text-align: center; min-height: 4.6rem; animation: eraIn 0.45s both; }
+.tm-era__year { display: block; font-family: var(--font-display); font-size: clamp(2rem, 8vmin, 3.6rem); color: var(--tt-gold); text-shadow: 0 0 24px rgba(214, 173, 96, 0.7); line-height: 1.1; }
+.tm-era__label { display: block; letter-spacing: 0.3em; text-transform: uppercase; font-size: clamp(0.7rem, 2.2vmin, 0.9rem); color: var(--tt-electric); }
+
+.tm-skip {
+  position: absolute; right: max(1rem, env(safe-area-inset-right)); bottom: max(1.2rem, env(safe-area-inset-bottom)); z-index: 5;
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.6rem 1.2rem;
+  border-radius: 999px; border: 1px solid rgba(214, 173, 96, 0.6); background: rgba(8, 13, 25, 0.86); color: var(--tt-text);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.tm-skip:hover { background: rgba(214, 173, 96, 0.2); box-shadow: 0 0 24px rgba(214, 173, 96, 0.4); }
+
+.tm-intro--reduced { display: grid; place-items: center; background: #03060d; animation: fadeIn 0.4s both; }
+.tm-reduced__brand { font-family: var(--font-display); font-size: clamp(2rem, 8vw, 3.5rem); color: var(--tt-text); margin: 0; }
+.tm-reduced__brand b { color: var(--tt-gold); font-weight: 600; }
+
+/* ---------- Time portal (reusable) ---------- */
+.portal {
+  --speed: 1.8s;
+  --pd: 110vmax;  /* ring diameter */
+  --orb: 70vmin;  /* orbit diameter */
+  --core: 22vmin; /* core diameter */
+  position: absolute; inset: 0; overflow: hidden; contain: strict;
+  background: radial-gradient(circle at 50% 50%, #010208 0%, #07142b 45%, #0b1d40 100%);
+}
+/* Inside the intro aperture everything is sized from the aperture, so layers stay small. */
+.tm-disc .portal { --pd: calc(var(--hole-size) * 4.4); --orb: calc(var(--hole-size) * 1.9); --core: calc(var(--hole-size) * 0.9); }
+/* Held (paused) until the portal stage so the rings start from their first frame. */
+.portal--hold * { animation-play-state: paused; }
+.portal__glow { position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(214, 173, 96, 0.35), transparent 38%); }
+.portal__spokes {
+  position: absolute; left: 50%; top: 50%; width: calc(var(--pd) * 1.5); height: calc(var(--pd) * 1.5); margin: calc(var(--pd) * -0.75) 0 0 calc(var(--pd) * -0.75);
+  background: repeating-conic-gradient(from 0deg, transparent 0 7deg, rgba(50, 141, 255, 0.22) 7deg 7.7deg, transparent 7.7deg 15deg);
+  -webkit-mask-image: radial-gradient(circle, transparent 3%, #000 30%, transparent 70%);
+  mask-image: radial-gradient(circle, transparent 3%, #000 30%, transparent 70%);
+  animation: spin 14s linear infinite; will-change: transform;
+}
+.portal__ring {
+  position: absolute; left: 50%; top: 50%; width: var(--pd); height: var(--pd); margin: calc(var(--pd) * -0.5) 0 0 calc(var(--pd) * -0.5); border-radius: 50%;
+  border: 3px solid var(--tt-electric); opacity: 0; transform: scale(0.02); will-change: transform, opacity;
+  animation: ringFlow calc(var(--speed) * 1.6) cubic-bezier(0.5, 0, 0.9, 0.6) infinite;
+  animation-delay: calc(var(--i) * var(--speed) * 1.6 / var(--n) * -1);
+}
+.portal__ring--blue { border-color: var(--tt-electric); box-shadow: 0 0 18px var(--tt-electric), inset 0 0 18px var(--tt-electric); }
+.portal__ring--gold { border-color: var(--tt-gold); box-shadow: 0 0 18px var(--tt-gold), inset 0 0 18px rgba(214, 173, 96, 0.6); }
+.portal__year {
+  position: absolute; left: 50%; top: 50%; rotate: var(--a); opacity: 0; font-family: var(--font-display); color: var(--tt-gold);
+  text-shadow: 0 0 14px rgba(214, 173, 96, 0.9); animation: yearFly calc(var(--speed) * 2.4) ease-in infinite;
+  animation-delay: calc(var(--i) * var(--speed) * 0.4 * -1); font-size: clamp(0.9rem, 3vmin, 1.4rem); white-space: nowrap;
+}
+.portal__year i { display: block; font-style: normal; rotate: calc(var(--a) * -1); }
+.portal__orbit { position: absolute; left: 50%; top: 50%; width: var(--orb); height: var(--orb); margin: calc(var(--orb) * -0.5) 0 0 calc(var(--orb) * -0.5); opacity: 0.8; animation: spin 7s linear infinite; will-change: transform; }
+.portal__core {
+  position: absolute; left: 50%; top: 50%; width: var(--core); height: var(--core); margin: calc(var(--core) * -0.5) 0 0 calc(var(--core) * -0.5); border-radius: 50%;
+  background: radial-gradient(circle, #fff 0%, rgba(255, 233, 180, 0.9) 18%, rgba(50, 141, 255, 0.4) 55%, transparent 72%);
+  animation: corePulse 1.4s ease-in-out infinite;
+}
+
+/* ---------- Internal navigation transition ---------- */
+.tm-transition { position: fixed; inset: 0; z-index: 900; pointer-events: none; animation: transitionVeil 0.8s ease-in-out both; }
+
+.page--enter { animation: pageIn 0.5s 0.22s both; }
+
+/* ---------- Keyframes ---------- */
+@keyframes apertureOpen { from { opacity: 1; transform: scale(0.02); } to { opacity: 1; transform: scale(1); } }
+@keyframes apertureExpand { from { transform: scale(1); } to { transform: scale(var(--expand)); } }
+@keyframes ringFade { to { opacity: 0; } }
+@keyframes introOut { to { opacity: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes clockIn { from { opacity: 0.3; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+@keyframes glowPulse { 0%, 100% { opacity: 0.7; transform: scale(0.97); } 50% { opacity: 1; transform: scale(1.03); } }
+@keyframes eraIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes yearGlow { 0%, 100% { opacity: 0; } 35%, 65% { opacity: 0.9; } }
+@keyframes floatUp { 0% { opacity: 0; transform: translateY(20px); } 30%, 70% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-80px); } }
+@keyframes ringFlow { 0% { transform: scale(0.02); opacity: 0; } 15% { opacity: 0.95; } 100% { transform: scale(1); opacity: 0; } }
+@keyframes yearFly { 0% { transform: translateY(0) scale(0.3); opacity: 0; } 20% { opacity: 0.9; } 100% { transform: translateY(calc(var(--pd) * -0.47)) scale(1.8); opacity: 0; } }
+@keyframes corePulse { 0%, 100% { transform: scale(0.9); opacity: 0.85; } 50% { transform: scale(1.15); opacity: 1; } }
+@keyframes transitionVeil { 0% { opacity: 0; } 30%, 55% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes pageIn { from { opacity: 0; transform: scale(0.985); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- Mobile tuning ---------- */
+@media (max-width: 640px) {
+  .portal__spokes { display: none; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .tm-transition { display: none; }
+}

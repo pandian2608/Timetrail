@@ -1,0 +1,233 @@
+{
+  "period-modern": {
+    "file": "NASA-Apollo8-Dec24-Earthrise.jpg",
+    "author": "NASA/Bill Anders",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+  },
+  "civ-egypt": {
+    "file": "All Gizah Pyramids.jpg",
+    "author": "Ricardo Liberato",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  },
+  "period-renaissance": {
+    "file": "\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+    "author": "Raphael",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+  },
+  "civ-greece": {
+    "file": "Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill.jpg",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg"
+  },
+  "period-medieval": {
+    "file": "Krak des Chevaliers.jpg",
+    "author": "Bayan almaarawi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers.jpg"
+  },
+  "civ-indus": {
+    "file": "Great Bath of Mohenjo-daro.jpg",
+    "author": "Soban",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Bath_of_Mohenjo-daro.jpg"
+  },
+  "civ-mesopotamia": {
+    "file": "Ziggurat of Ur.jpg",
+    "author": "Amjedha95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur.jpg"
+  },
+  "period-classical": {
+    "file": "Roman Forum looking East panorama.jpg",
+    "author": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_Forum_looking_East_panorama.jpg"
+  },
+  "period-ancient": {
+    "file": "Great Sphinx of Giza (أبو الهول).jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg"
+  },
+  "period-industrial": {
+    "file": "The Iron Bridge.jpg",
+    "author": "Matt From London",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Iron_Bridge.jpg"
+  },
+  "event-magna-carta": {
+    "file": "Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+    "author": "Barons and King John of England (original document); image uploaded by Earthsound",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg"
+  },
+  "event-voyage": {
+    "file": "Landing of Columbus (2).jpg",
+    "author": "John Vanderlyn",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2).jpg"
+  },
+  "civ-maya": {
+    "file": "Chichen Itza 3.jpg",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+  },
+  "event-parthenon": {
+    "file": "The Parthenon in Athens.jpg",
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+  },
+  "civ-chola": {
+    "file": "Airavatesvara Temple.jpg",
+    "author": "Gughanbose",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Airavatesvara_Temple.jpg"
+  },
+  "event-printing": {
+    "file": "Sala Gutenberg del museu de la Impremta i de les Arts Gràfiques.JPG",
+    "author": "Joanbanjo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sala_Gutenberg_del_museu_de_la_Impremta_i_de_les_Arts_Gr%C3%A0fiques.JPG"
+  },
+  "event-qin": {
+    "file": "Terracotta Army, View of Pit 1.jpg",
+    "author": "Jmhullot",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg"
+  },
+  "event-brihadeeswarar": {
+    "file": "Thanjavur Brihadeeswarar Temple.jpg",
+    "author": "V Adithya Kamath",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thanjavur_Brihadeeswarar_Temple.jpg"
+  },
+  "event-principia": {
+    "file": "Newton - Principia (1687), title, p. 5, cropped.jpg",
+    "author": "Isaac Newton",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Newton_-_Principia_(1687),_title,_p._5,_cropped.jpg"
+  },
+  "civ-rome": {
+    "file": "Colosseo 2020.jpg",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+  },
+  "person-leonardo": {
+    "file": "Mona Lisa.jpg",
+    "author": "Leonardo da Vinci",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa.jpg"
+  },
+  "event-revolution": {
+    "file": "Prise de la Bastille.jpg",
+    "author": "Jean-Pierre Houël",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg"
+  },
+  "event-steam": {
+    "file": "Maquina vapor Watt ETSIIM.jpg",
+    "author": "Nicolás Pérez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg"
+  },
+  "person-cleopatra": {
+    "file": "Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+    "author": "Louis le Grand",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+  },
+  "event-moon": {
+    "file": "Aldrin Apollo 11 original.jpg",
+    "author": "Neil Armstrong",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+  },
+  "event-independence": {
+    "file": "Red Fort in Delhi 03-2016 img3.jpg",
+    "author": "A.Savin",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Fort_in_Delhi_03-2016_img3.jpg"
+  },
+  "person-ashoka": {
+    "file": "Lion Capital of Ashoka 3.jpg",
+    "author": "Apurv013",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lion_Capital_of_Ashoka_3.jpg"
+  },
+  "person-newton": {
+    "file": "Portrait of Sir Isaac Newton, 1689 (brightened).jpg",
+    "author": "Godfrey Kneller",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg"
+  },
+  "event-waterloo": {
+    "file": "George Jones (1786-1869) - The Battle of Waterloo - NMW A 491 - National Museum Cardiff.jpg",
+    "author": "George Jones",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_The_Battle_of_Waterloo_-_NMW_A_491_-_National_Museum_Cardiff.jpg"
+  },
+  "person-thiruvalluvar": {
+    "file": "Kanyakumari thiruvalluvar statue 2020.jpg",
+    "author": "Casual clicks",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanyakumari_thiruvalluvar_statue_2020.jpg"
+  },
+  "person-curie": {
+    "file": "Marie Curie c. 1920s.jpg",
+    "author": "Henri Manuel",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+  },
+  "person-gandhi": {
+    "file": "Mahatma-Gandhi, studio, 1931.jpg",
+    "author": "Elliott & Fry",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+  },
+  "hero": {
+    "file": "All Gizah Pyramids.jpg",
+    "author": "Ricardo Liberato",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  }
+}

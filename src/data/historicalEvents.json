@@ -1,0 +1,392 @@
+[
+  {
+    "id": "parthenon",
+    "category": "culture",
+    "period": "classical",
+    "dates": {
+      "en": "447 BC",
+      "ta": "கி.மு. 447",
+      "de": "447 v. Chr.",
+      "hi": "447 ई.पू."
+    },
+    "image": "event-parthenon",
+    "title": {
+      "en": "Parthenon Construction Begins",
+      "ta": "பார்த்தினான் கட்டுமானம் தொடக்கம்",
+      "de": "Baubeginn des Parthenon",
+      "hi": "पार्थेनन का निर्माण आरंभ"
+    },
+    "summary": {
+      "en": "Athens commissions a marble temple that becomes a lasting symbol of classical art and democracy.",
+      "ta": "ஏதென்ஸ் ஒரு பளிங்குக் கோயிலைக் கட்டத் தொடங்கியது; அது செவ்வியல் கலை, ஜனநாயகத்தின் அடையாளமாக நிலைத்தது.",
+      "de": "Athen lässt einen Marmortempel errichten, der zum dauerhaften Symbol klassischer Kunst und Demokratie wird.",
+      "hi": "एथेंस एक संगमरमर का मंदिर बनवाता है, जो शास्त्रीय कला और लोकतंत्र का स्थायी प्रतीक बन जाता है।"
+    },
+    "details": {
+      "en": "Designed by Ictinus and Callicrates with sculptures by Phidias, the temple honours the goddess Athena.",
+      "ta": "இக்டினஸ், காலிகிரேட்டஸ் வடிவமைத்து, பிடியாஸ் சிற்பங்களுடன் அதீனா தெய்வத்தைப் போற்றும் கோயில் இது.",
+      "de": "Entworfen von Iktinos und Kallikrates, mit Skulpturen von Phidias, ehrt der Tempel die Göttin Athene.",
+      "hi": "इक्टिनस और कैलिक्रेटीज़ द्वारा रूपांकित तथा फ़िडियास की मूर्तियों से सज्जित यह मंदिर देवी एथीना को समर्पित है।"
+    }
+  },
+  {
+    "id": "qin",
+    "category": "wars",
+    "period": "classical",
+    "dates": {
+      "en": "221 BC",
+      "ta": "கி.மு. 221",
+      "de": "221 v. Chr.",
+      "hi": "221 ई.पू."
+    },
+    "image": "event-qin",
+    "title": {
+      "en": "Qin Unifies China",
+      "ta": "சின் வம்சம் சீனாவை ஒருங்கிணைத்தது",
+      "de": "Qin einigt China",
+      "hi": "छिन द्वारा चीन का एकीकरण"
+    },
+    "summary": {
+      "en": "Qin Shi Huang unites warring states, standardising writing, currency and measures.",
+      "ta": "சின் ஷி ஹுவாங் போரிடும் நாடுகளை இணைத்து எழுத்து, நாணயம், அளவைகளை ஒரே தரமாக்கினார்.",
+      "de": "Qin Shihuangdi eint die verfeindeten Staaten und vereinheitlicht Schrift, Währung und Maße.",
+      "hi": "छिन शी हुआंग आपस में लड़ते राज्यों को एक करता है और लेखन, मुद्रा तथा माप को मानकीकृत करता है।"
+    },
+    "details": {
+      "en": "The first emperor's tomb, guarded by thousands of terracotta soldiers, still amazes archaeologists.",
+      "ta": "ஆயிரக்கணக்கான சுடுமண் வீரர்கள் காக்கும் முதல் பேரரசரின் கல்லறை இன்றும் தொல்லியலாளர்களை வியக்க வைக்கிறது.",
+      "de": "Das Grab des ersten Kaisers, bewacht von Tausenden Terrakotta-Soldaten, erstaunt Archäologen bis heute.",
+      "hi": "हज़ारों मिट्टी के सैनिकों से सुरक्षित प्रथम सम्राट का मकबरा आज भी पुरातत्वविदों को चकित करता है।"
+    }
+  },
+  {
+    "id": "rome-fall",
+    "category": "wars",
+    "period": "middle-ages",
+    "dates": {
+      "en": "476 AD",
+      "ta": "கி.பி. 476",
+      "de": "476 n. Chr.",
+      "hi": "476 ई."
+    },
+    "image": "event-rome-fall",
+    "title": {
+      "en": "Fall of the Western Roman Empire",
+      "ta": "மேற்கு ரோமப் பேரரசின் வீழ்ச்சி",
+      "de": "Untergang des Weströmischen Reiches",
+      "hi": "पश्चिमी रोमन साम्राज्य का पतन"
+    },
+    "summary": {
+      "en": "The last western emperor is deposed, traditionally marking the start of the Middle Ages.",
+      "ta": "கடைசி மேற்கு பேரரசர் பதவி நீக்கப்பட்டார்; இது இடைக்காலத்தின் தொடக்கமாகக் கருதப்படுகிறது.",
+      "de": "Der letzte westliche Kaiser wird abgesetzt – traditionell der Beginn des Mittelalters.",
+      "hi": "अंतिम पश्चिमी सम्राट को पदच्युत किया जाता है, जिसे परंपरागत रूप से मध्यकाल की शुरुआत माना जाता है।"
+    },
+    "details": {
+      "en": "Economic strain, political division and migrations weakened Rome long before the final collapse.",
+      "ta": "இறுதி வீழ்ச்சிக்கு முன்பே பொருளாதார நெருக்கடி, அரசியல் பிளவு, இடப்பெயர்வுகள் ரோமை பலவீனப்படுத்தின.",
+      "de": "Wirtschaftliche Belastung, politische Spaltung und Völkerwanderungen schwächten Rom lange vor dem endgültigen Zusammenbruch.",
+      "hi": "अंतिम पतन से बहुत पहले आर्थिक दबाव, राजनीतिक विभाजन और जनजातीय प्रवासों ने रोम को कमज़ोर कर दिया था।"
+    }
+  },
+  {
+    "id": "brihadeeswarar",
+    "category": "culture",
+    "period": "middle-ages",
+    "dates": {
+      "en": "1010 AD",
+      "ta": "கி.பி. 1010",
+      "de": "1010 n. Chr.",
+      "hi": "1010 ई."
+    },
+    "image": "event-brihadeeswarar",
+    "title": {
+      "en": "Brihadeeswarar Temple Completed",
+      "ta": "பிரகதீஸ்வரர் கோயில் நிறைவு",
+      "de": "Fertigstellung des Brihadeeswarar-Tempels",
+      "hi": "बृहदीश्वर मंदिर का निर्माण पूर्ण"
+    },
+    "summary": {
+      "en": "Raja Raja Chola I completes a towering granite temple at Thanjavur, a masterpiece of Chola architecture.",
+      "ta": "முதலாம் ராஜராஜ சோழன் தஞ்சாவூரில் உயர்ந்த கருங்கல் கோயிலை நிறைவு செய்தார்; இது சோழர் கட்டிடக்கலையின் சிகரம்.",
+      "de": "Raja Raja Chola I. vollendet in Thanjavur einen hoch aufragenden Granittempel, ein Meisterwerk der Chola-Architektur.",
+      "hi": "राजराजा चोल प्रथम तंजावुर में ग्रेनाइट का ऊँचा मंदिर पूर्ण करते हैं, जो चोल स्थापत्य की उत्कृष्ट कृति है।"
+    },
+    "details": {
+      "en": "Its vimana rises about 66 metres, and the temple is a UNESCO World Heritage Site.",
+      "ta": "இதன் விமானம் சுமார் 66 மீட்டர் உயரம்; இக்கோயில் யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னம்.",
+      "de": "Sein Vimana ragt rund 66 Meter empor, und der Tempel gehört zum UNESCO-Welterbe.",
+      "hi": "इसका विमान लगभग 66 मीटर ऊँचा है और यह मंदिर यूनेस्को विश्व धरोहर स्थल है।"
+    }
+  },
+  {
+    "id": "magna-carta",
+    "category": "events",
+    "period": "middle-ages",
+    "dates": {
+      "en": "1215 AD",
+      "ta": "கி.பி. 1215",
+      "de": "1215 n. Chr.",
+      "hi": "1215 ई."
+    },
+    "image": "event-magna-carta",
+    "title": {
+      "en": "Magna Carta Sealed",
+      "ta": "மேக்னா கார்ட்டா கையொப்பம்",
+      "de": "Besiegelung der Magna Carta",
+      "hi": "मैग्ना कार्टा पर मुहर"
+    },
+    "summary": {
+      "en": "King John accepts limits on royal power, an early step toward constitutional government.",
+      "ta": "மன்னர் ஜான் அரச அதிகாரத்திற்கு வரம்புகளை ஏற்றார்; இது அரசியலமைப்பு ஆட்சியை நோக்கிய ஆரம்ப அடி.",
+      "de": "König Johann akzeptiert Grenzen der königlichen Macht – ein früher Schritt zur verfassungsmäßigen Regierung.",
+      "hi": "राजा जॉन शाही शक्ति पर सीमाएँ स्वीकार करता है, जो संवैधानिक शासन की ओर पहला कदम था।"
+    },
+    "details": {
+      "en": "The charter established that even a king is subject to law, an idea echoed in later constitutions.",
+      "ta": "மன்னனும் சட்டத்திற்கு உட்பட்டவர் என்ற கருத்தை இது நிறுவியது; பிற்கால அரசியலமைப்புகளில் இது எதிரொலித்தது.",
+      "de": "Die Urkunde legte fest, dass auch ein König dem Gesetz unterworfen ist – ein Gedanke, der in späteren Verfassungen widerhallt.",
+      "hi": "इस अधिकार-पत्र ने स्थापित किया कि राजा भी कानून के अधीन है, यह विचार बाद के संविधानों में गूँजा।"
+    }
+  },
+  {
+    "id": "printing",
+    "category": "inventions",
+    "period": "renaissance",
+    "dates": {
+      "en": "c. 1440 AD",
+      "ta": "கி.பி. 1440 அளவில்",
+      "de": "ca. 1440 n. Chr.",
+      "hi": "लगभग 1440 ई."
+    },
+    "image": "event-printing",
+    "title": {
+      "en": "Movable-Type Printing Press",
+      "ta": "அசையும் அச்சு இயந்திரம்",
+      "de": "Buchdruck mit beweglichen Lettern",
+      "hi": "चल टाइप मुद्रण यंत्र"
+    },
+    "summary": {
+      "en": "Johannes Gutenberg's press makes books affordable and speeds the spread of knowledge.",
+      "ta": "ஜோஹன்னஸ் குட்டன்பெர்க்கின் அச்சு இயந்திரம் நூல்களை மலிவாக்கி அறிவுப் பரவலை வேகப்படுத்தியது.",
+      "de": "Johannes Gutenbergs Druckerpresse macht Bücher erschwinglich und beschleunigt die Verbreitung von Wissen.",
+      "hi": "योहानेस गुटेनबर्ग का मुद्रण यंत्र पुस्तकों को सस्ता बनाता है और ज्ञान के प्रसार को तेज़ करता है।"
+    },
+    "details": {
+      "en": "Within decades, printing shops operated across Europe, fuelling the Renaissance and the Reformation.",
+      "ta": "சில பத்தாண்டுகளில் ஐரோப்பா முழுவதும் அச்சகங்கள் தோன்றி மறுமலர்ச்சிக்கும் சீர்திருத்தத்துக்கும் ஊக்கமளித்தன.",
+      "de": "Innerhalb weniger Jahrzehnte entstanden in ganz Europa Druckereien, die Renaissance und Reformation befeuerten.",
+      "hi": "कुछ दशकों में पूरे यूरोप में छापेख़ाने खुल गए, जिन्होंने पुनर्जागरण और धर्म-सुधार को गति दी।"
+    }
+  },
+  {
+    "id": "voyage-1492",
+    "category": "events",
+    "period": "renaissance",
+    "dates": {
+      "en": "1492 AD",
+      "ta": "கி.பி. 1492",
+      "de": "1492 n. Chr.",
+      "hi": "1492 ई."
+    },
+    "image": "event-voyage",
+    "title": {
+      "en": "Columbus Crosses the Atlantic",
+      "ta": "கொலம்பஸ் அட்லாண்டிக்கைக் கடந்தார்",
+      "de": "Kolumbus überquert den Atlantik",
+      "hi": "कोलंबस ने अटलांटिक पार किया"
+    },
+    "summary": {
+      "en": "A Spanish-funded voyage opens sustained contact between Europe and the Americas.",
+      "ta": "ஸ்பெயின் நிதியளித்த கடல்பயணம் ஐரோப்பாவுக்கும் அமெரிக்காவுக்கும் இடையே தொடர்ச்சியான தொடர்பைத் தொடங்கியது.",
+      "de": "Eine von Spanien finanzierte Reise eröffnet dauerhaften Kontakt zwischen Europa und Amerika.",
+      "hi": "स्पेन द्वारा वित्तपोषित समुद्री यात्रा यूरोप और अमेरिका के बीच निरंतर संपर्क की शुरुआत करती है।"
+    },
+    "details": {
+      "en": "The encounter reshaped economies, diets and populations on both sides of the ocean, often at great human cost.",
+      "ta": "இச்சந்திப்பு கடலின் இரு பக்கங்களிலும் பொருளாதாரம், உணவு, மக்கள்தொகையை மாற்றியது; பெரும் மனித இழப்புடன்.",
+      "de": "Die Begegnung veränderte Wirtschaft, Ernährung und Bevölkerung auf beiden Seiten des Ozeans – oft zu einem hohen menschlichen Preis.",
+      "hi": "इस मुठभेड़ ने महासागर के दोनों ओर अर्थव्यवस्था, खान-पान और जनसंख्या को बदल दिया, अक्सर भारी मानवीय क़ीमत पर।"
+    }
+  },
+  {
+    "id": "principia",
+    "category": "inventions",
+    "period": "renaissance",
+    "dates": {
+      "en": "1687 AD",
+      "ta": "கி.பி. 1687",
+      "de": "1687 n. Chr.",
+      "hi": "1687 ई."
+    },
+    "image": "event-principia",
+    "title": {
+      "en": "Newton Publishes the Principia",
+      "ta": "நியூட்டனின் பிரின்சிபியா வெளியீடு",
+      "de": "Newton veröffentlicht die Principia",
+      "hi": "न्यूटन ने प्रिंसिपिया प्रकाशित की"
+    },
+    "summary": {
+      "en": "The laws of motion and universal gravitation lay the foundation of classical physics.",
+      "ta": "இயக்க விதிகளும் பொது ஈர்ப்பு விதியும் செவ்வியல் இயற்பியலின் அடித்தளத்தை அமைத்தன.",
+      "de": "Die Bewegungsgesetze und das allgemeine Gravitationsgesetz legen den Grundstein der klassischen Physik.",
+      "hi": "गति के नियम और सार्वत्रिक गुरुत्वाकर्षण शास्त्रीय भौतिकी की नींव रखते हैं।"
+    },
+    "details": {
+      "en": "The work explained planetary orbits and falling apples with the same mathematical laws.",
+      "ta": "கோள்களின் சுற்றுப்பாதைகளையும் விழும் ஆப்பிளையும் ஒரே கணித விதிகளால் இந்நூல் விளக்கியது.",
+      "de": "Das Werk erklärte Planetenbahnen und fallende Äpfel mit denselben mathematischen Gesetzen.",
+      "hi": "इस ग्रंथ ने ग्रहों की कक्षाओं और गिरते सेब को एक ही गणितीय नियमों से समझाया।"
+    }
+  },
+  {
+    "id": "steam-engine",
+    "category": "inventions",
+    "period": "industrial",
+    "dates": {
+      "en": "1769 AD",
+      "ta": "கி.பி. 1769",
+      "de": "1769 n. Chr.",
+      "hi": "1769 ई."
+    },
+    "image": "event-steam",
+    "title": {
+      "en": "James Watt Patents the Steam Engine",
+      "ta": "ஜேம்ஸ் வாட் நீராவி இயந்திரத்துக்கு காப்புரிமை",
+      "de": "James Watt patentiert die Dampfmaschine",
+      "hi": "जेम्स वाट को भाप इंजन का पेटेंट"
+    },
+    "summary": {
+      "en": "An efficient separate condenser powers mills, mines and eventually railways and ships.",
+      "ta": "திறன்மிக்க தனி குளிர்விப்பான் ஆலைகள், சுரங்கங்கள், பின்னர் ரயில்கள், கப்பல்களை இயக்கியது.",
+      "de": "Ein effizienter separater Kondensator treibt Mühlen, Bergwerke und schließlich Eisenbahnen und Schiffe an.",
+      "hi": "एक कुशल अलग संघनित्र मिलों, खानों और आगे चलकर रेलों व जहाज़ों को चलाता है।"
+    },
+    "details": {
+      "en": "Watt's improvements turned the steam engine into the engine of the Industrial Revolution.",
+      "ta": "வாட்டின் மேம்பாடுகள் நீராவி இயந்திரத்தை தொழிற்புரட்சியின் இயந்திரமாக்கின.",
+      "de": "Watts Verbesserungen machten die Dampfmaschine zum Motor der Industriellen Revolution.",
+      "hi": "वाट के सुधारों ने भाप इंजन को औद्योगिक क्रांति का इंजन बना दिया।"
+    }
+  },
+  {
+    "id": "french-revolution",
+    "category": "events",
+    "period": "industrial",
+    "dates": {
+      "en": "1789 AD",
+      "ta": "கி.பி. 1789",
+      "de": "1789 n. Chr.",
+      "hi": "1789 ई."
+    },
+    "image": "event-revolution",
+    "title": {
+      "en": "French Revolution Begins",
+      "ta": "பிரெஞ்சுப் புரட்சி தொடக்கம்",
+      "de": "Beginn der Französischen Revolution",
+      "hi": "फ़्रांसीसी क्रांति का आरंभ"
+    },
+    "summary": {
+      "en": "The storming of the Bastille launches a revolution built on liberty, equality and fraternity.",
+      "ta": "பாஸ்டீல் முற்றுகை சுதந்திரம், சமத்துவம், சகோதரத்துவம் என்ற கொள்கைகளுடன் புரட்சியைத் தொடங்கியது.",
+      "de": "Der Sturm auf die Bastille löst eine Revolution im Zeichen von Freiheit, Gleichheit und Brüderlichkeit aus.",
+      "hi": "बास्तील का पतन स्वतंत्रता, समानता और बंधुत्व पर आधारित क्रांति की शुरुआत करता है।"
+    },
+    "details": {
+      "en": "The Declaration of the Rights of Man became a model for later movements for civil rights.",
+      "ta": "மனித உரிமைப் பிரகடனம் பிற்கால குடியுரிமை இயக்கங்களுக்கு முன்மாதிரியானது.",
+      "de": "Die Erklärung der Menschen- und Bürgerrechte wurde zum Vorbild für spätere Bürgerrechtsbewegungen.",
+      "hi": "मानव अधिकारों की घोषणा बाद के नागरिक अधिकार आंदोलनों के लिए आदर्श बनी।"
+    }
+  },
+  {
+    "id": "waterloo",
+    "category": "wars",
+    "period": "industrial",
+    "dates": {
+      "en": "1815 AD",
+      "ta": "கி.பி. 1815",
+      "de": "1815 n. Chr.",
+      "hi": "1815 ई."
+    },
+    "image": "event-waterloo",
+    "title": {
+      "en": "Battle of Waterloo",
+      "ta": "வாட்டர்லூ போர்",
+      "de": "Schlacht bei Waterloo",
+      "hi": "वाटरलू का युद्ध"
+    },
+    "summary": {
+      "en": "Napoleon's final defeat ends two decades of European war and reshapes the continent.",
+      "ta": "நெப்போலியனின் இறுதித் தோல்வி இருபது ஆண்டு ஐரோப்பியப் போர்களை முடித்து கண்டத்தை மறுவடிவமைத்தது.",
+      "de": "Napoleons endgültige Niederlage beendet zwei Jahrzehnte europäischer Kriege und ordnet den Kontinent neu.",
+      "hi": "नेपोलियन की अंतिम हार यूरोप के दो दशकों के युद्धों को समाप्त करती है और महाद्वीप को नया रूप देती है।"
+    },
+    "details": {
+      "en": "Allied armies under Wellington and Blücher defeated the French near Brussels on 18 June.",
+      "ta": "ஜூன் 18 அன்று பிரஸ்ஸல்ஸ் அருகே வெலிங்டன், புளூக்கர் தலைமையிலான கூட்டுப் படைகள் பிரெஞ்சுப் படையை வென்றன.",
+      "de": "Die alliierten Heere unter Wellington und Blücher besiegten die Franzosen am 18. Juni nahe Brüssel.",
+      "hi": "18 जून को वेलिंगटन और ब्लूशर के नेतृत्व में मित्र सेनाओं ने ब्रसेल्स के पास फ़्रांसीसियों को हराया।"
+    }
+  },
+  {
+    "id": "india-1947",
+    "category": "events",
+    "period": "modern",
+    "dates": {
+      "en": "1947 AD",
+      "ta": "கி.பி. 1947",
+      "de": "1947 n. Chr.",
+      "hi": "1947 ई."
+    },
+    "image": "event-independence",
+    "title": {
+      "en": "India Gains Independence",
+      "ta": "இந்தியா சுதந்திரம் பெற்றது",
+      "de": "Indien wird unabhängig",
+      "hi": "भारत को स्वतंत्रता मिली"
+    },
+    "summary": {
+      "en": "After a long freedom movement, India becomes an independent nation on 15 August.",
+      "ta": "நீண்ட சுதந்திரப் போராட்டத்திற்குப் பின் ஆகஸ்ட் 15 அன்று இந்தியா சுதந்திர நாடாகியது.",
+      "de": "Nach einer langen Freiheitsbewegung wird Indien am 15. August ein unabhängiger Staat.",
+      "hi": "लंबे स्वतंत्रता आंदोलन के बाद 15 अगस्त को भारत एक स्वतंत्र राष्ट्र बनता है।"
+    },
+    "details": {
+      "en": "Millions took part in marches, boycotts and negotiations that ended nearly two centuries of colonial rule.",
+      "ta": "பல மில்லியன் மக்கள் பங்கேற்ற பேரணிகள், புறக்கணிப்புகள், பேச்சுவார்த்தைகள் ஏறத்தாழ இரண்டு நூற்றாண்டு காலனி ஆட்சியை முடித்தன.",
+      "de": "Millionen Menschen beteiligten sich an Märschen, Boykotten und Verhandlungen, die fast zwei Jahrhunderte Kolonialherrschaft beendeten.",
+      "hi": "लाखों लोगों ने मार्चों, बहिष्कारों और वार्ताओं में भाग लिया, जिन्होंने लगभग दो सदियों के औपनिवेशिक शासन का अंत किया।"
+    }
+  },
+  {
+    "id": "moon",
+    "category": "inventions",
+    "period": "modern",
+    "dates": {
+      "en": "1969 AD",
+      "ta": "கி.பி. 1969",
+      "de": "1969 n. Chr.",
+      "hi": "1969 ई."
+    },
+    "image": "event-moon",
+    "title": {
+      "en": "First Humans Walk on the Moon",
+      "ta": "மனிதர் முதன்முறையாக நிலவில் நடந்தனர்",
+      "de": "Erste Menschen auf dem Mond",
+      "hi": "मनुष्य ने पहली बार चंद्रमा पर कदम रखा"
+    },
+    "summary": {
+      "en": "Apollo 11 astronauts land in the Sea of Tranquility and return safely to Earth.",
+      "ta": "அப்போலோ 11 விண்வெளி வீரர்கள் அமைதிக் கடலில் இறங்கி பாதுகாப்பாக பூமி திரும்பினர்.",
+      "de": "Die Astronauten von Apollo 11 landen im Meer der Ruhe und kehren sicher zur Erde zurück.",
+      "hi": "अपोलो 11 के अंतरिक्ष यात्री शांति सागर में उतरते हैं और सुरक्षित पृथ्वी लौटते हैं।"
+    },
+    "details": {
+      "en": "An estimated 600 million people watched the landing live on television.",
+      "ta": "ஏறத்தாழ 60 கோடி மக்கள் தொலைக்காட்சியில் நேரலையாகப் பார்த்தனர்.",
+      "de": "Schätzungsweise 600 Millionen Menschen verfolgten die Landung live im Fernsehen.",
+      "hi": "अनुमानतः 60 करोड़ लोगों ने इस अवतरण को टेलीविज़न पर सीधा देखा।"
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "egypt",
+    "category": "civilizations",
+    "period": "ancient",
+    "dates": {
+      "en": "c. 3100 BC – 30 BC",
+      "ta": "கி.மு. 3100 – கி.மு. 30",
+      "de": "ca. 3100 v. Chr. – 30 v. Chr.",
+      "hi": "लगभग 3100 ई.पू. – 30 ई.पू."
+    },
+    "image": "civ-egypt",
+    "title": {
+      "en": "Ancient Egypt",
+      "ta": "பண்டைய எகிப்து",
+      "de": "Das alte Ägypten",
+      "hi": "प्राचीन मिस्र"
+    },
+    "summary": {
+      "en": "A Nile-based kingdom famed for pharaohs, hieroglyphs, temples and the pyramids of Giza.",
+      "ta": "நைல் நதிக்கரையில் பாரோக்கள், ஹீரோகிளிஃப் எழுத்து, கோயில்கள், கிசா பிரமிடுகளால் புகழ்பெற்ற அரசு.",
+      "de": "Ein Reich am Nil, berühmt für Pharaonen, Hieroglyphen, Tempel und die Pyramiden von Gizeh.",
+      "hi": "नील नदी के किनारे बसा राज्य, जो फ़िरौनों, चित्रलिपि, मंदिरों और गीज़ा के पिरामिडों के लिए प्रसिद्ध है।"
+    },
+    "details": {
+      "en": "Egyptian society was organised around the annual flooding of the Nile. Scribes, priests and builders created a lasting tradition of monumental art, medicine and mathematics.",
+      "ta": "நைல் நதியின் ஆண்டு வெள்ளத்தைச் சுற்றி எகிப்திய சமூகம் அமைந்தது. எழுத்தர்கள், குருக்கள், கட்டுநர்கள் பெருங்கலை, மருத்துவம், கணிதத்தில் நிலையான மரபை உருவாக்கினர்.",
+      "de": "Die ägyptische Gesellschaft richtete sich nach der jährlichen Nilflut. Schreiber, Priester und Baumeister schufen eine dauerhafte Tradition monumentaler Kunst, Medizin und Mathematik.",
+      "hi": "मिस्र का समाज नील की वार्षिक बाढ़ के इर्द-गिर्द संगठित था। लिपिकों, पुरोहितों और निर्माताओं ने विशाल कला, चिकित्सा और गणित की स्थायी परंपरा रची।"
+    },
+    "legacy": {
+      "en": "Its monuments, hieroglyphic writing and administration remain among the best-known legacies of the ancient world.",
+      "ta": "இதன் நினைவுச்சின்னங்கள், ஹீரோகிளிஃப் எழுத்து, நிர்வாகம் பண்டைய உலகின் மிகவும் அறியப்பட்ட மரபுகளில் அடங்கும்.",
+      "de": "Ihre Monumente, die Hieroglyphenschrift und die Verwaltung zählen zu den bekanntesten Hinterlassenschaften der Antike.",
+      "hi": "इसके स्मारक, चित्रलिपि और प्रशासन प्राचीन विश्व की सबसे प्रसिद्ध विरासतों में हैं।"
+    }
+  },
+  {
+    "id": "indus",
+    "category": "civilizations",
+    "period": "ancient",
+    "dates": {
+      "en": "c. 2600 BC – 1900 BC",
+      "ta": "கி.மு. 2600 – கி.மு. 1900",
+      "de": "ca. 2600 v. Chr. – 1900 v. Chr.",
+      "hi": "लगभग 2600 ई.पू. – 1900 ई.पू."
+    },
+    "image": "civ-indus",
+    "title": {
+      "en": "Indus Valley Civilization",
+      "ta": "சிந்து சமவெளி நாகரிகம்",
+      "de": "Indus-Kultur",
+      "hi": "सिंधु घाटी सभ्यता"
+    },
+    "summary": {
+      "en": "Planned cities such as Harappa and Mohenjo-daro with grid streets, drains and standard weights.",
+      "ta": "ஹரப்பா, மொகஞ்சதாரோ போன்ற வரிசைத் தெருக்கள், வடிகால்கள், தரப்படுத்தப்பட்ட எடைகள் கொண்ட திட்டமிட்ட நகரங்கள்.",
+      "de": "Geplante Städte wie Harappa und Mohenjo-Daro mit rasterförmigen Straßen, Abwasserkanälen und einheitlichen Gewichten.",
+      "hi": "हड़प्पा और मोहनजोदड़ो जैसे योजनाबद्ध नगर, जिनमें सीधी गलियाँ, नालियाँ और मानक बाट थे।"
+    },
+    "details": {
+      "en": "Its script remains undeciphered, yet seals, bricks and bead-work reveal a sophisticated trading society linked to Mesopotamia.",
+      "ta": "இதன் எழுத்து இன்னும் படிக்கப்படவில்லை; ஆனால் முத்திரைகள், செங்கற்கள், மணிகள் மெசொப்பொத்தேமியாவுடன் தொடர்புடைய வளர்ந்த வணிகச் சமூகத்தை காட்டுகின்றன.",
+      "de": "Ihre Schrift ist bis heute nicht entziffert, doch Siegel, Ziegel und Perlenarbeiten zeigen eine hoch entwickelte Handelsgesellschaft mit Verbindungen nach Mesopotamien.",
+      "hi": "इसकी लिपि आज भी अपठित है, फिर भी मुहरें, ईंटें और मनकों का काम मेसोपोटामिया से जुड़े विकसित व्यापारिक समाज को दर्शाते हैं।"
+    },
+    "legacy": {
+      "en": "Its urban planning, drainage and standard weights are among the earliest known examples of city engineering.",
+      "ta": "இதன் நகரத் திட்டமிடல், வடிகால், தரப்படுத்தப்பட்ட எடைகள் அறியப்பட்ட மிகப் பழைய நகரப் பொறியியலுக்கு எடுத்துக்காட்டுகள்.",
+      "de": "Stadtplanung, Entwässerung und einheitliche Gewichte gehören zu den frühesten bekannten Beispielen städtischer Ingenieurskunst.",
+      "hi": "इसकी नगर-योजना, जल-निकासी और मानक बाट नगर-इंजीनियरी के ज्ञात सबसे प्राचीन उदाहरणों में हैं।"
+    }
+  },
+  {
+    "id": "mesopotamia",
+    "category": "civilizations",
+    "period": "ancient",
+    "dates": {
+      "en": "c. 3500 BC – 539 BC",
+      "ta": "கி.மு. 3500 – கி.மு. 539",
+      "de": "ca. 3500 v. Chr. – 539 v. Chr.",
+      "hi": "लगभग 3500 ई.पू. – 539 ई.पू."
+    },
+    "image": "civ-mesopotamia",
+    "title": {
+      "en": "Mesopotamia",
+      "ta": "மெசொப்பொத்தேமியா",
+      "de": "Mesopotamien",
+      "hi": "मेसोपोटामिया"
+    },
+    "summary": {
+      "en": "The land between two rivers, home to Sumer, Babylon and the earliest known writing.",
+      "ta": "இரு ஆறுகளுக்கிடையிலான நிலம்; சுமேரியா, பாபிலோன் மற்றும் அறியப்பட்ட மிகப் பழைய எழுத்தின் தாயகம்.",
+      "de": "Das Land zwischen zwei Flüssen, Heimat von Sumer, Babylon und der ältesten bekannten Schrift.",
+      "hi": "दो नदियों के बीच की भूमि, जो सुमेर, बेबीलोन और ज्ञात सबसे प्राचीन लेखन का घर है।"
+    },
+    "details": {
+      "en": "Cuneiform tablets record laws, trade and literature, including the Code of Hammurabi and the Epic of Gilgamesh.",
+      "ta": "ஆப்புவடிவ எழுத்துப் பலகைகள் ஹமுராபி சட்டத்தொகுப்பு, கில்காமேஷ் காவியம் உள்ளிட்ட சட்டங்கள், வணிகம், இலக்கியத்தைப் பதிவு செய்கின்றன.",
+      "de": "Keilschrifttafeln halten Gesetze, Handel und Literatur fest, darunter den Codex Hammurapi und das Gilgamesch-Epos.",
+      "hi": "कीलाक्षर पट्टिकाएँ हम्मूराबी संहिता और गिलगमेश महाकाव्य सहित कानून, व्यापार और साहित्य को दर्ज करती हैं।"
+    },
+    "legacy": {
+      "en": "Cuneiform writing and written law codes began in this region and influenced later civilizations.",
+      "ta": "ஆப்புவடிவ எழுத்தும் எழுதப்பட்ட சட்டத்தொகுப்புகளும் இப்பகுதியில் தொடங்கி பிற்கால நாகரிகங்களைப் பாதித்தன.",
+      "de": "Keilschrift und schriftlich festgehaltene Gesetze entstanden in dieser Region und beeinflussten spätere Zivilisationen.",
+      "hi": "कीलाक्षर लेखन और लिखित विधि-संहिताएँ इसी क्षेत्र में शुरू हुईं और बाद की सभ्यताओं को प्रभावित किया।"
+    }
+  },
+  {
+    "id": "greece",
+    "category": "civilizations",
+    "period": "classical",
+    "dates": {
+      "en": "c. 800 BC – 146 BC",
+      "ta": "கி.மு. 800 – கி.மு. 146",
+      "de": "ca. 800 v. Chr. – 146 v. Chr.",
+      "hi": "लगभग 800 ई.पू. – 146 ई.पू."
+    },
+    "image": "civ-greece",
+    "title": {
+      "en": "Classical Greece",
+      "ta": "செவ்வியல் கிரீஸ்",
+      "de": "Klassisches Griechenland",
+      "hi": "शास्त्रीय यूनान"
+    },
+    "summary": {
+      "en": "City-states that gave the world democracy, philosophy, theatre and the Olympic Games.",
+      "ta": "ஜனநாயகம், தத்துவம், நாடகம், ஒலிம்பிக் போட்டிகளை உலகிற்கு அளித்த நகர அரசுகள்.",
+      "de": "Stadtstaaten, die der Welt Demokratie, Philosophie, Theater und die Olympischen Spiele schenkten.",
+      "hi": "नगर-राज्य जिन्होंने दुनिया को लोकतंत्र, दर्शन, रंगमंच और ओलंपिक खेल दिए।"
+    },
+    "details": {
+      "en": "Thinkers such as Socrates, Plato and Aristotle shaped Western thought, while Athens experimented with rule by citizens.",
+      "ta": "சாக்ரடீஸ், பிளேட்டோ, அரிஸ்டாட்டில் போன்றோர் மேற்கத்திய சிந்தனையை வடிவமைத்தனர்; ஏதென்ஸ் குடிமக்களின் ஆட்சியை முயன்றது.",
+      "de": "Denker wie Sokrates, Platon und Aristoteles prägten das westliche Denken, während Athen die Herrschaft der Bürger erprobte.",
+      "hi": "सुकरात, प्लेटो और अरस्तू जैसे चिंतकों ने पश्चिमी विचार को आकार दिया, जबकि एथेंस ने नागरिकों के शासन का प्रयोग किया।"
+    },
+    "legacy": {
+      "en": "Democracy, philosophy, theatre and the Olympic tradition continue to influence modern culture.",
+      "ta": "ஜனநாயகம், தத்துவம், நாடகம், ஒலிம்பிக் மரபு ஆகியவை இன்றும் நவீன பண்பாட்டில் தாக்கம் செலுத்துகின்றன.",
+      "de": "Demokratie, Philosophie, Theater und die olympische Tradition beeinflussen die moderne Kultur bis heute.",
+      "hi": "लोकतंत्र, दर्शन, रंगमंच और ओलंपिक परंपरा आज भी आधुनिक संस्कृति को प्रभावित करते हैं।"
+    }
+  },
+  {
+    "id": "rome",
+    "category": "civilizations",
+    "period": "classical",
+    "dates": {
+      "en": "753 BC – 476 AD",
+      "ta": "கி.மு. 753 – கி.பி. 476",
+      "de": "753 v. Chr. – 476 n. Chr.",
+      "hi": "753 ई.पू. – 476 ई."
+    },
+    "image": "civ-rome",
+    "title": {
+      "en": "Roman Empire",
+      "ta": "ரோமப் பேரரசு",
+      "de": "Römisches Reich",
+      "hi": "रोमन साम्राज्य"
+    },
+    "summary": {
+      "en": "A republic turned empire that connected the Mediterranean with roads, aqueducts and law.",
+      "ta": "சாலைகள், நீர்வழிகள், சட்டத்தால் மத்தியதரைக் கடலை இணைத்த குடியரசு-பேரரசு.",
+      "de": "Eine Republik wird zum Imperium und verbindet das Mittelmeer durch Straßen, Aquädukte und Recht.",
+      "hi": "एक गणराज्य जो साम्राज्य बना और सड़कों, जल-सेतुओं और कानून से भूमध्य सागर को जोड़ा।"
+    },
+    "details": {
+      "en": "Roman engineering, Latin language and legal ideas continue to influence modern institutions.",
+      "ta": "ரோமப் பொறியியல், இலத்தீன் மொழி, சட்டக் கருத்துகள் இன்றைய நிறுவனங்களில் தொடர்ந்து தாக்கம் செலுத்துகின்றன.",
+      "de": "Römische Ingenieurskunst, die lateinische Sprache und juristische Ideen beeinflussen bis heute moderne Institutionen.",
+      "hi": "रोमन इंजीनियरी, लैटिन भाषा और कानूनी विचार आज भी आधुनिक संस्थाओं को प्रभावित करते हैं।"
+    },
+    "legacy": {
+      "en": "Roman law, the Latin language and engineering such as roads and aqueducts shaped Europe and beyond.",
+      "ta": "ரோமச் சட்டம், இலத்தீன் மொழி, சாலைகள், நீர்வழிகள் போன்ற பொறியியல் ஐரோப்பாவையும் அதற்கு அப்பாலும் வடிவமைத்தன.",
+      "de": "Römisches Recht, die lateinische Sprache und Ingenieurbauten wie Straßen und Aquädukte prägten Europa und darüber hinaus.",
+      "hi": "रोमन कानून, लैटिन भाषा तथा सड़कों और जल-सेतुओं जैसी इंजीनियरी ने यूरोप और उससे आगे को आकार दिया।"
+    }
+  },
+  {
+    "id": "chola",
+    "category": "civilizations",
+    "period": "middle-ages",
+    "dates": {
+      "en": "c. 848 – 1279",
+      "ta": "கி.பி. 848 – 1279",
+      "de": "ca. 848 – 1279",
+      "hi": "लगभग 848 ई. – 1279 ई."
+    },
+    "image": "civ-chola",
+    "title": {
+      "en": "Chola Empire",
+      "ta": "சோழப் பேரரசு",
+      "de": "Chola-Reich",
+      "hi": "चोल साम्राज्य"
+    },
+    "summary": {
+      "en": "A Tamil maritime empire known for bronze sculpture, temple architecture and overseas expeditions.",
+      "ta": "வெண்கலச் சிற்பம், கோயிற்கலை, கடல்கடந்த படையெடுப்புகளுக்குப் பெயர்பெற்ற தமிழ் கடல்சார் பேரரசு.",
+      "de": "Ein tamilisches Seereich, bekannt für Bronzeskulpturen, Tempelarchitektur und Expeditionen über das Meer.",
+      "hi": "कांस्य मूर्तिकला, मंदिर स्थापत्य और सागर-पार अभियानों के लिए प्रसिद्ध तमिल समुद्री साम्राज्य।"
+    },
+    "details": {
+      "en": "Under Raja Raja I and Rajendra I, the Cholas managed irrigation, village assemblies and trade routes reaching Southeast Asia.",
+      "ta": "முதலாம் ராஜராஜன், முதலாம் ராஜேந்திரன் காலத்தில் நீர்ப்பாசனம், ஊராட்சி மன்றங்கள், தென்கிழக்கு ஆசியா வரையிலான வணிகப் பாதைகள் சிறந்தன.",
+      "de": "Unter Raja Raja I. und Rajendra I. verwalteten die Cholas Bewässerung, Dorfversammlungen und Handelswege bis nach Südostasien.",
+      "hi": "राजराजा प्रथम और राजेंद्र प्रथम के काल में चोलों ने सिंचाई, ग्राम सभाओं और दक्षिण-पूर्व एशिया तक पहुँचने वाले व्यापार मार्गों का प्रबंधन किया।"
+    },
+    "legacy": {
+      "en": "Chola temples, bronzes and village administration are celebrated parts of Tamil heritage; the Great Living Chola Temples are UNESCO World Heritage Sites.",
+      "ta": "சோழர் கோயில்கள், வெண்கலச் சிற்பங்கள், ஊராட்சி நிர்வாகம் தமிழர் மரபின் போற்றப்படும் பகுதிகள்; “வாழும் சோழர் பெருங்கோயில்கள்” யுனெஸ்கோ உலகப் பாரம்பரியத் தலங்கள்.",
+      "de": "Chola-Tempel, Bronzen und Dorfverwaltung sind gefeierte Teile des tamilischen Erbes; die „Great Living Chola Temples“ sind UNESCO-Welterbe.",
+      "hi": "चोल मंदिर, कांस्य मूर्तियाँ और ग्राम प्रशासन तमिल विरासत के सम्मानित अंग हैं; “ग्रेट लिविंग चोल टेंपल्स” यूनेस्को विश्व धरोहर स्थल हैं।"
+    }
+  },
+  {
+    "id": "maya",
+    "category": "civilizations",
+    "period": "classical",
+    "dates": {
+      "en": "c. 2000 BC – 1500 AD",
+      "ta": "கி.மு. 2000 – கி.பி. 1500",
+      "de": "ca. 2000 v. Chr. – 1500 n. Chr.",
+      "hi": "लगभग 2000 ई.पू. – 1500 ई."
+    },
+    "image": "civ-maya",
+    "title": {
+      "en": "Maya Civilization",
+      "ta": "மாயா நாகரிகம்",
+      "de": "Maya-Kultur",
+      "hi": "माया सभ्यता"
+    },
+    "summary": {
+      "en": "Mesoamerican city-states with advanced astronomy, a written script and stepped pyramids.",
+      "ta": "மேம்பட்ட வானியல், எழுத்து, படிக்கட்டு பிரமிடுகளைக் கொண்ட மெசோஅமெரிக்க நகர அரசுகள்.",
+      "de": "Mesoamerikanische Stadtstaaten mit fortgeschrittener Astronomie, eigener Schrift und Stufenpyramiden.",
+      "hi": "उन्नत खगोलशास्त्र, लिपि और सीढ़ीदार पिरामिडों वाले मेसोअमेरिकी नगर-राज्य।"
+    },
+    "details": {
+      "en": "Maya calendars tracked the cycles of the sun, moon and Venus with remarkable precision.",
+      "ta": "மாயா நாட்காட்டிகள் சூரியன், நிலவு, வெள்ளி ஆகியவற்றின் சுழற்சிகளை வியக்கத்தக்க துல்லியத்துடன் கணித்தன.",
+      "de": "Maya-Kalender verfolgten die Zyklen von Sonne, Mond und Venus mit bemerkenswerter Genauigkeit.",
+      "hi": "माया कैलेंडर सूर्य, चंद्रमा और शुक्र के चक्रों को उल्लेखनीय सटीकता से दर्ज करते थे।"
+    },
+    "legacy": {
+      "en": "Maya astronomy, calendars and writing are among the most advanced achievements of the pre-Columbian Americas.",
+      "ta": "மாயா வானியல், நாட்காட்டிகள், எழுத்து கொலம்பஸுக்கு முந்தைய அமெரிக்காவின் மிக முன்னேறிய சாதனைகளில் அடங்கும்.",
+      "de": "Maya-Astronomie, Kalender und Schrift gehören zu den fortschrittlichsten Leistungen des präkolumbischen Amerika.",
+      "hi": "माया खगोलशास्त्र, कैलेंडर और लिपि कोलंबस-पूर्व अमेरिका की सबसे उन्नत उपलब्धियों में हैं।"
+    }
+  }
+]

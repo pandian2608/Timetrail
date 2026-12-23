@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ancient",
+    "order": 1,
+    "years": {
+      "en": "c. 3500 BC – 1200 BC",
+      "ta": "கி.மு. 3500 – கி.மு. 1200",
+      "de": "ca. 3500 v. Chr. – 1200 v. Chr.",
+      "hi": "लगभग 3500 ई.पू. – 1200 ई.पू."
+    },
+    "image": "period-ancient",
+    "title": {
+      "en": "Ancient Civilizations",
+      "ta": "பண்டைய நாகரிகங்கள்",
+      "de": "Frühe Hochkulturen",
+      "hi": "प्राचीन सभ्यताएँ"
+    },
+    "summary": {
+      "en": "River valleys give rise to writing, cities and monumental architecture in Egypt, Mesopotamia and the Indus region.",
+      "ta": "எகிப்து, மெசொப்பொத்தேமியா, சிந்து சமவெளி ஆகிய ஆற்றுப்படுகைகளில் எழுத்து, நகரங்கள், பெருங்கட்டிடங்கள் தோன்றின.",
+      "de": "In Flusstälern Ägyptens, Mesopotamiens und der Indus-Region entstehen Schrift, Städte und monumentale Bauwerke.",
+      "hi": "मिस्र, मेसोपोटामिया और सिंधु क्षेत्र की नदी घाटियों में लेखन, नगर और विशाल स्थापत्य का जन्म होता है।"
+    },
+    "highlights": {
+      "en": [
+        "Invention of writing",
+        "First planned cities",
+        "Pyramids and ziggurats"
+      ],
+      "ta": [
+        "எழுத்தின் கண்டுபிடிப்பு",
+        "முதல் திட்டமிட்ட நகரங்கள்",
+        "பிரமிடுகளும் ஜிகுராட்டுகளும்"
+      ],
+      "de": [
+        "Erfindung der Schrift",
+        "Die ersten geplanten Städte",
+        "Pyramiden und Zikkurats"
+      ],
+      "hi": [
+        "लेखन का आविष्कार",
+        "पहले योजनाबद्ध नगर",
+        "पिरामिड और जिगुरात"
+      ]
+    },
+    "legacy": {
+      "en": "Writing, city planning and monumental building began in this age and shaped every later civilization.",
+      "ta": "எழுத்து, நகரத் திட்டமிடல், பெருங்கட்டிடக் கலை இந்த யுகத்தில் தொடங்கி பின்வந்த ஒவ்வொரு நாகரிகத்தையும் வடிவமைத்தன.",
+      "de": "Schrift, Stadtplanung und Monumentalbau entstanden in dieser Epoche und prägten jede spätere Zivilisation.",
+      "hi": "लेखन, नगर-नियोजन और विशाल निर्माण इसी युग में शुरू हुए और आगे की हर सभ्यता को आकार दिया।"
+    }
+  },
+  {
+    "id": "classical",
+    "order": 2,
+    "years": {
+      "en": "800 BC – 476 AD",
+      "ta": "கி.மு. 800 – கி.பி. 476",
+      "de": "800 v. Chr. – 476 n. Chr.",
+      "hi": "800 ई.पू. – 476 ई."
+    },
+    "image": "period-classical",
+    "title": {
+      "en": "Classical Antiquity",
+      "ta": "செவ்வியல் பழங்காலம்",
+      "de": "Klassische Antike",
+      "hi": "शास्त्रीय प्राचीन काल"
+    },
+    "summary": {
+      "en": "Greece, Rome, Persia, Mauryan India and Han China shape philosophy, law, art and empire.",
+      "ta": "கிரீஸ், ரோம், பாரசீகம், மௌரிய இந்தியா, ஹான் சீனா ஆகியவை தத்துவம், சட்டம், கலை, பேரரசு ஆகியவற்றை வடிவமைத்தன.",
+      "de": "Griechenland, Rom, Persien, das indische Maurya-Reich und das chinesische Han-Reich prägen Philosophie, Recht, Kunst und Herrschaft.",
+      "hi": "यूनान, रोम, फ़ारस, मौर्यकालीन भारत और हान चीन दर्शन, कानून, कला और साम्राज्य को आकार देते हैं।"
+    },
+    "highlights": {
+      "en": [
+        "Democracy in Athens",
+        "Roman law and roads",
+        "Silk Road trade"
+      ],
+      "ta": [
+        "ஏதென்சின் ஜனநாயகம்",
+        "ரோமச் சட்டமும் சாலைகளும்",
+        "பட்டுப்பாதை வணிகம்"
+      ],
+      "de": [
+        "Demokratie in Athen",
+        "Römisches Recht und Straßen",
+        "Handel auf der Seidenstraße"
+      ],
+      "hi": [
+        "एथेंस में लोकतंत्र",
+        "रोमन कानून और सड़कें",
+        "रेशम मार्ग का व्यापार"
+      ]
+    },
+    "legacy": {
+      "en": "Ideas of democracy, philosophy, law and engineering from this age still underpin modern institutions.",
+      "ta": "இந்த யுகத்தின் ஜனநாயகம், தத்துவம், சட்டம், பொறியியல் கருத்துகள் இன்றைய நிறுவனங்களுக்கு அடித்தளமாக உள்ளன.",
+      "de": "Ideen von Demokratie, Philosophie, Recht und Ingenieurwesen aus dieser Zeit bilden bis heute die Grundlage moderner Institutionen.",
+      "hi": "इस युग के लोकतंत्र, दर्शन, कानून और इंजीनियरी के विचार आज भी आधुनिक संस्थाओं का आधार हैं।"
+    }
+  },
+  {
+    "id": "middle-ages",
+    "order": 3,
+    "years": {
+      "en": "476 – 1400",
+      "ta": "கி.பி. 476 – 1400",
+      "de": "476 – 1400",
+      "hi": "476 ई. – 1400 ई."
+    },
+    "image": "period-medieval",
+    "title": {
+      "en": "Middle Ages",
+      "ta": "இடைக்காலம்",
+      "de": "Mittelalter",
+      "hi": "मध्यकाल"
+    },
+    "summary": {
+      "en": "Great temples, cathedrals, maritime empires and trade networks connect distant regions.",
+      "ta": "பெருங்கோயில்கள், தேவாலயங்கள், கடல்சார் பேரரசுகள், வணிக வலைப்பின்னல்கள் தொலைதூரப் பகுதிகளை இணைத்தன.",
+      "de": "Große Tempel, Kathedralen, Seereiche und Handelsnetze verbinden weit entfernte Regionen.",
+      "hi": "विशाल मंदिर, गिरजाघर, समुद्री साम्राज्य और व्यापारिक जाल दूर-दराज़ के क्षेत्रों को जोड़ते हैं।"
+    },
+    "highlights": {
+      "en": [
+        "Chola maritime power",
+        "Gothic cathedrals",
+        "Magna Carta"
+      ],
+      "ta": [
+        "சோழர் கடல் வலிமை",
+        "கோதிக் தேவாலயங்கள்",
+        "மேக்னா கார்ட்டா"
+      ],
+      "de": [
+        "Seemacht der Chola",
+        "Gotische Kathedralen",
+        "Magna Carta"
+      ],
+      "hi": [
+        "चोलों की समुद्री शक्ति",
+        "गॉथिक गिरजाघर",
+        "मैग्ना कार्टा"
+      ]
+    },
+    "legacy": {
+      "en": "Temples, cathedrals and trade routes of this era connected cultures and left monuments that still stand.",
+      "ta": "இந்த யுகத்தின் கோயில்கள், தேவாலயங்கள், வணிகப் பாதைகள் பண்பாடுகளை இணைத்து இன்றும் நிற்கும் நினைவுச்சின்னங்களை விட்டுச்சென்றன.",
+      "de": "Tempel, Kathedralen und Handelswege dieser Zeit verbanden Kulturen und hinterließen Bauwerke, die bis heute stehen.",
+      "hi": "इस युग के मंदिरों, गिरजाघरों और व्यापार मार्गों ने संस्कृतियों को जोड़ा और ऐसे स्मारक छोड़े जो आज भी खड़े हैं।"
+    }
+  },
+  {
+    "id": "renaissance",
+    "order": 4,
+    "years": {
+      "en": "1400 – 1700",
+      "ta": "கி.பி. 1400 – 1700",
+      "de": "1400 – 1700",
+      "hi": "1400 ई. – 1700 ई."
+    },
+    "image": "period-renaissance",
+    "title": {
+      "en": "Renaissance",
+      "ta": "மறுமலர்ச்சிக் காலம்",
+      "de": "Renaissance",
+      "hi": "पुनर्जागरण"
+    },
+    "summary": {
+      "en": "Art, printing, exploration and the scientific method transform how people see the world.",
+      "ta": "கலை, அச்சு, கடல் ஆய்வு, அறிவியல் முறை ஆகியவை உலகைப் பார்க்கும் விதத்தை மாற்றின.",
+      "de": "Kunst, Buchdruck, Entdeckungsreisen und wissenschaftliche Methode verändern den Blick auf die Welt.",
+      "hi": "कला, मुद्रण, समुद्री अन्वेषण और वैज्ञानिक पद्धति लोगों के दुनिया को देखने का तरीका बदल देते हैं।"
+    },
+    "highlights": {
+      "en": [
+        "Printing press",
+        "Age of exploration",
+        "Scientific revolution"
+      ],
+      "ta": [
+        "அச்சு இயந்திரம்",
+        "கடல் ஆய்வுக் காலம்",
+        "அறிவியல் புரட்சி"
+      ],
+      "de": [
+        "Buchdruck",
+        "Zeitalter der Entdeckungen",
+        "Wissenschaftliche Revolution"
+      ],
+      "hi": [
+        "मुद्रण यंत्र",
+        "अन्वेषण का युग",
+        "वैज्ञानिक क्रांति"
+      ]
+    },
+    "legacy": {
+      "en": "Printing and the scientific method spread knowledge widely and prepared the way for modern science.",
+      "ta": "அச்சும் அறிவியல் முறையும் அறிவை பரவலாகப் பரப்பி நவீன அறிவியலுக்கு வழி வகுத்தன.",
+      "de": "Buchdruck und wissenschaftliche Methode verbreiteten Wissen weit und bereiteten die moderne Wissenschaft vor.",
+      "hi": "मुद्रण और वैज्ञानिक पद्धति ने ज्ञान को व्यापक रूप से फैलाया और आधुनिक विज्ञान का मार्ग प्रशस्त किया।"
+    }
+  },
+  {
+    "id": "industrial",
+    "order": 5,
+    "years": {
+      "en": "1760 – 1900",
+      "ta": "கி.பி. 1760 – 1900",
+      "de": "1760 – 1900",
+      "hi": "1760 ई. – 1900 ई."
+    },
+    "image": "period-industrial",
+    "title": {
+      "en": "Industrial Revolution",
+      "ta": "தொழிற்புரட்சி",
+      "de": "Industrielle Revolution",
+      "hi": "औद्योगिक क्रांति"
+    },
+    "summary": {
+      "en": "Steam, iron and factories reshape economies, cities and daily life across the globe.",
+      "ta": "நீராவி, இரும்பு, தொழிற்சாலைகள் உலகெங்கும் பொருளாதாரம், நகரங்கள், அன்றாட வாழ்வை மாற்றின.",
+      "de": "Dampf, Eisen und Fabriken verändern Wirtschaft, Städte und Alltag auf der ganzen Welt.",
+      "hi": "भाप, लोहा और कारख़ाने पूरी दुनिया में अर्थव्यवस्था, नगरों और दैनिक जीवन को बदल देते हैं।"
+    },
+    "highlights": {
+      "en": [
+        "Steam engine",
+        "Railways",
+        "Rise of factories"
+      ],
+      "ta": [
+        "நீராவி இயந்திரம்",
+        "ரயில்வே",
+        "தொழிற்சாலைகளின் எழுச்சி"
+      ],
+      "de": [
+        "Dampfmaschine",
+        "Eisenbahnen",
+        "Aufstieg der Fabriken"
+      ],
+      "hi": [
+        "भाप इंजन",
+        "रेलवे",
+        "कारख़ानों का उदय"
+      ]
+    },
+    "legacy": {
+      "en": "Mechanised production and railways laid the foundations of today's industrial economies and cities.",
+      "ta": "இயந்திரமயமான உற்பத்தியும் ரயில்வேயும் இன்றைய தொழில் பொருளாதாரங்கள், நகரங்களுக்கு அடித்தளமிட்டன.",
+      "de": "Maschinelle Produktion und Eisenbahnen legten den Grundstein für die heutigen Industriewirtschaften und Städte.",
+      "hi": "यंत्रीकृत उत्पादन और रेलवे ने आज की औद्योगिक अर्थव्यवस्थाओं और नगरों की नींव रखी।"
+    }
+  },
+  {
+    "id": "modern",
+    "order": 6,
+    "years": {
+      "en": "1900 – Today",
+      "ta": "கி.பி. 1900 – இன்று",
+      "de": "1900 – heute",
+      "hi": "1900 ई. – आज"
+    },
+    "image": "period-modern",
+    "title": {
+      "en": "Modern Era",
+      "ta": "நவீன காலம்",
+      "de": "Moderne",
+      "hi": "आधुनिक युग"
+    },
+    "summary": {
+      "en": "World wars, independence movements, space travel and the digital age connect humanity as never before.",
+      "ta": "உலகப் போர்கள், சுதந்திர இயக்கங்கள், விண்வெளிப் பயணம், இலக்கமுறை யுகம் மனிதகுலத்தை முன்னெப்போதும் இல்லாத வகையில் இணைத்தன.",
+      "de": "Weltkriege, Unabhängigkeitsbewegungen, Raumfahrt und das digitale Zeitalter verbinden die Menschheit wie nie zuvor.",
+      "hi": "विश्व युद्ध, स्वतंत्रता आंदोलन, अंतरिक्ष यात्रा और डिजिटल युग मानवता को पहले से कहीं अधिक जोड़ते हैं।"
+    },
+    "highlights": {
+      "en": [
+        "Independence movements",
+        "Moon landing",
+        "The digital age"
+      ],
+      "ta": [
+        "சுதந்திர இயக்கங்கள்",
+        "நிலவில் இறங்குதல்",
+        "டிஜிட்டல் யுகம்"
+      ],
+      "de": [
+        "Unabhängigkeitsbewegungen",
+        "Mondlandung",
+        "Das digitale Zeitalter"
+      ],
+      "hi": [
+        "स्वतंत्रता आंदोलन",
+        "चंद्रमा पर उतरना",
+        "डिजिटल युग"
+      ]
+    },
+    "legacy": {
+      "en": "The technologies and independence movements of this era shape the world we live in today.",
+      "ta": "இந்த யுகத்தின் தொழில்நுட்பங்களும் சுதந்திர இயக்கங்களும் நாம் வாழும் உலகை வடிவமைக்கின்றன.",
+      "de": "Die Technologien und Unabhängigkeitsbewegungen dieser Zeit prägen die Welt, in der wir heute leben.",
+      "hi": "इस युग की तकनीकें और स्वतंत्रता आंदोलन उस दुनिया को आकार देते हैं जिसमें हम आज रहते हैं।"
+    }
+  }
+]

@@ -1,0 +1,1558 @@
+[
+ {
+  "id": "egypt",
+  "image": "civ-egypt",
+  "related": [
+   "egypt",
+   "cleopatra"
+  ],
+  "name": {
+   "en": "Ancient Egypt",
+   "ta": "பண்டைய எகிப்து",
+   "de": "Das Alte Ägypten",
+   "hi": "प्राचीन मिस्र"
+  },
+  "range": {
+   "en": "c. 3100 BC – 30 BC",
+   "ta": "சுமார் கி.மு. 3100 – கி.மு. 30",
+   "de": "ca. 3100 v. Chr. – 30 v. Chr.",
+   "hi": "लगभग 3100 ई.पू. – 30 ई.पू."
+  },
+  "intro": {
+   "en": "A civilization on the Nile that built pyramids, developed hieroglyphic writing and was ruled by pharaohs for about three thousand years.",
+   "ta": "நைல் நதிக்கரையில் பிரமிடுகளைக் கட்டி, ஹீரோகிளிஃப் எழுத்தை உருவாக்கி, சுமார் மூவாயிரம் ஆண்டுகள் பாரோக்களால் ஆளப்பட்ட நாகரிகம்.",
+   "de": "Eine Hochkultur am Nil, die Pyramiden errichtete, die Hieroglyphenschrift entwickelte und rund dreitausend Jahre von Pharaonen regiert wurde.",
+   "hi": "नील नदी के किनारे की सभ्यता, जिसने पिरामिड बनाए, चित्रलिपि विकसित की और लगभग तीन हज़ार वर्षों तक फ़राओ के शासन में रही।"
+  },
+  "significance": {
+   "en": "Egypt shows how a river valley could support a lasting state, a writing system and monuments that still shape how we imagine the ancient world.",
+   "ta": "ஒரு நதிப் பள்ளத்தாக்கு நிலைத்த அரசையும் எழுத்து முறையையும் இன்றும் பண்டைய உலகைப் பற்றிய நம் கற்பனையை வடிவமைக்கும் நினைவுச்சின்னங்களையும் தாங்க முடியும் என்பதை எகிப்து காட்டுகிறது.",
+   "de": "Ägypten zeigt, wie ein Flusstal einen dauerhaften Staat, eine Schrift und Monumente tragen konnte, die unser Bild der Antike bis heute prägen.",
+   "hi": "मिस्र दिखाता है कि एक नदी घाटी कैसे स्थायी राज्य, लेखन-प्रणाली और ऐसे स्मारकों को सहारा दे सकती है जो आज भी प्राचीन विश्व की हमारी कल्पना गढ़ते हैं।"
+  },
+  "achievements": [
+   {
+    "en": "Monumental pyramids and temples",
+    "ta": "நினைவுச்சின்ன பிரமிடுகளும் கோயில்களும்",
+    "de": "Monumentale Pyramiden und Tempel",
+    "hi": "विशाल पिरामिड और मंदिर"
+   },
+   {
+    "en": "Hieroglyphic writing and papyrus",
+    "ta": "ஹீரோகிளிஃப் எழுத்தும் பப்பிரஸும்",
+    "de": "Hieroglyphenschrift und Papyrus",
+    "hi": "चित्रलिपि लेखन और पपाइरस"
+   },
+   {
+    "en": "A 365-day calendar and Nile irrigation farming",
+    "ta": "365 நாள் நாட்காட்டியும் நைல் நீர்ப்பாசன வேளாண்மையும்",
+    "de": "Ein 365-Tage-Kalender und Bewässerungslandwirtschaft am Nil",
+    "hi": "365 दिनों का कैलेंडर और नील की सिंचाई पर आधारित खेती"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "c. 3100 BC",
+     "ta": "சுமார் கி.மு. 3100",
+     "de": "ca. 3100 v. Chr.",
+     "hi": "लगभग 3100 ई.पू."
+    },
+    "title": {
+     "en": "Egypt Is Unified",
+     "ta": "எகிப்து ஒன்றிணைகிறது",
+     "de": "Ägypten wird vereint",
+     "hi": "मिस्र का एकीकरण"
+    },
+    "text": {
+     "en": "Upper and Lower Egypt are joined under one ruler, traditionally remembered as Narmer (Menes).",
+     "ta": "மேல், கீழ் எகிப்து ஒரே ஆட்சியாளரின் கீழ் இணைகின்றன; அவர் மரபுப்படி நார்மர் (மெனெஸ்) என நினைவுகூரப்படுகிறார்.",
+     "de": "Ober- und Unterägypten werden unter einem Herrscher vereint, der überlieferungsgemäß als Narmer (Menes) gilt.",
+     "hi": "ऊपरी और निचला मिस्र एक शासक के अधीन जुड़ते हैं, जिन्हें परंपरा में नार्मर (मेनेस) के रूप में याद किया जाता है।"
+    },
+    "significance": {
+     "en": "This marks the start of pharaonic Egypt, a state that lasted for about three thousand years.",
+     "ta": "இது பாரோக்கள் ஆண்ட எகிப்தின் தொடக்கம்; அந்த அரசு சுமார் மூவாயிரம் ஆண்டுகள் நீடித்தது.",
+     "de": "Damit beginnt das pharaonische Ägypten, ein Staat, der rund dreitausend Jahre bestand.",
+     "hi": "यहीं से फ़राओ-कालीन मिस्र की शुरुआत होती है, जो राज्य लगभग तीन हज़ार वर्ष चला।"
+    },
+    "people": [
+     {
+      "en": "Narmer (Menes)",
+      "ta": "நார்மர் (மெனெஸ்)",
+      "de": "Narmer (Menes)",
+      "hi": "नार्मर (मेनेस)"
+     }
+    ]
+   },
+   {
+    "date": {
+     "en": "c. 2560 BC",
+     "ta": "சுமார் கி.மு. 2560",
+     "de": "ca. 2560 v. Chr.",
+     "hi": "लगभग 2560 ई.पू."
+    },
+    "title": {
+     "en": "The Great Pyramid of Giza",
+     "ta": "கிசாவின் பெரிய பிரமிடு",
+     "de": "Die Große Pyramide von Gizeh",
+     "hi": "गीज़ा का महान पिरामिड"
+    },
+    "text": {
+     "en": "Khufu’s pyramid rises at Giza and remains the tallest human-made structure in the world for over 3,800 years.",
+     "ta": "கூஃபுவின் பிரமிடு கிசாவில் எழுகிறது; 3,800 ஆண்டுகளுக்கு மேல் உலகின் மிக உயரமான மனிதக் கட்டுமானமாக இருந்தது.",
+     "de": "Die Pyramide des Cheops entsteht bei Gizeh und bleibt über 3.800 Jahre das höchste Bauwerk der Welt.",
+     "hi": "खुफ़ू का पिरामिड गीज़ा में खड़ा होता है और 3,800 से अधिक वर्षों तक दुनिया की सबसे ऊँची मानव-निर्मित संरचना रहता है।"
+    },
+    "significance": {
+     "en": "It shows the organisation, mathematics and labour that the Old Kingdom could command.",
+     "ta": "பழைய இராச்சியம் திரட்டக்கூடிய அமைப்புத் திறனையும் கணிதத்தையும் உழைப்பையும் இது காட்டுகிறது.",
+     "de": "Sie zeigt, welche Organisation, Mathematik und Arbeitskraft das Alte Reich aufbieten konnte.",
+     "hi": "यह दिखाता है कि पुराने साम्राज्य के पास कैसा संगठन, गणित और श्रमबल था।"
+    },
+    "people": [
+     {
+      "en": "Khufu (Cheops)",
+      "ta": "கூஃபு",
+      "de": "Cheops (Chufu)",
+      "hi": "खुफ़ू"
+     }
+    ],
+    "image": "civ-egypt"
+   },
+   {
+    "date": {
+     "en": "196 BC",
+     "ta": "கி.மு. 196",
+     "de": "196 v. Chr.",
+     "hi": "196 ई.पू."
+    },
+    "title": {
+     "en": "The Rosetta Stone Decree",
+     "ta": "ரொசெட்டா கல் ஆணை",
+     "de": "Das Dekret des Steins von Rosetta",
+     "hi": "रोसेटा शिलालेख की राजाज्ञा"
+    },
+    "text": {
+     "en": "A decree issued at Memphis is carved in hieroglyphic, Demotic and Greek.",
+     "ta": "மெம்பிசில் வெளியிடப்பட்ட ஓர் ஆணை ஹீரோகிளிஃப், டெமோடிக், கிரேக்கம் ஆகிய எழுத்துகளில் செதுக்கப்படுகிறது.",
+     "de": "Ein in Memphis erlassenes Dekret wird in Hieroglyphen, Demotisch und Griechisch eingemeißelt.",
+     "hi": "मेम्फ़िस में जारी एक राजाज्ञा चित्रलिपि, डेमोटिक और यूनानी लिपि में उकेरी जाती है।"
+    },
+    "significance": {
+     "en": "In 1822 Jean-François Champollion used the stone to decipher hieroglyphs, reopening Egypt’s written history.",
+     "ta": "1822-ல் ஜான்-ஃபிரான்சுவா சாம்போலியோன் இக்கல்லைப் பயன்படுத்தி ஹீரோகிளிஃப்களைப் படித்தறிந்து எகிப்தின் எழுத்து வரலாற்றைத் திறந்தார்.",
+     "de": "1822 entzifferte Jean-François Champollion mithilfe des Steins die Hieroglyphen und erschloss Ägyptens Schriftgeschichte neu.",
+     "hi": "1822 में ज़्यां-फ़्रांस्वा शैम्पोलियों ने इस शिला की मदद से चित्रलिपि पढ़ी और मिस्र का लिखित इतिहास फिर खोल दिया।"
+    },
+    "people": [
+     {
+      "en": "Ptolemy V",
+      "ta": "ஐந்தாம் தாலமி",
+      "de": "Ptolemaios V.",
+      "hi": "टॉलेमी पंचम"
+     },
+     {
+      "en": "Jean-François Champollion",
+      "ta": "ஜான்-ஃபிரான்சுவா சாம்போலியோன்",
+      "de": "Jean-François Champollion",
+      "hi": "ज़्यां-फ़्रांस्वा शैम्पोलियों"
+     }
+    ],
+    "image": "civ-egypt"
+   },
+   {
+    "date": {
+     "en": "30 BC",
+     "ta": "கி.மு. 30",
+     "de": "30 v. Chr.",
+     "hi": "30 ई.पू."
+    },
+    "title": {
+     "en": "The Last Pharaoh",
+     "ta": "கடைசி பாரோ",
+     "de": "Die letzte Pharaonin",
+     "hi": "अंतिम फ़राओ"
+    },
+    "text": {
+     "en": "After defeat by Octavian, Cleopatra VII dies and Egypt becomes a Roman province.",
+     "ta": "ஆக்டேவியனிடம் தோல்வியடைந்த பின் ஏழாம் கிளியோபாட்ரா மறைகிறார்; எகிப்து ரோமானிய மாகாணமாகிறது.",
+     "de": "Nach der Niederlage gegen Octavian stirbt Kleopatra VII., und Ägypten wird römische Provinz.",
+     "hi": "ऑक्टेवियन से हार के बाद क्लियोपेट्रा सप्तम की मृत्यु होती है और मिस्र रोमन प्रांत बन जाता है।"
+    },
+    "significance": {
+     "en": "It ends the Ptolemaic dynasty and Egypt’s long line of independent rulers.",
+     "ta": "இது தாலமி வம்சத்தையும் எகிப்தின் சுதந்திர ஆட்சியாளர் வரிசையையும் முடிவுக்குக் கொண்டுவருகிறது.",
+     "de": "Es beendet die Ptolemäerdynastie und Ägyptens lange Reihe unabhängiger Herrscher.",
+     "hi": "इससे टॉलेमी वंश और मिस्र के स्वतंत्र शासकों की लंबी परंपरा का अंत होता है।"
+    },
+    "people": [
+     {
+      "en": "Cleopatra VII",
+      "ta": "ஏழாம் கிளியோபாட்ரா",
+      "de": "Kleopatra VII.",
+      "hi": "क्लियोपेट्रा सप्तम"
+     },
+     {
+      "en": "Octavian",
+      "ta": "ஆக்டேவியன்",
+      "de": "Octavian",
+      "hi": "ऑक्टेवियन"
+     }
+    ],
+    "image": "person-cleopatra"
+   }
+  ]
+ },
+ {
+  "id": "rome",
+  "image": "civ-rome",
+  "related": [
+   "rome",
+   "rome-fall"
+  ],
+  "name": {
+   "en": "Roman Empire",
+   "ta": "ரோமானியப் பேரரசு",
+   "de": "Römisches Reich",
+   "hi": "रोमन साम्राज्य"
+  },
+  "range": {
+   "en": "753 BC – AD 476",
+   "ta": "கி.மு. 753 – கி.பி. 476",
+   "de": "753 v. Chr. – 476 n. Chr.",
+   "hi": "753 ई.पू. – 476 ई."
+  },
+  "intro": {
+   "en": "From a city on the Tiber to a Mediterranean empire, Rome left behind roads, law, language and monuments that still stand.",
+   "ta": "டைபர் நதிக்கரை நகரிலிருந்து மத்தியதரைக் கடல் பேரரசாக வளர்ந்த ரோம், இன்றும் நிற்கும் சாலைகள், சட்டம், மொழி, நினைவுச்சின்னங்களை விட்டுச் சென்றது.",
+   "de": "Von einer Stadt am Tiber zum Weltreich im Mittelmeerraum: Rom hinterließ Straßen, Recht, Sprache und Bauwerke, die noch heute stehen.",
+   "hi": "टाइबर नदी के एक नगर से भूमध्यसागरीय साम्राज्य तक — रोम ने सड़कें, कानून, भाषा और ऐसे स्मारक छोड़े जो आज भी खड़े हैं।"
+  },
+  "significance": {
+   "en": "Roman law, Latin and engineering shaped much of Europe’s later history and still influence legal and civic life today.",
+   "ta": "ரோமானிய சட்டம், இலத்தீன், பொறியியல் ஆகியவை ஐரோப்பாவின் பிற்கால வரலாற்றை வடிவமைத்தன; இன்றும் சட்டத்திலும் குடிமை வாழ்விலும் தாக்கம் செலுத்துகின்றன.",
+   "de": "Römisches Recht, Latein und Ingenieurskunst prägten Europas spätere Geschichte und wirken bis heute in Recht und Gemeinwesen fort.",
+   "hi": "रोमन कानून, लैटिन और इंजीनियरिंग ने यूरोप के बाद के इतिहास को गढ़ा और आज भी कानूनी व नागरिक जीवन को प्रभावित करते हैं।"
+  },
+  "achievements": [
+   {
+    "en": "Roads, aqueducts and concrete construction",
+    "ta": "சாலைகள், நீர்க்குழாய்ப் பாலங்கள், கான்கிரீட் கட்டுமானம்",
+    "de": "Straßen, Aquädukte und Betonbau",
+    "hi": "सड़कें, जलसेतु और कंक्रीट निर्माण"
+   },
+   {
+    "en": "Roman law and the Latin language",
+    "ta": "ரோமானிய சட்டமும் இலத்தீன் மொழியும்",
+    "de": "Römisches Recht und die lateinische Sprache",
+    "hi": "रोमन कानून और लैटिन भाषा"
+   },
+   {
+    "en": "A republic and later an empire governing many peoples",
+    "ta": "பல மக்களை ஆண்ட குடியரசும் பின்னர் பேரரசும்",
+    "de": "Eine Republik und später ein Kaiserreich über viele Völker",
+    "hi": "अनेक जनों पर शासन करने वाला गणराज्य और बाद में साम्राज्य"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "753 BC",
+     "ta": "கி.மு. 753",
+     "de": "753 v. Chr.",
+     "hi": "753 ई.पू."
+    },
+    "title": {
+     "en": "Traditional Founding of Rome",
+     "ta": "ரோம் நிறுவப்பட்ட மரபுத் தேதி",
+     "de": "Die traditionelle Gründung Roms",
+     "hi": "रोम की परंपरागत स्थापना"
+    },
+    "text": {
+     "en": "Roman tradition dates the city’s founding by Romulus to 753 BC.",
+     "ta": "ரோமுலஸ் நகரை நிறுவியது கி.மு. 753 என ரோமானிய மரபு கூறுகிறது.",
+     "de": "Die römische Überlieferung datiert die Gründung der Stadt durch Romulus auf 753 v. Chr.",
+     "hi": "रोमन परंपरा रोमुलस द्वारा नगर की स्थापना 753 ई.पू. में बताती है।"
+    },
+    "significance": {
+     "en": "Historians treat the story as legend, but it anchors how Romans told their own history.",
+     "ta": "வரலாற்றாசிரியர்கள் இதை புராணக்கதையாகக் கருதினாலும், ரோமானியர் தம் வரலாற்றைச் சொல்லும் அடித்தளமாக இது இருந்தது.",
+     "de": "Historiker sehen darin eine Legende, doch sie bestimmte, wie die Römer ihre eigene Geschichte erzählten.",
+     "hi": "इतिहासकार इसे किंवदंती मानते हैं, फिर भी रोमवासी अपना इतिहास इसी के आधार पर सुनाते थे।"
+    },
+    "people": [
+     {
+      "en": "Romulus (legendary)",
+      "ta": "ரோமுலஸ் (புராணம்)",
+      "de": "Romulus (legendär)",
+      "hi": "रोमुलस (पौराणिक)"
+     }
+    ],
+    "image": "period-classical"
+   },
+   {
+    "date": {
+     "en": "509 BC",
+     "ta": "கி.மு. 509",
+     "de": "509 v. Chr.",
+     "hi": "509 ई.पू."
+    },
+    "title": {
+     "en": "The Republic Begins",
+     "ta": "குடியரசு தொடங்குகிறது",
+     "de": "Beginn der Republik",
+     "hi": "गणराज्य की शुरुआत"
+    },
+    "text": {
+     "en": "By tradition the Romans expel their last king and create a republic led by elected magistrates and the Senate.",
+     "ta": "மரபுப்படி ரோமானியர் கடைசி மன்னரை விரட்டி, தேர்ந்தெடுக்கப்பட்ட அதிகாரிகளும் செனட்டும் வழிநடத்தும் குடியரசை அமைக்கின்றனர்.",
+     "de": "Der Überlieferung nach vertreiben die Römer ihren letzten König und schaffen eine Republik unter gewählten Beamten und dem Senat.",
+     "hi": "परंपरा के अनुसार रोमवासी अंतिम राजा को निकालकर निर्वाचित अधिकारियों और सीनेट द्वारा संचालित गणराज्य बनाते हैं।"
+    },
+    "significance": {
+     "en": "Its ideas of public office, law and shared government influenced later political thought.",
+     "ta": "பொதுப் பதவி, சட்டம், பகிர்ந்த ஆட்சி பற்றிய இதன் கருத்துகள் பிற்கால அரசியல் சிந்தனையைப் பாதித்தன.",
+     "de": "Ihre Vorstellungen von Amt, Recht und geteilter Herrschaft beeinflussten das spätere politische Denken.",
+     "hi": "सार्वजनिक पद, कानून और साझा शासन के इसके विचारों ने बाद की राजनीतिक सोच को प्रभावित किया।"
+    },
+    "people": [],
+    "image": "period-classical"
+   },
+   {
+    "date": {
+     "en": "27 BC",
+     "ta": "கி.மு. 27",
+     "de": "27 v. Chr.",
+     "hi": "27 ई.पू."
+    },
+    "title": {
+     "en": "Augustus, the First Emperor",
+     "ta": "முதல் பேரரசர் அகஸ்டஸ்",
+     "de": "Augustus, der erste Kaiser",
+     "hi": "प्रथम सम्राट ऑगस्टस"
+    },
+    "text": {
+     "en": "Octavian receives the title Augustus and becomes the first Roman emperor.",
+     "ta": "ஆக்டேவியன் அகஸ்டஸ் என்ற பட்டத்தைப் பெற்று முதல் ரோமானியப் பேரரசராகிறார்.",
+     "de": "Octavian erhält den Titel Augustus und wird der erste römische Kaiser.",
+     "hi": "ऑक्टेवियन को ऑगस्टस की उपाधि मिलती है और वे पहले रोमन सम्राट बनते हैं।"
+    },
+    "significance": {
+     "en": "The Empire begins, followed by a long period of relative stability known as the Pax Romana.",
+     "ta": "பேரரசு தொடங்குகிறது; அதைத் தொடர்ந்து பாக்ஸ் ரொமானா எனப்படும் நீண்ட ஒப்பீட்டு அமைதிக் காலம் வருகிறது.",
+     "de": "Das Kaiserreich beginnt, gefolgt von einer langen Phase relativer Stabilität, der Pax Romana.",
+     "hi": "साम्राज्य शुरू होता है और उसके बाद पैक्स रोमाना नामक सापेक्ष स्थिरता का लंबा दौर आता है।"
+    },
+    "people": [
+     {
+      "en": "Augustus (Octavian)",
+      "ta": "அகஸ்டஸ் (ஆக்டேவியன்)",
+      "de": "Augustus (Octavian)",
+      "hi": "ऑगस्टस (ऑक्टेवियन)"
+     }
+    ],
+    "image": "period-classical"
+   },
+   {
+    "date": {
+     "en": "AD 80",
+     "ta": "கி.பி. 80",
+     "de": "80 n. Chr.",
+     "hi": "80 ई."
+    },
+    "title": {
+     "en": "The Colosseum Opens",
+     "ta": "கொலோசியம் திறக்கப்படுகிறது",
+     "de": "Das Kolosseum wird eröffnet",
+     "hi": "कोलोसियम का उद्घाटन"
+    },
+    "text": {
+     "en": "The Flavian Amphitheatre is inaugurated in Rome, with seating for tens of thousands of spectators.",
+     "ta": "பிளேவியன் அரங்கம் ரோமில் திறக்கப்படுகிறது; பத்தாயிரக்கணக்கான பார்வையாளர்கள் அமரலாம்.",
+     "de": "Das Flavische Amphitheater wird in Rom eingeweiht und bietet Zehntausenden Zuschauern Platz.",
+     "hi": "फ्लेवियन एम्फ़ीथिएटर का रोम में उद्घाटन होता है, जिसमें हज़ारों दर्शक बैठ सकते थे।"
+    },
+    "significance": {
+     "en": "It remains one of the best-known examples of Roman engineering and concrete building.",
+     "ta": "ரோமானியப் பொறியியலுக்கும் கான்கிரீட் கட்டுமானத்துக்கும் மிகப் பிரபலமான எடுத்துக்காட்டுகளில் ஒன்றாக இது உள்ளது.",
+     "de": "Es gilt bis heute als eines der bekanntesten Beispiele römischer Ingenieurskunst und des Betonbaus.",
+     "hi": "यह रोमन इंजीनियरिंग और कंक्रीट निर्माण के सबसे प्रसिद्ध उदाहरणों में से एक है।"
+    },
+    "people": [
+     {
+      "en": "Vespasian",
+      "ta": "வெஸ்பாசியன்",
+      "de": "Vespasian",
+      "hi": "वेस्पासियन"
+     },
+     {
+      "en": "Titus",
+      "ta": "டைட்டஸ்",
+      "de": "Titus",
+      "hi": "टाइटस"
+     }
+    ],
+    "image": "civ-rome"
+   },
+   {
+    "date": {
+     "en": "AD 476",
+     "ta": "கி.பி. 476",
+     "de": "476 n. Chr.",
+     "hi": "476 ई."
+    },
+    "title": {
+     "en": "The Western Empire Ends",
+     "ta": "மேற்குப் பேரரசு முடிகிறது",
+     "de": "Das Ende des Weströmischen Reiches",
+     "hi": "पश्चिमी साम्राज्य का अंत"
+    },
+    "text": {
+     "en": "Romulus Augustulus, the last Western emperor, is deposed by Odoacer.",
+     "ta": "கடைசி மேற்குப் பேரரசர் ரோமுலஸ் அகஸ்டுலஸ் ஓடோவாசரால் பதவி நீக்கப்படுகிறார்.",
+     "de": "Romulus Augustulus, der letzte weströmische Kaiser, wird von Odoaker abgesetzt.",
+     "hi": "अंतिम पश्चिमी सम्राट रोमुलस ऑगस्टुलस को ओडोएसर पदच्युत कर देता है।"
+    },
+    "significance": {
+     "en": "This date is often used to mark the end of ancient Rome in the West; the Eastern Empire lasted until 1453.",
+     "ta": "மேற்கில் பண்டைய ரோமின் முடிவாக இத்தேதி பெரும்பாலும் குறிக்கப்படுகிறது; கிழக்குப் பேரரசு 1453 வரை நீடித்தது.",
+     "de": "Dieses Datum gilt oft als Ende des antiken Roms im Westen; das Oströmische Reich bestand bis 1453.",
+     "hi": "इस तिथि को अक्सर पश्चिम में प्राचीन रोम का अंत माना जाता है; पूर्वी साम्राज्य 1453 तक चला।"
+    },
+    "people": [
+     {
+      "en": "Romulus Augustulus",
+      "ta": "ரோமுலஸ் அகஸ்டுலஸ்",
+      "de": "Romulus Augustulus",
+      "hi": "रोमुलस ऑगस्टुलस"
+     },
+     {
+      "en": "Odoacer",
+      "ta": "ஓடோவாசர்",
+      "de": "Odoaker",
+      "hi": "ओडोएसर"
+     }
+    ],
+    "image": "event-rome-fall"
+   }
+  ]
+ },
+ {
+  "id": "greece",
+  "image": "civ-greece",
+  "related": [
+   "greece",
+   "parthenon"
+  ],
+  "name": {
+   "en": "Ancient Greece",
+   "ta": "பண்டைய கிரேக்கம்",
+   "de": "Das Antike Griechenland",
+   "hi": "प्राचीन यूनान"
+  },
+  "range": {
+   "en": "c. 800 BC – 146 BC",
+   "ta": "சுமார் கி.மு. 800 – கி.மு. 146",
+   "de": "ca. 800 v. Chr. – 146 v. Chr.",
+   "hi": "लगभग 800 ई.पू. – 146 ई.पू."
+  },
+  "intro": {
+   "en": "Independent city-states that gave the world early democracy, philosophy, theatre and the Olympic Games.",
+   "ta": "ஆரம்பகால ஜனநாயகம், தத்துவம், நாடகம், ஒலிம்பிக் போட்டிகளை உலகுக்கு அளித்த தன்னாட்சி நகர அரசுகள்.",
+   "de": "Unabhängige Stadtstaaten, die der Welt frühe Demokratie, Philosophie, Theater und die Olympischen Spiele schenkten.",
+   "hi": "स्वतंत्र नगर-राज्य जिन्होंने दुनिया को आरंभिक लोकतंत्र, दर्शन, रंगमंच और ओलंपिक खेल दिए।"
+  },
+  "significance": {
+   "en": "Greek ideas about citizenship, reasoning and art became foundations of later European and Mediterranean culture.",
+   "ta": "குடியுரிமை, பகுத்தறிவு, கலை பற்றிய கிரேக்கக் கருத்துகள் பிற்கால ஐரோப்பிய, மத்தியதரைக் கடல் பண்பாட்டின் அடித்தளங்களாயின.",
+   "de": "Griechische Ideen von Bürgerschaft, Vernunft und Kunst wurden zu Grundlagen der späteren europäischen und mediterranen Kultur.",
+   "hi": "नागरिकता, तर्क और कला के यूनानी विचार बाद की यूरोपीय और भूमध्यसागरीय संस्कृति की नींव बने।"
+  },
+  "achievements": [
+   {
+    "en": "Philosophy from Socrates, Plato and Aristotle",
+    "ta": "சாக்ரடீஸ், பிளேட்டோ, அரிஸ்டாட்டில் ஆகியோரின் தத்துவம்",
+    "de": "Philosophie von Sokrates, Platon und Aristoteles",
+    "hi": "सुकरात, प्लेटो और अरस्तू का दर्शन"
+   },
+   {
+    "en": "Theatre, with tragedy and comedy",
+    "ta": "சோக, நகைச்சுவை நாடகங்கள் கொண்ட நாடகக் கலை",
+    "de": "Theater mit Tragödie und Komödie",
+    "hi": "त्रासदी और हास्य सहित रंगमंच"
+   },
+   {
+    "en": "Classical architecture and early mathematics",
+    "ta": "செவ்வியல் கட்டடக்கலையும் ஆரம்பகால கணிதமும்",
+    "de": "Klassische Architektur und frühe Mathematik",
+    "hi": "शास्त्रीय वास्तुकला और आरंभिक गणित"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "776 BC",
+     "ta": "கி.மு. 776",
+     "de": "776 v. Chr.",
+     "hi": "776 ई.पू."
+    },
+    "title": {
+     "en": "The First Olympic Games",
+     "ta": "முதல் ஒலிம்பிக் போட்டிகள்",
+     "de": "Die ersten Olympischen Spiele",
+     "hi": "पहले ओलंपिक खेल"
+    },
+    "text": {
+     "en": "Greek tradition places the first Olympic Games at Olympia in 776 BC.",
+     "ta": "முதல் ஒலிம்பிக் போட்டிகள் ஒலிம்பியாவில் கி.மு. 776-ல் நடந்தன என கிரேக்க மரபு கூறுகிறது.",
+     "de": "Nach griechischer Überlieferung finden die ersten Olympischen Spiele 776 v. Chr. in Olympia statt.",
+     "hi": "यूनानी परंपरा के अनुसार पहले ओलंपिक खेल 776 ई.पू. में ओलंपिया में हुए।"
+    },
+    "significance": {
+     "en": "The Games show a shared Greek identity among rival city-states.",
+     "ta": "போட்டியிடும் நகர அரசுகளிடையே பகிர்ந்த கிரேக்க அடையாளத்தை இப்போட்டிகள் காட்டுகின்றன.",
+     "de": "Die Spiele zeigen eine gemeinsame griechische Identität unter rivalisierenden Stadtstaaten.",
+     "hi": "ये खेल प्रतिद्वंद्वी नगर-राज्यों के बीच साझा यूनानी पहचान दर्शाते हैं।"
+    },
+    "people": []
+   },
+   {
+    "date": {
+     "en": "c. 508 BC",
+     "ta": "சுமார் கி.மு. 508",
+     "de": "ca. 508 v. Chr.",
+     "hi": "लगभग 508 ई.पू."
+    },
+    "title": {
+     "en": "Democracy in Athens",
+     "ta": "ஏதென்ஸில் ஜனநாயகம்",
+     "de": "Demokratie in Athen",
+     "hi": "एथेंस में लोकतंत्र"
+    },
+    "text": {
+     "en": "Cleisthenes’ reforms give Athenian citizens a direct role in government.",
+     "ta": "கிளீஸ்தனீஸின் சீர்திருத்தங்கள் ஏதென்ஸ் குடிமக்களுக்கு ஆட்சியில் நேரடிப் பங்கை வழங்குகின்றன.",
+     "de": "Die Reformen des Kleisthenes geben den athenischen Bürgern eine unmittelbare Rolle in der Regierung.",
+     "hi": "क्लीस्थनीज़ के सुधार एथेंस के नागरिकों को शासन में सीधी भागीदारी देते हैं।"
+    },
+    "significance": {
+     "en": "Athenian democracy, limited to adult male citizens, became a lasting reference point for later democracies.",
+     "ta": "வயது வந்த ஆண் குடிமக்களுக்கு மட்டுமே இருந்தாலும், ஏதெனிய ஜனநாயகம் பிற்கால ஜனநாயகங்களுக்கு நிலையான முன்மாதிரியாயிற்று.",
+     "de": "Die athenische Demokratie, auf erwachsene männliche Bürger beschränkt, blieb ein dauerhafter Bezugspunkt späterer Demokratien.",
+     "hi": "एथेंस का लोकतंत्र, जो केवल वयस्क पुरुष नागरिकों तक सीमित था, बाद के लोकतंत्रों के लिए स्थायी संदर्भ बना।"
+    },
+    "people": [
+     {
+      "en": "Cleisthenes",
+      "ta": "கிளீஸ்தனீஸ்",
+      "de": "Kleisthenes",
+      "hi": "क्लीस्थनीज़"
+     }
+    ]
+   },
+   {
+    "date": {
+     "en": "490 BC",
+     "ta": "கி.மு. 490",
+     "de": "490 v. Chr.",
+     "hi": "490 ई.पू."
+    },
+    "title": {
+     "en": "The Battle of Marathon",
+     "ta": "மராத்தான் போர்",
+     "de": "Die Schlacht von Marathon",
+     "hi": "मैराथन का युद्ध"
+    },
+    "text": {
+     "en": "Athenian and Plataean forces defeat a Persian army at Marathon.",
+     "ta": "மராத்தானில் ஏதென்ஸ், பிளாட்டியா படைகள் பாரசீகப் படையை வெல்கின்றன.",
+     "de": "Athenische und plataiische Truppen besiegen bei Marathon ein persisches Heer.",
+     "hi": "एथेंस और प्लेटिया की सेनाएँ मैराथन में फ़ारसी सेना को हराती हैं।"
+    },
+    "significance": {
+     "en": "The victory boosted Greek confidence before the larger Persian invasion of 480 BC.",
+     "ta": "கி.மு. 480-ன் பெரிய பாரசீகப் படையெடுப்புக்கு முன் இவ்வெற்றி கிரேக்கரின் நம்பிக்கையை உயர்த்தியது.",
+     "de": "Der Sieg stärkte das griechische Selbstvertrauen vor der größeren persischen Invasion von 480 v. Chr.",
+     "hi": "इस जीत ने 480 ई.पू. के बड़े फ़ारसी आक्रमण से पहले यूनानियों का आत्मविश्वास बढ़ाया।"
+    },
+    "people": [
+     {
+      "en": "Miltiades",
+      "ta": "மில்டியடீஸ்",
+      "de": "Miltiades",
+      "hi": "मिल्टियाडीज़"
+     }
+    ],
+    "image": "civ-greece"
+   },
+   {
+    "date": {
+     "en": "447 BC",
+     "ta": "கி.மு. 447",
+     "de": "447 v. Chr.",
+     "hi": "447 ई.पू."
+    },
+    "title": {
+     "en": "The Parthenon Is Begun",
+     "ta": "பார்த்தினான் கட்டுமானம் தொடக்கம்",
+     "de": "Baubeginn des Parthenon",
+     "hi": "पार्थेनन का निर्माण आरंभ"
+    },
+    "text": {
+     "en": "Athens begins a marble temple to Athena on the Acropolis.",
+     "ta": "ஏதென்ஸ் அக்ரோபொலிஸில் அதீனாவுக்கான பளிங்குக் கோயிலைக் கட்டத் தொடங்குகிறது.",
+     "de": "Athen beginnt auf der Akropolis den Bau eines Marmortempels für Athene.",
+     "hi": "एथेंस एक्रोपोलिस पर एथेना के लिए संगमरमर का मंदिर बनाना शुरू करता है।"
+    },
+    "significance": {
+     "en": "It became a lasting symbol of classical art and of Athens at the height of its power.",
+     "ta": "செவ்வியல் கலையின் அடையாளமாகவும் ஏதென்ஸ் உச்சத்திலிருந்த காலத்தின் சின்னமாகவும் அது நிலைத்தது.",
+     "de": "Er wurde zum bleibenden Symbol klassischer Kunst und Athens auf dem Höhepunkt seiner Macht.",
+     "hi": "यह शास्त्रीय कला और एथेंस की शक्ति के शिखर का स्थायी प्रतीक बना।"
+    },
+    "people": [
+     {
+      "en": "Pericles",
+      "ta": "பெரிக்ளீஸ்",
+      "de": "Perikles",
+      "hi": "पेरिक्लीज़"
+     },
+     {
+      "en": "Ictinus",
+      "ta": "இக்டினஸ்",
+      "de": "Iktinos",
+      "hi": "इक्टिनस"
+     },
+     {
+      "en": "Phidias",
+      "ta": "ஃபீடியாஸ்",
+      "de": "Phidias",
+      "hi": "फ़ीडियास"
+     }
+    ],
+    "image": "event-parthenon"
+   },
+   {
+    "date": {
+     "en": "336 BC",
+     "ta": "கி.மு. 336",
+     "de": "336 v. Chr.",
+     "hi": "336 ई.पू."
+    },
+    "title": {
+     "en": "Alexander the Great",
+     "ta": "மகா அலெக்சாண்டர்",
+     "de": "Alexander der Große",
+     "hi": "सिकंदर महान"
+    },
+    "text": {
+     "en": "Alexander becomes king of Macedon and soon leads his army east across the Persian Empire.",
+     "ta": "அலெக்சாண்டர் மாசிடோனின் மன்னராகி, விரைவில் தன் படையை பாரசீகப் பேரரசு வழியாகக் கிழக்கே நடத்துகிறார்.",
+     "de": "Alexander wird König von Makedonien und führt sein Heer bald nach Osten durch das Perserreich.",
+     "hi": "सिकंदर मकदूनिया का राजा बनता है और जल्द ही अपनी सेना को फ़ारसी साम्राज्य से होकर पूर्व की ओर ले जाता है।"
+    },
+    "significance": {
+     "en": "His campaigns spread Greek language and ideas across a vast region, creating the Hellenistic world.",
+     "ta": "அவரது படையெடுப்புகள் கிரேக்க மொழியையும் கருத்துகளையும் பரந்த பகுதியில் பரப்பி ஹெலனிய உலகை உருவாக்கின.",
+     "de": "Seine Feldzüge verbreiteten griechische Sprache und Ideen über ein weites Gebiet und schufen die hellenistische Welt.",
+     "hi": "उसके अभियानों ने यूनानी भाषा और विचारों को विशाल क्षेत्र में फैलाकर हेलेनिस्टिक दुनिया बनाई।"
+    },
+    "people": [
+     {
+      "en": "Alexander III of Macedon",
+      "ta": "மாசிடோனின் மூன்றாம் அலெக்சாண்டர்",
+      "de": "Alexander III. von Makedonien",
+      "hi": "मकदूनिया का सिकंदर तृतीय"
+     }
+    ],
+    "image": "civ-greece"
+   }
+  ]
+ },
+ {
+  "id": "indus",
+  "image": "civ-indus",
+  "related": [
+   "indus"
+  ],
+  "name": {
+   "en": "Indus Valley Civilization",
+   "ta": "சிந்து சமவெளி நாகரிகம்",
+   "de": "Indus-Kultur",
+   "hi": "सिंधु घाटी सभ्यता"
+  },
+  "range": {
+   "en": "c. 3300 BC – c. 1300 BC",
+   "ta": "சுமார் கி.மு. 3300 – சுமார் கி.மு. 1300",
+   "de": "ca. 3300 v. Chr. – ca. 1300 v. Chr.",
+   "hi": "लगभग 3300 ई.पू. – लगभग 1300 ई.पू."
+  },
+  "intro": {
+   "en": "One of the world’s earliest urban civilizations, known for planned cities, drainage systems and a script that has never been deciphered.",
+   "ta": "உலகின் மிகப் பழைய நகர நாகரிகங்களில் ஒன்று; திட்டமிட்ட நகரங்கள், வடிகால் அமைப்புகள், இன்னும் படிக்கப்படாத எழுத்துக்காகப் பெயர் பெற்றது.",
+   "de": "Eine der frühesten Stadtkulturen der Welt, bekannt für geplante Städte, Entwässerungssysteme und eine bis heute unentzifferte Schrift.",
+   "hi": "दुनिया की सबसे प्राचीन नगरीय सभ्यताओं में से एक, जो नियोजित शहरों, जल-निकासी व्यवस्था और आज तक न पढ़ी जा सकी लिपि के लिए जानी जाती है।"
+  },
+  "significance": {
+   "en": "The Indus cities show that organised urban life, trade and public works existed in South Asia more than 4,000 years ago.",
+   "ta": "4,000 ஆண்டுகளுக்கு முன்பே தெற்காசியாவில் ஒழுங்கமைந்த நகர வாழ்வும் வணிகமும் பொதுப் பணிகளும் இருந்ததை சிந்து நகரங்கள் காட்டுகின்றன.",
+   "de": "Die Indus-Städte zeigen, dass es in Südasien schon vor über 4.000 Jahren organisiertes Stadtleben, Handel und öffentliche Bauten gab.",
+   "hi": "सिंधु नगर दिखाते हैं कि दक्षिण एशिया में 4,000 से अधिक वर्ष पहले ही संगठित नगर-जीवन, व्यापार और सार्वजनिक निर्माण मौजूद थे।"
+  },
+  "achievements": [
+   {
+    "en": "Grid-plan cities with covered drains",
+    "ta": "மூடிய வடிகால்களுடன் கூடிய கட்டமைப்பு நகரங்கள்",
+    "de": "Planstädte mit überdeckter Kanalisation",
+    "hi": "ढकी नालियों वाले ग्रिड-योजना के शहर"
+   },
+   {
+    "en": "Standardised weights and measures",
+    "ta": "தரப்படுத்தப்பட்ட எடைகளும் அளவுகளும்",
+    "de": "Standardisierte Gewichte und Maße",
+    "hi": "मानकीकृत बाट और माप"
+   },
+   {
+    "en": "Carved seals with a script still undeciphered",
+    "ta": "இன்னும் படிக்கப்படாத எழுத்துடன் செதுக்கப்பட்ட முத்திரைகள்",
+    "de": "Geschnitzte Siegel mit einer bis heute unentzifferten Schrift",
+    "hi": "अब तक अपठित लिपि वाली उत्कीर्ण मुहरें"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "c. 3300 BC",
+     "ta": "சுமார் கி.மு. 3300",
+     "de": "ca. 3300 v. Chr.",
+     "hi": "लगभग 3300 ई.पू."
+    },
+    "title": {
+     "en": "Early Harappan Settlements",
+     "ta": "ஆரம்பகால ஹரப்பா குடியிருப்புகள்",
+     "de": "Frühe Harappa-Siedlungen",
+     "hi": "आरंभिक हड़प्पा बस्तियाँ"
+    },
+    "text": {
+     "en": "Farming villages and craft towns spread across the Indus plains.",
+     "ta": "வேளாண் கிராமங்களும் கைவினை நகரங்களும் சிந்து சமவெளியில் பரவுகின்றன.",
+     "de": "Bauerndörfer und Handwerkersiedlungen breiten sich in der Indus-Ebene aus.",
+     "hi": "कृषि-ग्राम और शिल्प-नगर सिंधु के मैदानों में फैलते हैं।"
+    },
+    "significance": {
+     "en": "These communities laid the groundwork for the later cities.",
+     "ta": "பிற்கால நகரங்களுக்கு இச்சமூகங்கள் அடித்தளமிட்டன.",
+     "de": "Diese Gemeinschaften bereiteten die späteren Städte vor.",
+     "hi": "इन समुदायों ने बाद के शहरों की नींव रखी।"
+    },
+    "people": [],
+    "image": "civ-indus"
+   },
+   {
+    "date": {
+     "en": "c. 2600 BC",
+     "ta": "சுமார் கி.மு. 2600",
+     "de": "ca. 2600 v. Chr.",
+     "hi": "लगभग 2600 ई.पू."
+    },
+    "title": {
+     "en": "The Cities Emerge",
+     "ta": "நகரங்கள் உருவாகின்றன",
+     "de": "Die Städte entstehen",
+     "hi": "नगरों का उदय"
+    },
+    "text": {
+     "en": "Planned cities such as Harappa and Mohenjo-daro develop, with straight streets and drainage.",
+     "ta": "ஹரப்பா, மொகஞ்சதாரோ போன்ற திட்டமிட்ட நகரங்கள் நேரான தெருக்களோடும் வடிகால்களோடும் உருவாகின்றன.",
+     "de": "Geplante Städte wie Harappa und Mohenjo-Daro entstehen, mit geraden Straßen und Entwässerung.",
+     "hi": "हड़प्पा और मोहनजोदड़ो जैसे नियोजित शहर सीधी सड़कों और जल-निकासी के साथ विकसित होते हैं।"
+    },
+    "significance": {
+     "en": "This is among the world’s earliest examples of large-scale urban planning.",
+     "ta": "பெரிய அளவிலான நகரத் திட்டமிடலுக்கு உலகின் ஆரம்பகால எடுத்துக்காட்டுகளில் இதுவும் ஒன்று.",
+     "de": "Dies gehört zu den frühesten Beispielen großräumiger Stadtplanung weltweit.",
+     "hi": "यह बड़े पैमाने की नगर-योजना के विश्व के सबसे पुराने उदाहरणों में से एक है।"
+    },
+    "people": [],
+    "image": "civ-indus"
+   },
+   {
+    "date": {
+     "en": "c. 2600–1900 BC",
+     "ta": "சுமார் கி.மு. 2600–1900",
+     "de": "ca. 2600–1900 v. Chr.",
+     "hi": "लगभग 2600–1900 ई.पू."
+    },
+    "title": {
+     "en": "The Great Bath of Mohenjo-daro",
+     "ta": "மொகஞ்சதாரோவின் பெருங்குளம்",
+     "de": "Das Große Bad von Mohenjo-Daro",
+     "hi": "मोहनजोदड़ो का विशाल स्नानागार"
+    },
+    "text": {
+     "en": "A large, waterproofed brick tank stands at the heart of the citadel.",
+     "ta": "கோட்டைப் பகுதியின் நடுவே நீர் கசியாத செங்கல் பெருந்தொட்டி உள்ளது.",
+     "de": "Ein großes, wasserdicht gebautes Ziegelbecken liegt im Zentrum der Zitadelle.",
+     "hi": "गढ़ के केंद्र में ईंटों से बना एक बड़ा, जलरोधी कुंड स्थित है।"
+    },
+    "significance": {
+     "en": "It points to advanced water engineering; its exact purpose is still debated.",
+     "ta": "இது மேம்பட்ட நீர்ப் பொறியியலைக் காட்டுகிறது; இதன் சரியான நோக்கம் இன்னும் விவாதத்தில் உள்ளது.",
+     "de": "Es zeugt von fortgeschrittener Wasserbautechnik; sein genauer Zweck ist bis heute umstritten.",
+     "hi": "यह उन्नत जल-इंजीनियरिंग का संकेत देता है; इसका सटीक उद्देश्य अब भी बहस का विषय है।"
+    },
+    "people": [],
+    "image": "civ-indus"
+   },
+   {
+    "date": {
+     "en": "c. 1900 BC",
+     "ta": "சுமார் கி.மு. 1900",
+     "de": "ca. 1900 v. Chr.",
+     "hi": "लगभग 1900 ई.पू."
+    },
+    "title": {
+     "en": "Decline of the Cities",
+     "ta": "நகரங்களின் வீழ்ச்சி",
+     "de": "Niedergang der Städte",
+     "hi": "नगरों का पतन"
+    },
+    "text": {
+     "en": "The large cities are gradually abandoned; shifting rivers and a changing climate are among the proposed causes.",
+     "ta": "பெரிய நகரங்கள் படிப்படியாகக் கைவிடப்படுகின்றன; ஆறுகள் திசைமாறியதும் காலநிலை மாற்றமும் முன்வைக்கப்படும் காரணங்களில் அடங்கும்.",
+     "de": "Die großen Städte werden nach und nach aufgegeben; sich verlagernde Flüsse und ein verändertes Klima gehören zu den vermuteten Ursachen.",
+     "hi": "बड़े शहर धीरे-धीरे छोड़ दिए जाते हैं; नदियों के मार्ग बदलना और जलवायु परिवर्तन प्रस्तावित कारणों में हैं।"
+    },
+    "significance": {
+     "en": "Scholars still debate the causes, and no single explanation is universally accepted.",
+     "ta": "காரணங்கள் குறித்து அறிஞர்கள் இன்னும் விவாதிக்கின்றனர்; எந்த ஒரு விளக்கமும் அனைவராலும் ஏற்கப்படவில்லை.",
+     "de": "Die Ursachen werden weiterhin diskutiert; keine einzelne Erklärung ist allgemein anerkannt.",
+     "hi": "विद्वान अब भी कारणों पर बहस करते हैं; कोई एक व्याख्या सर्वमान्य नहीं है।"
+    },
+    "people": [],
+    "image": "civ-indus"
+   },
+   {
+    "date": {
+     "en": "1921",
+     "ta": "1921",
+     "de": "1921",
+     "hi": "1921"
+    },
+    "title": {
+     "en": "Rediscovery",
+     "ta": "மீள்கண்டுபிடிப்பு",
+     "de": "Wiederentdeckung",
+     "hi": "पुनः खोज"
+    },
+    "text": {
+     "en": "Excavations at Harappa (from 1921) and Mohenjo-daro (from 1922) reveal the civilization to the modern world.",
+     "ta": "ஹரப்பா (1921 முதல்), மொகஞ்சதாரோ (1922 முதல்) அகழாய்வுகள் இந்நாகரிகத்தை நவீன உலகுக்கு வெளிப்படுத்துகின்றன.",
+     "de": "Ausgrabungen in Harappa (ab 1921) und Mohenjo-Daro (ab 1922) machen die Kultur der modernen Welt bekannt.",
+     "hi": "हड़प्पा (1921 से) और मोहनजोदड़ो (1922 से) की खुदाइयाँ इस सभ्यता को आधुनिक दुनिया के सामने लाती हैं।"
+    },
+    "significance": {
+     "en": "The finds pushed back the known history of South Asian urban life by thousands of years.",
+     "ta": "இக்கண்டுபிடிப்புகள் தெற்காசிய நகர வாழ்வின் அறியப்பட்ட வரலாற்றை ஆயிரக்கணக்கான ஆண்டுகள் பின்னோக்கித் தள்ளின.",
+     "de": "Die Funde verlängerten die bekannte Geschichte des südasiatischen Stadtlebens um Jahrtausende.",
+     "hi": "इन खोजों ने दक्षिण एशिया के नगर-जीवन के ज्ञात इतिहास को हज़ारों वर्ष पीछे पहुँचा दिया।"
+    },
+    "people": [
+     {
+      "en": "Daya Ram Sahni",
+      "ta": "தயா ராம் சஹ்னி",
+      "de": "Daya Ram Sahni",
+      "hi": "दयाराम साहनी"
+     },
+     {
+      "en": "R. D. Banerji",
+      "ta": "ஆர். டி. பானர்ஜி",
+      "de": "R. D. Banerji",
+      "hi": "आर. डी. बनर्जी"
+     }
+    ],
+    "image": "civ-indus"
+   }
+  ]
+ },
+ {
+  "id": "china",
+  "image": "event-qin",
+  "related": [
+   "qin"
+  ],
+  "name": {
+   "en": "Ancient China",
+   "ta": "பண்டைய சீனா",
+   "de": "Das Antike China",
+   "hi": "प्राचीन चीन"
+  },
+  "range": {
+   "en": "c. 1600 BC – AD 220",
+   "ta": "சுமார் கி.மு. 1600 – கி.பி. 220",
+   "de": "ca. 1600 v. Chr. – 220 n. Chr.",
+   "hi": "लगभग 1600 ई.पू. – 220 ई."
+  },
+  "intro": {
+   "en": "From the Shang dynasty to the Han, early China developed writing, a unified state and inventions that travelled the world.",
+   "ta": "ஷாங் வம்சம் முதல் ஹான் வரை, ஆரம்பகால சீனா எழுத்து, ஒன்றிணைந்த அரசு, உலகெங்கும் சென்ற கண்டுபிடிப்புகளை உருவாக்கியது.",
+   "de": "Von der Shang- bis zur Han-Dynastie entwickelte das frühe China Schrift, einen geeinten Staat und Erfindungen, die um die Welt reisten.",
+   "hi": "शांग से हान राजवंश तक, प्रारंभिक चीन ने लेखन, एकीकृत राज्य और ऐसे आविष्कार विकसित किए जो पूरी दुनिया में पहुँचे।"
+  },
+  "significance": {
+   "en": "Early China shaped a state, a script and a bureaucratic tradition that continued for centuries.",
+   "ta": "ஆரம்பகால சீனா பல நூற்றாண்டுகள் தொடர்ந்த அரசு, எழுத்து, அதிகார அமைப்பு மரபை உருவாக்கியது.",
+   "de": "Das frühe China prägte einen Staat, eine Schrift und eine Verwaltungstradition, die Jahrhunderte fortbestanden.",
+   "hi": "प्रारंभिक चीन ने एक राज्य, एक लिपि और प्रशासनिक परंपरा गढ़ी जो सदियों तक चलती रही।"
+  },
+  "achievements": [
+   {
+    "en": "Paper and silk production",
+    "ta": "காகிதம், பட்டு உற்பத்தி",
+    "de": "Papier- und Seidenherstellung",
+    "hi": "कागज़ और रेशम का उत्पादन"
+   },
+   {
+    "en": "Standardised writing, weights and measures under the Qin",
+    "ta": "சின் ஆட்சியில் தரப்படுத்தப்பட்ட எழுத்து, எடை, அளவு",
+    "de": "Vereinheitlichte Schrift, Gewichte und Maße unter den Qin",
+    "hi": "छिन शासन में मानकीकृत लेखन, बाट और माप"
+   },
+   {
+    "en": "Trade routes linking China with Central Asia and beyond",
+    "ta": "சீனாவை மத்திய ஆசியாவுடன் இணைத்த வணிகப் பாதைகள்",
+    "de": "Handelswege, die China mit Zentralasien und darüber hinaus verbanden",
+    "hi": "चीन को मध्य एशिया और उससे आगे जोड़ने वाले व्यापार मार्ग"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "c. 1600 BC",
+     "ta": "சுமார் கி.மு. 1600",
+     "de": "ca. 1600 v. Chr.",
+     "hi": "लगभग 1600 ई.पू."
+    },
+    "title": {
+     "en": "The Shang Dynasty",
+     "ta": "ஷாங் வம்சம்",
+     "de": "Die Shang-Dynastie",
+     "hi": "शांग राजवंश"
+    },
+    "text": {
+     "en": "The Shang rule the Yellow River region; their oracle-bone inscriptions are the earliest known Chinese writing.",
+     "ta": "ஷாங் வம்சம் மஞ்சள் ஆற்றுப் பகுதியை ஆள்கிறது; அவர்களின் எலும்புக் குறிப்புகள் அறியப்பட்ட மிகப் பழைய சீன எழுத்து.",
+     "de": "Die Shang herrschen im Gelbflussgebiet; ihre Orakelknocheninschriften sind die früheste bekannte chinesische Schrift.",
+     "hi": "शांग राजवंश पीली नदी क्षेत्र पर शासन करता है; उनके दैवज्ञ-अस्थि अभिलेख चीनी लेखन के सबसे प्राचीन ज्ञात नमूने हैं।"
+    },
+    "significance": {
+     "en": "Chinese characters in use today descend from this early script.",
+     "ta": "இன்று பயன்படும் சீன எழுத்துகள் இந்த ஆரம்ப எழுத்திலிருந்து வளர்ந்தவை.",
+     "de": "Die heutigen chinesischen Schriftzeichen stammen von dieser frühen Schrift ab.",
+     "hi": "आज प्रयुक्त चीनी अक्षर इसी आरंभिक लिपि से विकसित हुए हैं।"
+    },
+    "people": []
+   },
+   {
+    "date": {
+     "en": "221 BC",
+     "ta": "கி.மு. 221",
+     "de": "221 v. Chr.",
+     "hi": "221 ई.पू."
+    },
+    "title": {
+     "en": "Qin Unifies China",
+     "ta": "சின் சீனாவை ஒன்றிணைக்கிறது",
+     "de": "Qin einigt China",
+     "hi": "छिन द्वारा चीन का एकीकरण"
+    },
+    "text": {
+     "en": "The king of Qin conquers the rival states and takes the title Qin Shi Huang, “First Emperor”.",
+     "ta": "சின் மன்னன் போட்டி அரசுகளை வென்று “முதல் பேரரசர்” எனும் பொருளுடைய சின் ஷி ஹுவாங் பட்டத்தை ஏற்கிறார்.",
+     "de": "Der König von Qin erobert die rivalisierenden Staaten und nimmt den Titel Qin Shihuangdi, „Erster Kaiser“, an.",
+     "hi": "छिन का राजा प्रतिद्वंद्वी राज्यों को जीतकर छिन शी हुआंग, यानी “प्रथम सम्राट”, की उपाधि धारण करता है।"
+    },
+    "significance": {
+     "en": "He standardised writing, weights and measures; his tomb is guarded by the Terracotta Army.",
+     "ta": "அவர் எழுத்து, எடை, அளவுகளைத் தரப்படுத்தினார்; அவரது கல்லறையை டெரகோட்டா படை காக்கிறது.",
+     "de": "Er vereinheitlichte Schrift, Gewichte und Maße; sein Grab wird von der Terrakotta-Armee bewacht.",
+     "hi": "उसने लेखन, बाट और माप का मानकीकरण किया; उसकी समाधि की रक्षा टेराकोटा सेना करती है।"
+    },
+    "people": [
+     {
+      "en": "Qin Shi Huang",
+      "ta": "சின் ஷி ஹுவாங்",
+      "de": "Qin Shihuangdi",
+      "hi": "छिन शी हुआंग"
+     }
+    ],
+    "image": "event-qin"
+   },
+   {
+    "date": {
+     "en": "206 BC",
+     "ta": "கி.மு. 206",
+     "de": "206 v. Chr.",
+     "hi": "206 ई.पू."
+    },
+    "title": {
+     "en": "The Han Dynasty Begins",
+     "ta": "ஹான் வம்சம் தொடங்குகிறது",
+     "de": "Beginn der Han-Dynastie",
+     "hi": "हान राजवंश की शुरुआत"
+    },
+    "text": {
+     "en": "Liu Bang founds the Han dynasty after the Qin dynasty collapses.",
+     "ta": "சின் வம்சம் வீழ்ந்தபின் லியு பாங் ஹான் வம்சத்தை நிறுவுகிறார்.",
+     "de": "Liu Bang gründet die Han-Dynastie nach dem Zusammenbruch der Qin.",
+     "hi": "छिन राजवंश के पतन के बाद लियू बांग हान राजवंश की स्थापना करता है।"
+    },
+    "significance": {
+     "en": "Han rule shaped Chinese identity; many Chinese still call themselves the “Han people”.",
+     "ta": "ஹான் ஆட்சி சீன அடையாளத்தை வடிவமைத்தது; பல சீனர்கள் இன்றும் தங்களை “ஹான் மக்கள்” என்கின்றனர்.",
+     "de": "Die Han-Herrschaft prägte die chinesische Identität; viele Chinesen nennen sich noch heute „Han-Chinesen“.",
+     "hi": "हान शासन ने चीनी पहचान गढ़ी; आज भी अनेक चीनी स्वयं को “हान लोग” कहते हैं।"
+    },
+    "people": [
+     {
+      "en": "Liu Bang (Emperor Gaozu)",
+      "ta": "லியு பாங் (பேரரசர் காவ்சு)",
+      "de": "Liu Bang (Kaiser Gaozu)",
+      "hi": "लियू बांग (सम्राट गाओज़ू)"
+     }
+    ]
+   },
+   {
+    "date": {
+     "en": "c. 138 BC",
+     "ta": "சுமார் கி.மு. 138",
+     "de": "ca. 138 v. Chr.",
+     "hi": "लगभग 138 ई.पू."
+    },
+    "title": {
+     "en": "Zhang Qian Travels West",
+     "ta": "ஜாங் சியான் மேற்கே பயணம்",
+     "de": "Zhang Qians Reise nach Westen",
+     "hi": "झांग छियान की पश्चिम यात्रा"
+    },
+    "text": {
+     "en": "Sent by Emperor Wu, Zhang Qian travels into Central Asia, helping open the routes later known as the Silk Road.",
+     "ta": "பேரரசர் வூவால் அனுப்பப்பட்ட ஜாங் சியான் மத்திய ஆசியாவுக்குப் பயணிக்கிறார்; பின்னர் பட்டுப்பாதை என அறியப்பட்ட வழிகளைத் திறக்க உதவுகிறார்.",
+     "de": "Von Kaiser Wu entsandt, reist Zhang Qian nach Zentralasien und hilft, die später Seidenstraße genannten Routen zu öffnen.",
+     "hi": "सम्राट वू द्वारा भेजे गए झांग छियान मध्य एशिया जाते हैं और बाद में रेशम मार्ग कहलाने वाले रास्ते खोलने में मदद करते हैं।"
+    },
+    "significance": {
+     "en": "Goods, ideas and technologies began to move between East and West.",
+     "ta": "பொருட்களும் கருத்துகளும் தொழில்நுட்பங்களும் கிழக்கிற்கும் மேற்கிற்கும் இடையே நகரத் தொடங்கின.",
+     "de": "Waren, Ideen und Technologien begannen zwischen Ost und West zu wandern.",
+     "hi": "वस्तुएँ, विचार और तकनीकें पूर्व और पश्चिम के बीच आने-जाने लगीं।"
+    },
+    "people": [
+     {
+      "en": "Zhang Qian",
+      "ta": "ஜாங் சியான்",
+      "de": "Zhang Qian",
+      "hi": "झांग छियान"
+     },
+     {
+      "en": "Emperor Wu of Han",
+      "ta": "ஹான் பேரரசர் வூ",
+      "de": "Kaiser Wu von Han",
+      "hi": "हान सम्राट वू"
+     }
+    ]
+   },
+   {
+    "date": {
+     "en": "AD 105",
+     "ta": "கி.பி. 105",
+     "de": "105 n. Chr.",
+     "hi": "105 ई."
+    },
+    "title": {
+     "en": "Paper Is Improved",
+     "ta": "காகிதம் மேம்படுத்தப்படுகிறது",
+     "de": "Verbesserung des Papiers",
+     "hi": "कागज़ का सुधार"
+    },
+    "text": {
+     "en": "Court official Cai Lun is traditionally credited with improving papermaking and presenting it to the emperor.",
+     "ta": "அரசவை அதிகாரி சாய் லூன் காகிதத் தயாரிப்பை மேம்படுத்திப் பேரரசரிடம் வழங்கியதாக மரபு கூறுகிறது.",
+     "de": "Der Hofbeamte Cai Lun gilt überlieferungsgemäß als Verbesserer der Papierherstellung, die er dem Kaiser vorstellte.",
+     "hi": "परंपरा में दरबारी अधिकारी साई लुन को कागज़ बनाने की विधि सुधारकर सम्राट को प्रस्तुत करने का श्रेय दिया जाता है।"
+    },
+    "significance": {
+     "en": "Paper later spread across Asia and to Europe, transforming how knowledge was recorded.",
+     "ta": "காகிதம் பின்னர் ஆசியா முழுவதும் ஐரோப்பாவுக்கும் பரவி அறிவைப் பதிவு செய்யும் முறையை மாற்றியது.",
+     "de": "Papier verbreitete sich später in Asien und Europa und veränderte, wie Wissen festgehalten wurde.",
+     "hi": "कागज़ बाद में पूरे एशिया और यूरोप में फैला और ज्ञान दर्ज करने का तरीका बदल दिया।"
+    },
+    "people": [
+     {
+      "en": "Cai Lun",
+      "ta": "சாய் லூன்",
+      "de": "Cai Lun",
+      "hi": "साई लुन"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "medieval",
+  "image": "period-medieval",
+  "related": [
+   "magna-carta"
+  ],
+  "name": {
+   "en": "Medieval Europe",
+   "ta": "இடைக்கால ஐரோப்பா",
+   "de": "Das Mittelalterliche Europa",
+   "hi": "मध्यकालीन यूरोप"
+  },
+  "range": {
+   "en": "c. AD 500 – c. AD 1500",
+   "ta": "சுமார் கி.பி. 500 – சுமார் கி.பி. 1500",
+   "de": "ca. 500 n. Chr. – ca. 1500 n. Chr.",
+   "hi": "लगभग 500 ई. – लगभग 1500 ई."
+  },
+  "intro": {
+   "en": "A thousand years of kingdoms, castles, cathedrals and universities, shaped by faith, feudal society and the plague.",
+   "ta": "அரசுகள், கோட்டைகள், தேவாலயங்கள், பல்கலைக்கழகங்கள் நிறைந்த ஆயிரம் ஆண்டுகள்; நம்பிக்கை, நிலக்கிழார் சமூகம், கொள்ளைநோயால் வடிவமைக்கப்பட்டது.",
+   "de": "Tausend Jahre voller Königreiche, Burgen, Kathedralen und Universitäten, geprägt von Glaube, Feudalgesellschaft und Pest.",
+   "hi": "राज्यों, किलों, गिरजाघरों और विश्वविद्यालयों के एक हज़ार वर्ष, जो आस्था, सामंती समाज और महामारी से आकार लेते रहे।"
+  },
+  "significance": {
+   "en": "Medieval Europe produced lasting institutions — universities, parliaments and legal limits on rulers — as well as great architecture.",
+   "ta": "இடைக்கால ஐரோப்பா பல்கலைக்கழகங்கள், நாடாளுமன்றங்கள், ஆட்சியாளர் மீதான சட்ட வரம்புகள் போன்ற நிலைத்த அமைப்புகளையும் சிறந்த கட்டடக்கலையையும் தந்தது.",
+   "de": "Das mittelalterliche Europa brachte dauerhafte Institutionen hervor – Universitäten, Parlamente und rechtliche Grenzen für Herrscher – sowie große Architektur.",
+   "hi": "मध्यकालीन यूरोप ने विश्वविद्यालय, संसदें और शासकों पर कानूनी सीमाएँ जैसी स्थायी संस्थाएँ तथा महान वास्तुकला दी।"
+  },
+  "achievements": [
+   {
+    "en": "Gothic cathedrals and stone castles",
+    "ta": "கோதிக் தேவாலயங்களும் கற்கோட்டைகளும்",
+    "de": "Gotische Kathedralen und Steinburgen",
+    "hi": "गॉथिक गिरजाघर और पत्थर के किले"
+   },
+   {
+    "en": "The first universities",
+    "ta": "முதல் பல்கலைக்கழகங்கள்",
+    "de": "Die ersten Universitäten",
+    "hi": "पहले विश्वविद्यालय"
+   },
+   {
+    "en": "Guilds and growing trading towns",
+    "ta": "கைவினைச் சங்கங்களும் வளரும் வணிக நகரங்களும்",
+    "de": "Zünfte und wachsende Handelsstädte",
+    "hi": "शिल्प-संघ और बढ़ते व्यापारिक नगर"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "AD 800",
+     "ta": "கி.பி. 800",
+     "de": "800 n. Chr.",
+     "hi": "800 ई."
+    },
+    "title": {
+     "en": "Charlemagne Is Crowned",
+     "ta": "சார்லிமேன் முடிசூட்டப்படுகிறார்",
+     "de": "Karl der Große wird gekrönt",
+     "hi": "शार्लमेन का राज्याभिषेक"
+    },
+    "text": {
+     "en": "Pope Leo III crowns Charlemagne emperor in Rome on Christmas Day.",
+     "ta": "கிறிஸ்துமஸ் நாளன்று ரோமில் போப் மூன்றாம் லியோ சார்லிமேனைப் பேரரசராக முடிசூட்டுகிறார்.",
+     "de": "Papst Leo III. krönt Karl den Großen am Weihnachtstag in Rom zum Kaiser.",
+     "hi": "क्रिसमस के दिन रोम में पोप लियो तृतीय शार्लमेन को सम्राट का ताज पहनाते हैं।"
+    },
+    "significance": {
+     "en": "The imperial idea is revived in Western Europe and shapes later medieval politics.",
+     "ta": "பிந்தைய இடைக்கால அரசியலை வடிவமைத்த பேரரசு எனும் கருத்து மேற்கு ஐரோப்பாவில் மீண்டும் உயிர்பெறுகிறது.",
+     "de": "Der Kaisergedanke lebt in Westeuropa wieder auf und prägt die mittelalterliche Politik.",
+     "hi": "पश्चिमी यूरोप में साम्राज्य की अवधारणा पुनर्जीवित होती है और आगे की मध्यकालीन राजनीति को प्रभावित करती है।"
+    },
+    "people": [
+     {
+      "en": "Charlemagne",
+      "ta": "சார்லிமேன்",
+      "de": "Karl der Große",
+      "hi": "शार्लमेन"
+     },
+     {
+      "en": "Pope Leo III",
+      "ta": "போப் மூன்றாம் லியோ",
+      "de": "Papst Leo III.",
+      "hi": "पोप लियो तृतीय"
+     }
+    ],
+    "image": "period-medieval"
+   },
+   {
+    "date": {
+     "en": "AD 1066",
+     "ta": "கி.பி. 1066",
+     "de": "1066 n. Chr.",
+     "hi": "1066 ई."
+    },
+    "title": {
+     "en": "The Norman Conquest",
+     "ta": "நார்மன் படையெடுப்பு",
+     "de": "Die normannische Eroberung",
+     "hi": "नॉर्मन विजय"
+    },
+    "text": {
+     "en": "William of Normandy defeats King Harold at Hastings and becomes king of England.",
+     "ta": "நார்மண்டியின் வில்லியம் ஹேஸ்டிங்ஸில் மன்னர் ஹரோல்டை வென்று இங்கிலாந்தின் மன்னராகிறார்.",
+     "de": "Wilhelm von der Normandie besiegt König Harold bei Hastings und wird König von England.",
+     "hi": "नॉर्मंडी का विलियम हेस्टिंग्स में राजा हेरोल्ड को हराकर इंग्लैंड का राजा बनता है।"
+    },
+    "significance": {
+     "en": "The conquest reshaped English language, law and landholding.",
+     "ta": "இப்படையெடுப்பு ஆங்கில மொழி, சட்டம், நில உரிமையை மாற்றியமைத்தது.",
+     "de": "Die Eroberung veränderte englische Sprache, Recht und Grundbesitz.",
+     "hi": "इस विजय ने अंग्रेज़ी भाषा, कानून और भूमि-स्वामित्व को बदल दिया।"
+    },
+    "people": [
+     {
+      "en": "William the Conqueror",
+      "ta": "வெற்றியாளர் வில்லியம்",
+      "de": "Wilhelm der Eroberer",
+      "hi": "विलियम विजेता"
+     },
+     {
+      "en": "Harold Godwinson",
+      "ta": "ஹரோல்ட் காட்வின்சன்",
+      "de": "Harold Godwinson",
+      "hi": "हेरोल्ड गॉडविनसन"
+     }
+    ],
+    "image": "period-medieval"
+   },
+   {
+    "date": {
+     "en": "AD 1088",
+     "ta": "கி.பி. 1088",
+     "de": "1088 n. Chr.",
+     "hi": "1088 ई."
+    },
+    "title": {
+     "en": "University of Bologna",
+     "ta": "போலோனியா பல்கலைக்கழகம்",
+     "de": "Universität Bologna",
+     "hi": "बोलोन्या विश्वविद्यालय"
+    },
+    "text": {
+     "en": "Bologna’s university, traditionally dated to 1088, is regarded as the oldest in continuous operation in Europe.",
+     "ta": "1088 எனப் பாரம்பரியமாகக் குறிக்கப்படும் போலோனியா பல்கலைக்கழகம், ஐரோப்பாவில் தொடர்ந்து இயங்கும் மிகப் பழைய பல்கலைக்கழகமாகக் கருதப்படுகிறது.",
+     "de": "Die traditionell auf 1088 datierte Universität Bologna gilt als die älteste durchgehend bestehende Universität Europas.",
+     "hi": "परंपरागत रूप से 1088 की मानी जाने वाली बोलोन्या विश्वविद्यालय को यूरोप का सबसे पुराना लगातार चलता विश्वविद्यालय माना जाता है।"
+    },
+    "significance": {
+     "en": "Universities became lasting centres of law, medicine and learning.",
+     "ta": "பல்கலைக்கழகங்கள் சட்டம், மருத்துவம், கல்விக்கான நிலையான மையங்களாயின.",
+     "de": "Universitäten wurden dauerhafte Zentren für Recht, Medizin und Bildung.",
+     "hi": "विश्वविद्यालय कानून, चिकित्सा और शिक्षा के स्थायी केंद्र बने।"
+    },
+    "people": [],
+    "image": "period-medieval"
+   },
+   {
+    "date": {
+     "en": "AD 1215",
+     "ta": "கி.பி. 1215",
+     "de": "1215 n. Chr.",
+     "hi": "1215 ई."
+    },
+    "title": {
+     "en": "Magna Carta",
+     "ta": "மேக்னா கார்ட்டா",
+     "de": "Die Magna Carta",
+     "hi": "मैग्ना कार्टा"
+    },
+    "text": {
+     "en": "King John agrees to the charter at Runnymede, accepting limits on royal power.",
+     "ta": "ரன்னிமீடில் மன்னர் ஜான் பட்டயத்தை ஏற்று, அரச அதிகாரத்துக்கு வரம்புகளை ஒப்புக்கொள்கிறார்.",
+     "de": "König Johann stimmt in Runnymede der Urkunde zu und akzeptiert Grenzen der königlichen Macht.",
+     "hi": "राजा जॉन रनीमीड में चार्टर स्वीकार करते हैं और शाही सत्ता पर सीमाएँ मानते हैं।"
+    },
+    "significance": {
+     "en": "It established the idea that even a king is bound by law, which echoes in later constitutions.",
+     "ta": "அரசனும் சட்டத்துக்குக் கட்டுப்பட்டவன் என்ற கருத்தை இது நிறுவியது; இது பிற்கால அரசியலமைப்புகளில் எதிரொலிக்கிறது.",
+     "de": "Sie festigte den Gedanken, dass auch ein König an das Recht gebunden ist – ein Echo, das in späteren Verfassungen nachklingt.",
+     "hi": "इसने यह विचार स्थापित किया कि राजा भी कानून से बँधा है, जिसकी गूँज बाद के संविधानों में मिलती है।"
+    },
+    "people": [
+     {
+      "en": "King John of England",
+      "ta": "இங்கிலாந்து மன்னர் ஜான்",
+      "de": "König Johann von England",
+      "hi": "इंग्लैंड के राजा जॉन"
+     }
+    ],
+    "image": "event-magna-carta"
+   },
+   {
+    "date": {
+     "en": "AD 1347",
+     "ta": "கி.பி. 1347",
+     "de": "1347 n. Chr.",
+     "hi": "1347 ई."
+    },
+    "title": {
+     "en": "The Black Death Arrives",
+     "ta": "கருப்பு மரணம் வருகிறது",
+     "de": "Die Pest erreicht Europa",
+     "hi": "ब्लैक डेथ का आगमन"
+    },
+    "text": {
+     "en": "Plague reaches Sicily in 1347 and spreads across the continent, killing a large share of Europe’s population.",
+     "ta": "1347-ல் கொள்ளைநோய் சிசிலியை அடைந்து கண்டம் முழுவதும் பரவி, ஐரோப்பிய மக்கள்தொகையில் பெரும்பகுதியைக் கொல்கிறது.",
+     "de": "1347 erreicht die Pest Sizilien und breitet sich über den Kontinent aus; ein großer Teil der Bevölkerung Europas stirbt.",
+     "hi": "1347 में प्लेग सिसिली पहुँचकर पूरे महाद्वीप में फैलता है और यूरोप की आबादी के बड़े हिस्से की जान ले लेता है।"
+    },
+    "significance": {
+     "en": "Labour shortages and social upheaval changed the economy and society that followed.",
+     "ta": "தொழிலாளர் பற்றாக்குறையும் சமூகக் கொந்தளிப்பும் அதன்பின் வந்த பொருளாதாரத்தையும் சமூகத்தையும் மாற்றின.",
+     "de": "Arbeitskräftemangel und gesellschaftliche Umbrüche veränderten Wirtschaft und Gesellschaft nachhaltig.",
+     "hi": "श्रमिकों की कमी और सामाजिक उथल-पुथल ने आगे की अर्थव्यवस्था और समाज को बदल दिया।"
+    },
+    "people": [],
+    "image": "period-medieval"
+   }
+  ]
+ },
+ {
+  "id": "renaissance",
+  "image": "period-renaissance",
+  "related": [
+   "printing",
+   "voyage-1492",
+   "leonardo"
+  ],
+  "name": {
+   "en": "Renaissance Europe",
+   "ta": "மறுமலர்ச்சி ஐரோப்பா",
+   "de": "Das Europa der Renaissance",
+   "hi": "पुनर्जागरण कालीन यूरोप"
+  },
+  "range": {
+   "en": "c. 1350 – c. 1600",
+   "ta": "சுமார் 1350 – சுமார் 1600",
+   "de": "ca. 1350 – ca. 1600",
+   "hi": "लगभग 1350 – लगभग 1600"
+  },
+  "intro": {
+   "en": "A “rebirth” of art, science and learning that began in Italy and changed how Europeans saw the world and themselves.",
+   "ta": "இத்தாலியில் தொடங்கி, ஐரோப்பியர் உலகையும் தங்களையும் பார்க்கும் விதத்தை மாற்றிய கலை, அறிவியல், கல்வியின் “மறுபிறப்பு”.",
+   "de": "Eine „Wiedergeburt“ von Kunst, Wissenschaft und Bildung, die in Italien begann und veränderte, wie Europäer die Welt und sich selbst sahen.",
+   "hi": "कला, विज्ञान और शिक्षा का “पुनर्जन्म”, जो इटली में शुरू हुआ और जिसने यूरोपीय लोगों के विश्व और स्वयं को देखने का नज़रिया बदल दिया।"
+  },
+  "significance": {
+   "en": "The Renaissance connected classical learning with new technology, exploration and observation, preparing the ground for modern science.",
+   "ta": "மறுமலர்ச்சி செவ்வியல் கல்வியை புதிய தொழில்நுட்பம், கடல்பயணம், உற்றுநோக்கலுடன் இணைத்து, நவீன அறிவியலுக்கு வழி அமைத்தது.",
+   "de": "Die Renaissance verband klassisches Wissen mit neuer Technik, Entdeckungsreisen und Beobachtung und bereitete die moderne Wissenschaft vor.",
+   "hi": "पुनर्जागरण ने शास्त्रीय ज्ञान को नई तकनीक, खोज-यात्राओं और अवलोकन से जोड़ा और आधुनिक विज्ञान की भूमि तैयार की।"
+  },
+  "achievements": [
+   {
+    "en": "Linear perspective and realism in painting",
+    "ta": "ஓவியத்தில் நேர்கோட்டுப் பார்வைக்கோணமும் யதார்த்தமும்",
+    "de": "Zentralperspektive und Realismus in der Malerei",
+    "hi": "चित्रकला में रेखीय परिप्रेक्ष्य और यथार्थवाद"
+   },
+   {
+    "en": "Humanism and renewed study of classical texts",
+    "ta": "மனிதநேயமும் செவ்வியல் நூல்கள் மீதான புதிய ஆய்வும்",
+    "de": "Humanismus und neues Studium klassischer Texte",
+    "hi": "मानवतावाद और शास्त्रीय ग्रंथों का नया अध्ययन"
+   },
+   {
+    "en": "Printing and early modern astronomy",
+    "ta": "அச்சிடலும் தொடக்க நவீன வானியலும்",
+    "de": "Buchdruck und frühneuzeitliche Astronomie",
+    "hi": "मुद्रण और प्रारंभिक आधुनिक खगोल विज्ञान"
+   }
+  ],
+  "milestones": [
+   {
+    "date": {
+     "en": "c. 1350",
+     "ta": "சுமார் 1350",
+     "de": "ca. 1350",
+     "hi": "लगभग 1350"
+    },
+    "title": {
+     "en": "The Renaissance Begins in Italy",
+     "ta": "இத்தாலியில் மறுமலர்ச்சி தொடக்கம்",
+     "de": "Die Renaissance beginnt in Italien",
+     "hi": "इटली में पुनर्जागरण की शुरुआत"
+    },
+    "text": {
+     "en": "Scholars and artists in Florence and other Italian city-states revive interest in classical learning.",
+     "ta": "புளோரன்ஸ் உள்ளிட்ட இத்தாலிய நகர அரசுகளின் அறிஞர்களும் கலைஞர்களும் செவ்வியல் கல்வியில் ஆர்வத்தை மீட்டெடுக்கின்றனர்.",
+     "de": "Gelehrte und Künstler in Florenz und anderen italienischen Stadtstaaten beleben das Interesse an der Antike neu.",
+     "hi": "फ़्लोरेंस और अन्य इतालवी नगर-राज्यों के विद्वान और कलाकार शास्त्रीय ज्ञान में रुचि पुनर्जीवित करते हैं।"
+    },
+    "significance": {
+     "en": "Humanism placed new value on individual learning, observation and the study of ancient texts.",
+     "ta": "மனிதநேயம் தனிநபர் கல்வி, உற்றுநோக்கல், பண்டைய நூல் ஆய்வுக்குப் புதிய மதிப்பை அளித்தது.",
+     "de": "Der Humanismus wertete individuelles Lernen, Beobachtung und das Studium antiker Texte neu auf.",
+     "hi": "मानवतावाद ने व्यक्तिगत शिक्षा, अवलोकन और प्राचीन ग्रंथों के अध्ययन को नया महत्व दिया।"
+    },
+    "people": [
+     {
+      "en": "Petrarch",
+      "ta": "பெட்ராக்",
+      "de": "Petrarca",
+      "hi": "पेट्रार्क"
+     }
+    ],
+    "image": "period-renaissance"
+   },
+   {
+    "date": {
+     "en": "c. 1450",
+     "ta": "சுமார் 1450",
+     "de": "ca. 1450",
+     "hi": "लगभग 1450"
+    },
+    "title": {
+     "en": "Gutenberg’s Printing Press",
+     "ta": "குட்டன்பெர்க்கின் அச்சு இயந்திரம்",
+     "de": "Gutenbergs Druckpresse",
+     "hi": "गुटेनबर्ग का छापाखाना"
+    },
+    "text": {
+     "en": "Johannes Gutenberg develops movable-type printing in Mainz.",
+     "ta": "யோஹான்னஸ் குட்டன்பெர்க் மெய்ன்ஸில் நகர்த்தக்கூடிய எழுத்து அச்சிடலை உருவாக்குகிறார்.",
+     "de": "Johannes Gutenberg entwickelt in Mainz den Buchdruck mit beweglichen Lettern.",
+     "hi": "योहानेस गुटेनबर्ग मायंज़ में चल-टाइप मुद्रण विकसित करते हैं।"
+    },
+    "significance": {
+     "en": "Books became cheaper and ideas spread faster across Europe.",
+     "ta": "புத்தகங்கள் மலிவாகி, கருத்துகள் ஐரோப்பா முழுவதும் வேகமாகப் பரவின.",
+     "de": "Bücher wurden billiger, und Ideen verbreiteten sich schneller in ganz Europa.",
+     "hi": "किताबें सस्ती हुईं और विचार यूरोप में तेज़ी से फैलने लगे।"
+    },
+    "people": [
+     {
+      "en": "Johannes Gutenberg",
+      "ta": "யோஹான்னஸ் குட்டன்பெர்க்",
+      "de": "Johannes Gutenberg",
+      "hi": "योहानेस गुटेनबर्ग"
+     }
+    ],
+    "image": "event-printing"
+   },
+   {
+    "date": {
+     "en": "1492",
+     "ta": "1492",
+     "de": "1492",
+     "hi": "1492"
+    },
+    "title": {
+     "en": "Columbus Crosses the Atlantic",
+     "ta": "கொலம்பஸ் அட்லாண்டிக்கைக் கடக்கிறார்",
+     "de": "Kolumbus überquert den Atlantik",
+     "hi": "कोलंबस अटलांटिक पार करता है"
+    },
+    "text": {
+     "en": "Christopher Columbus sails west for Spain and reaches the Caribbean.",
+     "ta": "கிறிஸ்டோபர் கொலம்பஸ் ஸ்பெயினுக்காக மேற்கே பயணித்து கரீபியனை அடைகிறார்.",
+     "de": "Christoph Kolumbus segt im Auftrag Spaniens nach Westen und erreicht die Karibik.",
+     "hi": "क्रिस्टोफ़र कोलंबस स्पेन के लिए पश्चिम की ओर जहाज़ चलाकर कैरिबियन पहुँचता है।"
+    },
+    "significance": {
+     "en": "It began lasting contact between Europe and the Americas, with profound consequences for people on both sides.",
+     "ta": "ஐரோப்பாவுக்கும் அமெரிக்காக்களுக்கும் இடையே நிலையான தொடர்பைத் தொடங்கியது; இருபுறமும் உள்ள மக்களுக்குப் பெரும் விளைவுகளை ஏற்படுத்தியது.",
+     "de": "Sie eröffnete dauerhaften Kontakt zwischen Europa und Amerika, mit tiefgreifenden Folgen für die Menschen auf beiden Seiten.",
+     "hi": "इसने यूरोप और अमेरिका महाद्वीपों के बीच स्थायी संपर्क शुरू किया, जिसके दोनों ओर के लोगों पर गहरे परिणाम हुए।"
+    },
+    "people": [
+     {
+      "en": "Christopher Columbus",
+      "ta": "கிறிஸ்டோபர் கொலம்பஸ்",
+      "de": "Christoph Kolumbus",
+      "hi": "क्रिस्टोफ़र कोलंबस"
+     }
+    ],
+    "image": "event-voyage"
+   },
+   {
+    "date": {
+     "en": "c. 1503",
+     "ta": "சுமார் 1503",
+     "de": "ca. 1503",
+     "hi": "लगभग 1503"
+    },
+    "title": {
+     "en": "Mona Lisa Is Begun",
+     "ta": "மோனாலிசா தொடங்கப்படுகிறது",
+     "de": "Beginn der Mona Lisa",
+     "hi": "मोनालिसा की शुरुआत"
+    },
+    "text": {
+     "en": "Leonardo da Vinci begins painting the portrait now known as the Mona Lisa.",
+     "ta": "லியனார்டோ டா வின்சி இன்று மோனாலிசா என அறியப்படும் உருவப்படத்தை வரையத் தொடங்குகிறார்.",
+     "de": "Leonardo da Vinci beginnt mit dem Porträt, das heute als Mona Lisa bekannt ist.",
+     "hi": "लियोनार्डो दा विंची उस चित्र को बनाना शुरू करते हैं जिसे आज मोनालिसा कहा जाता है।"
+    },
+    "significance": {
+     "en": "The painting became a symbol of Renaissance skill in portraiture and observation.",
+     "ta": "இவ்வோவியம் உருவப்பட ஓவியத்திலும் உற்றுநோக்கலிலும் மறுமலர்ச்சியின் திறனுக்கு அடையாளமாயிற்று.",
+     "de": "Das Gemälde wurde zum Sinnbild renaissancetypischer Meisterschaft in Porträt und Beobachtung.",
+     "hi": "यह चित्र पोर्ट्रेट और अवलोकन में पुनर्जागरण की कुशलता का प्रतीक बन गया।"
+    },
+    "people": [
+     {
+      "en": "Leonardo da Vinci",
+      "ta": "லியனார்டோ டா வின்சி",
+      "de": "Leonardo da Vinci",
+      "hi": "लियोनार्डो दा विंची"
+     }
+    ],
+    "image": "person-leonardo"
+   },
+   {
+    "date": {
+     "en": "1543",
+     "ta": "1543",
+     "de": "1543",
+     "hi": "1543"
+    },
+    "title": {
+     "en": "Copernicus Publishes",
+     "ta": "கோப்பர்னிகஸ் நூல் வெளியிடுகிறார்",
+     "de": "Kopernikus veröffentlicht sein Werk",
+     "hi": "कोपरनिकस का ग्रंथ प्रकाशित"
+    },
+    "text": {
+     "en": "Nicolaus Copernicus publishes On the Revolutions of the Heavenly Spheres, proposing that the Earth orbits the Sun.",
+     "ta": "நிக்கோலஸ் கோப்பர்னிகஸ் பூமி சூரியனைச் சுற்றுகிறது என முன்மொழியும் “விண்கோளங்களின் சுழற்சிகள்” நூலை வெளியிடுகிறார்.",
+     "de": "Nikolaus Kopernikus veröffentlicht „Über die Umlaufbahnen der Himmelskörper“ und schlägt vor, dass die Erde die Sonne umkreist.",
+     "hi": "निकोलस कोपरनिकस “खगोलीय पिंडों की परिक्रमाओं पर” प्रकाशित करते हैं, जिसमें पृथ्वी के सूर्य की परिक्रमा का प्रस्ताव है।"
+    },
+    "significance": {
+     "en": "The book is often seen as the start of the Scientific Revolution.",
+     "ta": "இந்நூல் அறிவியல் புரட்சியின் தொடக்கமாகப் பெரும்பாலும் கருதப்படுகிறது.",
+     "de": "Das Buch gilt oft als Beginn der Wissenschaftlichen Revolution.",
+     "hi": "इस पुस्तक को अक्सर वैज्ञानिक क्रांति की शुरुआत माना जाता है।"
+    },
+    "people": [
+     {
+      "en": "Nicolaus Copernicus",
+      "ta": "நிக்கோலஸ் கோப்பர்னிகஸ்",
+      "de": "Nikolaus Kopernikus",
+      "hi": "निकोलस कोपरनिकस"
+     }
+    ],
+    "image": "period-renaissance"
+   }
+  ]
+ }
+]

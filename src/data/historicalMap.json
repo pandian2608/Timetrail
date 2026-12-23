@@ -1,0 +1,191 @@
+{
+ "periods": [
+  {
+   "id": "ancient",
+   "icon": "Pyramid",
+   "name": {
+    "en": "Ancient World",
+    "ta": "பண்டைய உலகம்",
+    "de": "Alte Welt",
+    "hi": "प्राचीन विश्व"
+   },
+   "range": {
+    "en": "c. 3300 – 800 BC",
+    "ta": "சுமார் கி.மு. 3300 – 800",
+    "de": "ca. 3300 – 800 v. Chr.",
+    "hi": "लगभग 3300 – 800 ई.पू."
+   }
+  },
+  {
+   "id": "classical",
+   "icon": "Columns3",
+   "name": {
+    "en": "Classical Antiquity",
+    "ta": "செவ்வியல் தொன்மைக் காலம்",
+    "de": "Klassische Antike",
+    "hi": "शास्त्रीय प्राचीनता"
+   },
+   "range": {
+    "en": "c. 800 BC – AD 500",
+    "ta": "சுமார் கி.மு. 800 – கி.பி. 500",
+    "de": "ca. 800 v. Chr. – 500 n. Chr.",
+    "hi": "लगभग 800 ई.पू. – 500 ई."
+   }
+  },
+  {
+   "id": "medieval",
+   "icon": "Castle",
+   "name": {
+    "en": "Medieval Period",
+    "ta": "இடைக்காலம்",
+    "de": "Mittelalter",
+    "hi": "मध्यकाल"
+   },
+   "range": {
+    "en": "c. AD 500 – 1400",
+    "ta": "சுமார் கி.பி. 500 – 1400",
+    "de": "ca. 500 – 1400 n. Chr.",
+    "hi": "लगभग 500 – 1400 ई."
+   }
+  },
+  {
+   "id": "renaissance",
+   "icon": "Palette",
+   "name": {
+    "en": "Renaissance",
+    "ta": "மறுமலர்ச்சி",
+    "de": "Renaissance",
+    "hi": "पुनर्जागरण"
+   },
+   "range": {
+    "en": "c. 1350 – 1600",
+    "ta": "சுமார் 1350 – 1600",
+    "de": "ca. 1350 – 1600",
+    "hi": "लगभग 1350 – 1600"
+   }
+  }
+ ],
+ "locations": [
+  {
+   "id": "egypt",
+   "icon": "Pyramid",
+   "lon": 31,
+   "lat": 27,
+   "rx": 2.5,
+   "ry": 5,
+   "periods": [
+    "ancient",
+    "classical"
+   ],
+   "region": {
+    "en": "Nile Valley and Delta, north-east Africa",
+    "ta": "நைல் பள்ளத்தாக்கும் டெல்டாவும், வடகிழக்கு ஆப்பிரிக்கா",
+    "de": "Niltal und Nildelta, Nordostafrika",
+    "hi": "नील घाटी और डेल्टा, उत्तर-पूर्वी अफ़्रीका"
+   }
+  },
+  {
+   "id": "rome",
+   "icon": "Landmark",
+   "lon": 12.5,
+   "lat": 42,
+   "rx": 3,
+   "ry": 4.5,
+   "periods": [
+    "classical"
+   ],
+   "region": {
+    "en": "Italian Peninsula (heartland); the empire later spanned the Mediterranean world",
+    "ta": "இத்தாலிய தீபகற்பம் (மையப்பகுதி); பேரரசு பின்னர் மத்தியதரைக் கடல் உலகம் முழுவதும் பரவியது",
+    "de": "Italienische Halbinsel (Kernland); das Reich umfasste später den Mittelmeerraum",
+    "hi": "इतालवी प्रायद्वीप (मूल क्षेत्र); साम्राज्य बाद में पूरे भूमध्यसागरीय विश्व में फैला"
+   }
+  },
+  {
+   "id": "greece",
+   "icon": "Columns3",
+   "lon": 23,
+   "lat": 38.5,
+   "rx": 3,
+   "ry": 2.8,
+   "periods": [
+    "classical"
+   ],
+   "region": {
+    "en": "Greek mainland, Aegean islands and coasts",
+    "ta": "கிரேக்க நிலப்பகுதி, ஏஜியன் தீவுகளும் கடற்கரைகளும்",
+    "de": "Griechisches Festland, Ägäische Inseln und Küsten",
+    "hi": "यूनानी मुख्य भूमि, एजियन द्वीप और तटीय क्षेत्र"
+   }
+  },
+  {
+   "id": "indus",
+   "icon": "Building2",
+   "lon": 70.5,
+   "lat": 29,
+   "rx": 5,
+   "ry": 5,
+   "periods": [
+    "ancient"
+   ],
+   "region": {
+    "en": "Indus River plains, in present-day Pakistan and north-west India",
+    "ta": "சிந்து ஆற்றுச் சமவெளி, இன்றைய பாகிஸ்தானும் வடமேற்கு இந்தியாவும்",
+    "de": "Indus-Ebene im heutigen Pakistan und Nordwestindien",
+    "hi": "सिंधु नदी के मैदान, वर्तमान पाकिस्तान और उत्तर-पश्चिम भारत"
+   }
+  },
+  {
+   "id": "china",
+   "icon": "ScrollText",
+   "lon": 112,
+   "lat": 35,
+   "rx": 6,
+   "ry": 5,
+   "periods": [
+    "ancient",
+    "classical"
+   ],
+   "region": {
+    "en": "Yellow River heartland in northern China, later expanding across much of East Asia",
+    "ta": "வடக்கு சீனாவின் மஞ்சள் ஆற்று மையப்பகுதி; பின்னர் கிழக்காசியாவின் பெரும்பகுதிக்கு விரிந்தது",
+    "de": "Gelbfluss-Kernland in Nordchina, später ausgedehnt über weite Teile Ostasiens",
+    "hi": "उत्तरी चीन का पीली नदी क्षेत्र, जो बाद में पूर्वी एशिया के बड़े हिस्से में फैला"
+   }
+  },
+  {
+   "id": "medieval",
+   "icon": "Castle",
+   "lon": 8,
+   "lat": 49,
+   "rx": 10,
+   "ry": 6,
+   "periods": [
+    "medieval"
+   ],
+   "region": {
+    "en": "Western and central Europe (a broad, approximate area)",
+    "ta": "மேற்கு, மத்திய ஐரோப்பா (தோராயமான பரந்த பகுதி)",
+    "de": "West- und Mitteleuropa (ein grobes, ungefähres Gebiet)",
+    "hi": "पश्चिमी और मध्य यूरोप (एक व्यापक, अनुमानित क्षेत्र)"
+   }
+  },
+  {
+   "id": "renaissance",
+   "icon": "Palette",
+   "lon": 11.5,
+   "lat": 44,
+   "rx": 3,
+   "ry": 2,
+   "periods": [
+    "renaissance"
+   ],
+   "region": {
+    "en": "Italian city-states, with ideas spreading across Europe",
+    "ta": "இத்தாலிய நகர அரசுகள்; கருத்துகள் ஐரோப்பா முழுவதும் பரவின",
+    "de": "Italienische Stadtstaaten, deren Ideen sich über Europa verbreiteten",
+    "hi": "इतालवी नगर-राज्य, जिनके विचार पूरे यूरोप में फैले"
+   }
+  }
+ ]
+}
